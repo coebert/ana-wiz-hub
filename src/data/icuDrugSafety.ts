@@ -266,7 +266,7 @@ export const icuDrugSafetyGroups: DrugSafetyGroup[] = [
         monitoring: [
           "Baseline ECG and repeat after each dose increase and whenever another QT-prolonging drug starts.",
           "Sedation score and respiratory rate for at least 72 h after every dose change — late respiratory depression is the classic harm.",
-          "Opioid withdrawal score using a validated opioid-specific tool (e.g. COWS in adults) or the local opioid-substitution protocol. Do not use CIWA-Ar, which is alcohol-specific (NICE CG100 1.1.2.2); WAT-1 and SOS are for the appropriate paediatric population only. Record the tool used and state it at handover, because alcohol, opioid and paediatric scores are not interchangeable.",
+          "Opioid withdrawal assessment using the local opioid-substitution protocol or an appropriate validated tool (e.g. COWS in adults able to participate). COWS requires patient-reported symptoms and is not validated as a substitute for an ICU assessment in an intubated or deeply sedated patient; document communication limits and confounders. Do not use CIWA-Ar, which is alcohol-specific (NICE CG100 1.1.2.2); WAT-1 and SOS are for the appropriate paediatric population only. Record the tool used and state it at handover, because alcohol, opioid and paediatric scores are not interchangeable.",
           "Potassium and magnesium, and a documented taper plan with the discharging team.",
         ],
         alert:

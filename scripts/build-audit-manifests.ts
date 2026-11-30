@@ -52,6 +52,8 @@ const vivaManifest = JSON.parse(
 const vivaWithCards = new Set(vivaManifest.topics.filter((t) => t.count > 0).map((t) => t.id));
 const vivaMissing = availableTopics.filter((t) => !vivaWithCards.has(t.id)).map((t) => t.id);
 
+const reportedMissingNativeIds = new Set(["physiology-overview", "renal-system-overview", "cardiovascular-system-overview", "respiratory-system-overview", "anaesthesia-basics", "surgical-protocols", "general-colorectal-surgery", "ventilation-protocols", "peep-management", "icu-discharge-planning", "icu-outcomes", "icu-anaphylaxis", "icu-general-unit", "icu-cardiac-unit", "icu-neuro-unit", "icu-liver-unit", "icu-obstetric-unit", "icu-staffing-ratios", "icu-costs", "icu-length-of-stay", "icu-eclampsia", "sepsis-resuscitation", "septic-shock", "metabolic-alkalosis", "critical-care-overview", "icu-inpatient-journey", "haemorrhagic-shock", "hypovolaemia", "peritonitis", "fluid-balance", "dka", "thyroid-storm", "adrenal-crisis", "pituitary-apoplexy", "pics-follow-up", "operative-steps", "anaesthetic-risk", "thyroid-function", "diabetes-management", "endocrine-tumours", "temperature-ph"]);
+
 // ---------------------------------------------------- source → native manifest
 const manifest = {
   generated_at: now(),
@@ -65,7 +67,9 @@ const manifest = {
     app_id: "6aac4e437f1bfbc772befee2",
     reported_topic_count: 152,
     reported_stored_notes: 151,
-    reported_missing_source_ids: 41,
+    reported_missing_source_ids: reportedMissingNativeIds.size,
+    reported_missing_topic_ids: [...reportedMissingNativeIds],
+    additional_native_topic_ids: ["robotic-surgery"],
     provenance: "AnaesthesiaCore content audit, 30 November 2026 (reported, not re-derived here)",
     verified_in_this_repository: false,
   },
@@ -76,7 +80,7 @@ const manifest = {
   },
   parity_claimed: false,
   blocker:
-    "The native app's topic and note data is not present in this repository, so the exact 41 missing source IDs and their native routes cannot be computed here. Each mapping below is marked unverified; this manifest must not be read as parity or as a replacement for the live native teaching.",
+    "The exact 41 IDs are preserved from the 30 November audit. Current native topic records and route availability have not been re-queried here. Missing stored-note records do not prove missing learner routes. Each current mapping remains unverified; do not infer parity.",
   topics: availableTopics.map((topic) => {
     const entry = entryById.get(topic.id);
     return {
@@ -90,7 +94,8 @@ const manifest = {
       source_file_count: entry?.source_file_count ?? 0,
       case_ids: entry?.case_ids ?? [],
       native_status: "unverified",
-      native_route_candidate: entry?.route ?? null,
+      reported_missing_stored_note: reportedMissingNativeIds.has(topic.id),
+      native_route_candidate: entry?.route ? `/topic${entry.route}` : null,
     };
   }),
 };
@@ -138,7 +143,7 @@ const depthMatrix = {
 const podcastRevisions = {
   generated_at: now(),
   note:
-    "Maps each topic's podcast source text to an exact content revision. This does NOT approve audio: every entry is audio_reviewed=false and eligible_for_auto_approval=false. Existing audit holds are preserved and actual independent audio review is required before release.",
+    "Records candidate topic-source hashes for future podcast reconciliation; these are NOT verified hashes of existing podcast scripts or audio. This does NOT approve audio: every entry is audio_reviewed=false and eligible_for_auto_approval=false. Existing audit holds are preserved and actual independent audio review is required before release.",
   entries: entries.map((entry) => ({
     topic_id: entry.topic_id,
     topic_title: entry.topic_title,

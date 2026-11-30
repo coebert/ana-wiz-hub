@@ -97,7 +97,9 @@ export function buildPkTimeline(
 ): PkTimelineModel | undefined {
   if (!pk || !slug) return undefined;
   const model = pkHalfLifeModels[slug];
-  if (!model || !model.drawCurve || model.scenarios.length === 0) return undefined;
+  // A generic reference label does not establish numeric provenance.
+  // Keep unverified candidate curves withheld until a specific source is checked.
+  if (!model || !model.sourceUrl || !model.drawCurve || model.scenarios.length === 0) return undefined;
 
   const scenarios: PkTimelineScenario[] = model.scenarios.map((scenario, index) => ({
     label: scenario.label,

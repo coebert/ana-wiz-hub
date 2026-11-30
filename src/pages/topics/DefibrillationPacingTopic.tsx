@@ -16,7 +16,7 @@ const defibrillationPacingFaqs: Array<[string, string]> = [
   ],
   [
     "When is synchronised cardioversion indicated and why must the shock be synchronised?",
-    "For unstable tachyarrhythmias with a pulse (AF, atrial flutter, SVT, VT with pulse). Synchronisation delivers the shock on the R wave to avoid the vulnerable T wave period — an unsynchronised shock on the T wave can induce VF. Energy: for AF, an initial synchronised shock at the device's maximum output is a reasonable strategy, not a mandatory rule; atrial flutter and SVT 70–120 J; stable VT with a pulse 120–150 J. The VF/pVT arrest waveform energies (at least 150 J) do not apply to AF."
+    "For unstable tachyarrhythmias with a pulse (AF, atrial flutter, SVT, VT with pulse). Synchronisation delivers the shock on the R wave to avoid the vulnerable T wave period — an unsynchronised shock on the T wave can induce VF. Energy: for AF, an initial synchronised shock at the device's maximum output is a reasonable strategy, not a mandatory rule; atrial flutter and SVT 70–120 J; VT with a pulse 120–150 J. The VF/pVT arrest waveform energies (at least 150 J) do not apply to AF."
   ],
   [
     "What are the indications for temporary transvenous pacing?",
@@ -41,7 +41,7 @@ const workedExamples: WorkedExample[] = [
       "E = ½CV² = ½ × 32 × 10⁻⁶ × (5000)² = 0.5 × 32 × 10⁻⁶ × 2.5 × 10⁷ = 400 J.\nDelivered energy depends on transthoracic impedance (TTI). With TTI ≈ 75 Ω only ~4% of charge crosses the myocardium; biphasic devices use impedance compensation to deliver a consistent transmyocardial current.",
     answer:
       "Stored energy is 400 J. The 'selected energy' on the front panel (e.g. 200 J) is the energy actually delivered into a 50 Ω test load — only a small fraction (≈4%) reaches the heart, which is why pad contact, expiration phase and gel use matter so much.",
-    cites: ["Cross & Plunkett Ch.14"],
+    cites: ["BJA Educ 2005"],
   },
   {
     title: "Pacemaker patient for elective laparoscopic cholecystectomy",
@@ -74,13 +74,13 @@ const DefibrillationPacingTopic = () => {
         keyPoints: { exams: [Exam.PRIMARY, Exam.FINAL, Exam.FFICM] },
       }}
       sectionSources={{
-        workedExamples: ["RCUK ALS 2025", "RCUK Paediatric ALS Feb 2026 V6", "Cross & Plunkett Ch.14"],
-        keyPoints: ["RCUK ALS 2025", "RCUK Paediatric ALS Feb 2026 V6", "Cross & Plunkett Ch.14", "Assoc Anaesth CIED 2022"],
+        workedExamples: ["RCUK ALS 2025", "RCUK Paediatric ALS Feb 2026 V6", "BJA Educ 2005", "Cross & Plunkett Ch.14"],
+        keyPoints: ["RCUK ALS 2025", "RCUK Paediatric ALS Feb 2026 V6", "BJA Educ 2005", "Cross & Plunkett Ch.14", "Assoc Anaesth CIED 2022"],
       }}
       keyPoints={[
         { text: "For adult VF/pVT, current RCUK guidance is at least 150 J with a rectilinear or truncated-exponential biphasic waveform (130–150 J pulsed biphasic); if the device's adult setting is unknown, use the highest available setting", cites: ["RCUK ALS 2025"] },
         { text: "Biphasic defibrillators achieve equal or superior efficacy to 360 J monophasic shocks with less myocardial damage", cites: ["RCUK ALS 2025"] },
-        { text: "Transthoracic impedance (typically 70–80 Ω) determines how much current reaches the heart — only ~4% traverses the myocardium", cites: ["Cross & Plunkett Ch.14"] },
+        { text: "Transthoracic impedance (typically 70–80 Ω) determines how much current reaches the heart — only ~4% traverses the myocardium", cites: ["BJA Educ 2005"] },
         { text: "Factors reducing TTI: gel pads, firm pressure, expiration, larger pads, repeated shocks, and shaving a hairy chest", cites: ["RCUK ALS 2025"] },
         { text: "NBG pacemaker code: 5 positions — I (paced), II (sensed), III (response), IV (rate modulation), V (multisite)", cites: ["Assoc Anaesth CIED 2022"] },
         { text: "DDD is the most physiological mode; VOO/DOO (asynchronous) is used with magnet application to avoid EMI-induced inhibition", cites: ["Assoc Anaesth CIED 2022"] },
@@ -160,10 +160,10 @@ const DefibrillationPacingTopic = () => {
                     <tr>
                       <td className="py-2 pr-3"><strong>Atrial flutter / SVT</strong></td>
                       <td className="py-2 pr-3">70–120 J synchronised</td>
-                      <td className="py-2">Lower thresholds — many flutters cardiovert at 50–100 J</td>
+                      <td className="py-2">Subsequent shocks using stepwise increases in energy (RCUK 2025)</td>
                     </tr>
                     <tr>
-                      <td className="py-2 pr-3"><strong>Stable VT with pulse</strong></td>
+                      <td className="py-2 pr-3"><strong>VT with a pulse</strong></td>
                       <td className="py-2 pr-3">120–150 J synchronised</td>
                       <td className="py-2">Escalate stepwise to maximum biphasic output</td>
                     </tr>

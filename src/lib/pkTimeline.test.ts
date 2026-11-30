@@ -59,7 +59,7 @@ describe("buildPkTimeline structured half-life (AC-005/AC-006)", () => {
     const anuric = model?.scenarios.find((s) => s.label.includes("Anuric"));
     expect(anuric).toBeDefined();
     expect(anuric?.drawn).toBe(false);
-    expect(anuric?.halfLifeHours).toEqual({ low: 144, high: 240, mid: 192 });
+    expect(anuric?.halfLifeHours).toEqual({ low: 180, high: 180, mid: 180 });
   });
 
   it("cites the vancomycin SmPC", () => {

@@ -1,10 +1,12 @@
 import type { PkHalfLifeModel, PkHalfLifeScenario } from "./types";
 
 /**
- * Audited, structured elimination half-lives keyed by the mechanism-page slug.
+ * Structured candidate elimination half-lives keyed by the mechanism-page slug.
  *
  * These replace free-text inference in the ICU timeline chart (audit AC-005):
- * every value is in hours, the default scenario is the first entry, and any
+ * Values transcribed from legacy prose still require source review. Only models
+ * with an independently checked source URL are drawn. Every value is in hours;
+ * the default scenario is the first entry, and any
  * impairment state that changes the half-life by an order of magnitude is a
  * separate labelled scenario rather than being folded into one string.
  *
@@ -370,8 +372,8 @@ export const pkHalfLifeModels: Record<string, PkHalfLifeModel> = {
       },
       {
         label: "Anuric renal failure (anephric)",
-        lowHours: 144,
-        highHours: 240,
+        lowHours: 180,
+        highHours: 180,
         note: "Mean ~7.5 days in anephric patients. Do not apply the normal-clearance curve; dosing needs individualised AUC monitoring.",
       },
     ],
