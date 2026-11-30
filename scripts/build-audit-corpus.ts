@@ -21,6 +21,8 @@ import { caseBanks } from "../src/data/cases";
 import { perioperativeCaseIndex } from "../src/data/perioperativeCaseIndex";
 import { perioperativeCases } from "../src/pages/PerioperativeCaseBank";
 import type { PerioperativeCase } from "../src/components/perioperative/ProgressiveCase";
+import { icuDrugPharmacokinetics } from "../src/data/pk";
+import { icuDrugSafetyGroups } from "../src/data/icuDrugSafety";
 
 const ROOT = resolve(import.meta.dirname ?? __dirname, "..");
 const OUT = resolve(ROOT, "data-build/audit-corpus.json");
@@ -54,6 +56,20 @@ export interface AuditCorpusEntry {
   /** Citations declared for this topic in src/data/references.ts. */
   references: Array<{ label: string; citation: string; url?: string; pmid?: string; excerpt?: string }>;
   text_chars: number;
+  /** Character budget applied to this topic's extracted prose. */
+  text_budget: number;
+  /** True when the prose was cut by the budget. */
+  truncated: boolean;
+  /** Characters of prose omitted by truncation (0 when not truncated). */
+  truncated_chars: number;
+  /** True when the reserved diagram-label block was itself capped. */
+  label_truncated: boolean;
+  /** Number of source files stitched into this entry. */
+  source_file_count: number;
+  /** True when the per-topic imported-file cap stopped the walk. */
+  import_limit_reached: boolean;
+  /** True when the import-depth cap stopped a component with further imports. */
+  depth_limit_reached: boolean;
   /**
    * Case-bank cases mapped to this topic, with their staged model answers and
    * detailed discussion in full — audited alongside the topic prose so the
@@ -319,6 +335,8 @@ function buildEntry(topic: (typeof allTopics)[number]): AuditCorpusEntry | null 
   const seen = new Set<string>([entryFile]);
   const lines: string[] = [];
   const svgLabels: string[] = [];
+  let importLimitReached = false;
+  let depthLimitReached = false;
 
   // Breadth-first walk through the topic's own component tree.
   let frontier: Array<{ file: string; src: string; depth: number }> = [
@@ -336,14 +354,21 @@ function buildEntry(topic: (typeof allTopics)[number]): AuditCorpusEntry | null 
         lines.push(...extracted.lines);
       }
       svgLabels.push(...extracted.svgLabels);
-      if (node.depth >= MAX_IMPORT_DEPTH) continue;
+      if (node.depth >= MAX_IMPORT_DEPTH) {
+        if (localImportsOf(node.src, node.file).size > 0) depthLimitReached = true;
+        continue;
+      }
       // Visit source-linked Teaching components first so the imported-file cap
       // cannot drop them on topics with many diagram imports.
       const deps = [...localImportsOf(node.src, node.file)].sort(
         (x, y) => Number(/Teaching\.tsx$/.test(y) || y.endsWith("/APRVSection.tsx")) - Number(/Teaching\.tsx$/.test(x) || x.endsWith("/APRVSection.tsx")),
       );
       for (const dep of deps) {
-        if (seen.has(dep) || seen.size > MAX_IMPORTED_FILES) continue;
+        if (seen.has(dep)) continue;
+        if (seen.size > MAX_IMPORTED_FILES) {
+          importLimitReached = true;
+          continue;
+        }
         seen.add(dep);
         const src = readIfExists(dep);
         if (src) next.push({ file: dep, src, depth: node.depth + 1 });
@@ -383,8 +408,11 @@ function buildEntry(topic: (typeof allTopics)[number]): AuditCorpusEntry | null 
   // Keep that source-linked teaching in the audit, rather than truncating it.
   const textBudget = ["mechanical-ventilation", "paediatric-anaesthesia", "ent-anaesthesia", "renal-disease", "general-colorectal-surgery", "bariatric-anaesthesia", "gas-laws", "electricity-magnetism", "ultrasound-physics", "pressure-measurement", "flow-measurement", "temperature-measurement", "renal-physiology", "hepatic-physiology", "foetal-circulation", "local-anaesthetics", "volatile-agents", "antimicrobials-pharm", "toxicology", "iv-anaesthetics", "abdominal-compartment-syndrome", "non-technical-skills", "sepsis", "neurointensive-care", "cardiac-arrest-post-resus", "elderly-anaesthesia", "icu-nutrition", "operating-theatre-environment", "surgical-protocols", "ophthalmic-anaesthesia", "interventional-radiology", "mass-casualty-military", "emergency-surgery", "icu-endocrine-emergencies"].includes(topic.id) ? 64_000 : MAX_TEXT_CHARS;
   const effectiveBudget = operationText || ["anaesthetic-risk", "icu-costs", "icu-staffing-ratios"].includes(topic.id) ? prose.length + labelBlock.length + 2 : textBudget;
+  const proseBudget = effectiveBudget - (labelBlock ? labelBlock.length + 2 : 0);
+  const truncatedChars = Math.max(0, prose.length - proseBudget);
+  const labelTruncated = uniqueLabels.join(" · ").length > MAX_LABEL_CHARS;
   const text = [
-    prose.slice(0, effectiveBudget - (labelBlock ? labelBlock.length + 2 : 0)),
+    prose.slice(0, proseBudget),
     "",
     labelBlock,
   ]
@@ -413,6 +441,13 @@ function buildEntry(topic: (typeof allTopics)[number]): AuditCorpusEntry | null 
       excerpt: r.excerpt,
     })),
     text_chars: text.length,
+    text_budget: effectiveBudget,
+    truncated: truncatedChars > 0,
+    truncated_chars: truncatedChars,
+    label_truncated: labelTruncated,
+    source_file_count: seen.size,
+    import_limit_reached: importLimitReached,
+    depth_limit_reached: depthLimitReached,
     case_ids: caseEntries.map((c) => c.case_id),
     case_bank_chars: caseEntries.reduce((n, c) => n + c.text.length, 0),
   };
@@ -428,18 +463,55 @@ export function buildAuditCorpus(): AuditCorpusEntry[] {
   return entries;
 }
 
-function main() {
-  const entries = buildAuditCorpus();
+export function writeAuditCorpus(entries: AuditCorpusEntry[] = buildAuditCorpus()) {
   const thin = entries.filter((e) => e.text_chars < 1500);
   const missing = allTopics.filter(
     (t) => t.available !== false && !entries.some((e) => e.topic_id === t.id),
   );
+
+  const quizDeclarations = (
+    readFileSync(resolve(ROOT, "src/data/quizzes.ts"), "utf8").match(/\{\s*question:/g) ?? []
+  ).length;
+  const heldReferences = (
+    readFileSync(resolve(ROOT, "src/data/references.ts"), "utf8").match(/underReview:\s*true/g) ?? []
+  ).length;
+  const coverage = {
+    topic_count: entries.length,
+    case_count: Object.keys(buildCaseDictionary()).length,
+    comprehensive_review: false,
+    note:
+      "Extraction coverage only. Corpus membership, per-topic character budgets and these surface counts do not constitute a clinical review, sign-off or claim that every claim was audited.",
+    truncated: entries
+      .filter((e) => e.truncated)
+      .map((e) => ({
+        topic_id: e.topic_id,
+        text_chars: e.text_chars,
+        text_budget: e.text_budget,
+        truncated_chars: e.truncated_chars,
+      })),
+    label_truncated: entries.filter((e) => e.label_truncated).map((e) => e.topic_id),
+    import_limit_reached: entries.filter((e) => e.import_limit_reached).map((e) => e.topic_id),
+    depth_limit_reached: entries.filter((e) => e.depth_limit_reached).map((e) => e.topic_id),
+    thin: thin.map((e) => ({ topic_id: e.topic_id, text_chars: e.text_chars })),
+    missing_routes: missing.map((t) => t.id),
+    surface_coverage: {
+      quiz_declarations: quizDeclarations,
+      quiz_clinically_reviewed: 0,
+      icu_safety_cards: icuDrugSafetyGroups.reduce((n, g) => n + g.drugs.length, 0),
+      icu_safety_cards_clinically_reviewed: 0,
+      icu_pk_entries: Object.keys(icuDrugPharmacokinetics).length,
+      held_references: heldReferences,
+      note:
+        "Quiz, safety-card and kinetics counts describe what the audit corpus can reach. A source edit or a passing build does not establish clinical review of every question or card.",
+    },
+  };
 
   mkdirSync(dirname(OUT), { recursive: true });
   const corpus = JSON.stringify(
     {
       generated_at: new Date().toISOString(),
       topic_count: entries.length,
+      coverage,
       entries,
       cases: buildCaseDictionary(),
     },
@@ -488,4 +560,4 @@ function main() {
 
 const invokedDirectly =
   typeof process !== "undefined" && process.argv?.[1]?.includes("build-audit-corpus");
-if (invokedDirectly) main();
+if (invokedDirectly) writeAuditCorpus();

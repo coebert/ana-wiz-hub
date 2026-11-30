@@ -1,0 +1,3874 @@
+{
+  "generated_at": "2026-11-30T11:34:39.721Z",
+  "source": {
+    "repository": "coebert/ana-wiz-hub",
+    "topic_count": 192,
+    "extracted_topic_count": 192,
+    "case_count": 124
+  },
+  "native": {
+    "app_id": "6aac4e437f1bfbc772befee2",
+    "reported_topic_count": 152,
+    "reported_stored_notes": 151,
+    "reported_missing_source_ids": 41,
+    "provenance": "AnaesthesiaCore content audit, 30 November 2026 (reported, not re-derived here)",
+    "verified_in_this_repository": false
+  },
+  "viva_deck": {
+    "topics_with_cards": 151,
+    "missing_topic_ids": [
+      "physiology-overview",
+      "renal-system-overview",
+      "cardiovascular-system-overview",
+      "respiratory-system-overview",
+      "paediatric-physiology",
+      "anaesthesia-basics",
+      "paediatric-core",
+      "surgical-protocols",
+      "general-colorectal-surgery",
+      "ventilation-protocols",
+      "peep-management",
+      "icu-discharge-planning",
+      "icu-outcomes",
+      "icu-general-unit",
+      "icu-cardiac-unit",
+      "icu-neuro-unit",
+      "icu-liver-unit",
+      "icu-obstetric-unit",
+      "icu-staffing-ratios",
+      "icu-costs",
+      "icu-length-of-stay",
+      "sepsis-resuscitation",
+      "septic-shock",
+      "metabolic-alkalosis",
+      "critical-care-overview",
+      "icu-inpatient-journey",
+      "hypovolaemia",
+      "peritonitis",
+      "fluid-balance",
+      "dka",
+      "thyroid-storm",
+      "adrenal-crisis",
+      "pituitary-apoplexy",
+      "immunology-intensivists",
+      "pics-follow-up",
+      "operative-steps",
+      "anaesthetic-risk",
+      "thyroid-function",
+      "diabetes-management",
+      "endocrine-tumours",
+      "temperature-ph"
+    ],
+    "note": "Live generated viva-deck coverage in this repository. It is not the native app's stored-note coverage, and a missing card is not evidence that the topic lacks teaching."
+  },
+  "parity_claimed": false,
+  "blocker": "The native app's topic and note data is not present in this repository, so the exact 41 missing source IDs and their native routes cannot be computed here. Each mapping below is marked unverified; this manifest must not be read as parity or as a replacement for the live native teaching.",
+  "topics": [
+    {
+      "topic_id": "si-units-thermodynamics",
+      "title": "SI Units & Thermodynamics",
+      "section": "physics",
+      "section_label": "Physics",
+      "route": "/physics/si-units-thermodynamics",
+      "exam_tags": [
+        "primary"
+      ],
+      "source_revision": "4d7262fb09c364e5f757fe9c5339b4a2804853884398d70ab5fe660efe6e0603",
+      "source_file_count": 4,
+      "case_ids": [
+        "physics-nitrous-cylinder",
+        "physics-perioperative-hypothermia"
+      ],
+      "native_status": "unverified",
+      "native_route_candidate": "/physics/si-units-thermodynamics"
+    },
+    {
+      "topic_id": "math-concepts",
+      "title": "Mathematical Concepts",
+      "section": "physics",
+      "section_label": "Physics",
+      "route": "/physics/math-concepts",
+      "exam_tags": [
+        "primary",
+        "final"
+      ],
+      "source_revision": "815e7cf8513511a40cd59b9427eca709f4d1e0b0988fe72ec71c37104b9478f6",
+      "source_file_count": 4,
+      "case_ids": [],
+      "native_status": "unverified",
+      "native_route_candidate": "/physics/math-concepts"
+    },
+    {
+      "topic_id": "gas-laws",
+      "title": "Gas Laws",
+      "section": "physics",
+      "section_label": "Physics",
+      "route": "/physics/gas-laws",
+      "exam_tags": [
+        "primary",
+        "final"
+      ],
+      "source_revision": "944b1fdffdb5a666152c3db54ebcd41134c3f0abd227a98f0f926fedba7593ed",
+      "source_file_count": 6,
+      "case_ids": [
+        "physics-oxygen-failure",
+        "physics-nitrous-cylinder",
+        "physics-scavenging-failure",
+        "physiology-altitude-hypoxia",
+        "pharmacology-mac-second-gas-elderly"
+      ],
+      "native_status": "unverified",
+      "native_route_candidate": "/physics/gas-laws"
+    },
+    {
+      "topic_id": "electricity-magnetism",
+      "title": "Electricity & Magnetism",
+      "section": "physics",
+      "section_label": "Physics",
+      "route": "/physics/electricity-magnetism",
+      "exam_tags": [
+        "primary",
+        "final"
+      ],
+      "source_revision": "0baca4b72b0a8646c026e7237e59d101b0590029560f05bc490d1a8a2799747f",
+      "source_file_count": 4,
+      "case_ids": [
+        "physics-microshock",
+        "physics-mri-hazards",
+        "physics-diathermy-burn",
+        "physics-defibrillator-impedance",
+        "physics-mri-projectile"
+      ],
+      "native_status": "unverified",
+      "native_route_candidate": "/physics/electricity-magnetism"
+    },
+    {
+      "topic_id": "electrical-safety",
+      "title": "Electrical Safety",
+      "section": "physics",
+      "section_label": "Physics",
+      "route": "/physics/electrical-safety",
+      "exam_tags": [
+        "primary",
+        "final"
+      ],
+      "source_revision": "1d14cce5abb6beef37f5a30f18f12d394389bc4e8ca82e9d142b8cb412446cc4",
+      "source_file_count": 8,
+      "case_ids": [
+        "physics-microshock",
+        "physics-diathermy-burn"
+      ],
+      "native_status": "unverified",
+      "native_route_candidate": "/physics/electrical-safety"
+    },
+    {
+      "topic_id": "defibrillation-pacing",
+      "title": "Defibrillation & Pacing",
+      "section": "physics",
+      "section_label": "Physics",
+      "route": "/physics/defibrillation-pacing",
+      "exam_tags": [
+        "primary",
+        "final",
+        "fficm"
+      ],
+      "source_revision": "d9d9e20e94d24071ef939f1b5cf226a44cda81e649acb2ea8fcf8f5fbf4de97d",
+      "source_file_count": 6,
+      "case_ids": [
+        "physics-microshock",
+        "physics-defibrillator-impedance"
+      ],
+      "native_status": "unverified",
+      "native_route_candidate": "/physics/defibrillation-pacing"
+    },
+    {
+      "topic_id": "optics-light",
+      "title": "Optics & Light",
+      "section": "physics",
+      "section_label": "Physics",
+      "route": "/physics/optics-light",
+      "exam_tags": [
+        "primary",
+        "final"
+      ],
+      "source_revision": "7106a1e2db847de1102ab5088e7031ba8175419476b2d954163c08cb473243a2",
+      "source_file_count": 6,
+      "case_ids": [
+        "physics-airway-fire"
+      ],
+      "native_status": "unverified",
+      "native_route_candidate": "/physics/optics-light"
+    },
+    {
+      "topic_id": "lasers-fibreoptics",
+      "title": "Lasers & Fibreoptics",
+      "section": "physics",
+      "section_label": "Physics",
+      "route": "/physics/lasers-fibreoptics",
+      "exam_tags": [
+        "primary",
+        "final"
+      ],
+      "source_revision": "deb7b24513b9302fc2d0fd4f71224ba6ff2bc10d49478feaede66e18e9ff0c91",
+      "source_file_count": 3,
+      "case_ids": [
+        "physics-airway-fire"
+      ],
+      "native_status": "unverified",
+      "native_route_candidate": "/physics/lasers-fibreoptics"
+    },
+    {
+      "topic_id": "pressure-measurement",
+      "title": "Pressure Measurement",
+      "section": "physics",
+      "section_label": "Physics",
+      "route": "/physics/pressure-measurement",
+      "exam_tags": [
+        "primary",
+        "final"
+      ],
+      "source_revision": "a2c98668c6802cb52f6737701a5ff0de41462e5f898bef99e414f001e13daf66",
+      "source_file_count": 9,
+      "case_ids": [
+        "physics-arterial-damping",
+        "physics-overdamped-vs-resonant",
+        "physics-transducer-levelling-head-injury"
+      ],
+      "native_status": "unverified",
+      "native_route_candidate": "/physics/pressure-measurement"
+    },
+    {
+      "topic_id": "flow-measurement",
+      "title": "Flow & Flowmeters",
+      "section": "physics",
+      "section_label": "Physics",
+      "route": "/physics/flow-measurement",
+      "exam_tags": [
+        "primary"
+      ],
+      "source_revision": "dde4238aa4acc5d498326c37f69c841e56ef51016c2c087623b78e679096eda3",
+      "source_file_count": 9,
+      "case_ids": [],
+      "native_status": "unverified",
+      "native_route_candidate": "/physics/flow-measurement"
+    },
+    {
+      "topic_id": "temperature-measurement",
+      "title": "Temperature Measurement",
+      "section": "physics",
+      "section_label": "Physics",
+      "route": "/physics/temperature-measurement",
+      "exam_tags": [
+        "primary",
+        "final"
+      ],
+      "source_revision": "b06af15da534ff0e13e228e0055fc70ba995124d43524495b07131912f6f5634",
+      "source_file_count": 4,
+      "case_ids": [
+        "physics-perioperative-hypothermia",
+        "pharmacology-malignant-hyperthermia"
+      ],
+      "native_status": "unverified",
+      "native_route_candidate": "/physics/temperature-measurement"
+    },
+    {
+      "topic_id": "humidity-gas-sampling",
+      "title": "Humidity & Gas Analysis",
+      "section": "physics",
+      "section_label": "Physics",
+      "route": "/physics/humidity-gas-sampling",
+      "exam_tags": [
+        "primary",
+        "final"
+      ],
+      "source_revision": "0ea8f29222909a14194502c172c3fed09fabb3ac6699fb62f5cabcb0cbb18f63",
+      "source_file_count": 7,
+      "case_ids": [
+        "physics-hme-failure"
+      ],
+      "native_status": "unverified",
+      "native_route_candidate": "/physics/humidity-gas-sampling"
+    },
+    {
+      "topic_id": "ultrasound-physics",
+      "title": "Ultrasound Physics",
+      "section": "physics",
+      "section_label": "Physics",
+      "route": "/physics/ultrasound-physics",
+      "exam_tags": [
+        "primary",
+        "final",
+        "fficm"
+      ],
+      "source_revision": "57cbc7a693d7ab33e44fa6a709f1b596692516086d9295a9907746dbc97a8879",
+      "source_file_count": 4,
+      "case_ids": [
+        "physics-ultrasound-artefact"
+      ],
+      "native_status": "unverified",
+      "native_route_candidate": "/physics/ultrasound-physics"
+    },
+    {
+      "topic_id": "mri-physics",
+      "title": "MRI Physics",
+      "section": "physics",
+      "section_label": "Physics",
+      "route": "/physics/mri-physics",
+      "exam_tags": [
+        "primary",
+        "final"
+      ],
+      "source_revision": "2fa9c011c982d3eef5b8932986d687bb5120e58524b77e2fd3cfe27fc2be9d11",
+      "source_file_count": 8,
+      "case_ids": [
+        "physics-mri-hazards",
+        "physics-mri-projectile"
+      ],
+      "native_status": "unverified",
+      "native_route_candidate": "/physics/mri-physics"
+    },
+    {
+      "topic_id": "xray-radiation-safety",
+      "title": "X-rays & Radiation Safety",
+      "section": "physics",
+      "section_label": "Physics",
+      "route": "/physics/xray-radiation-safety",
+      "exam_tags": [
+        "primary",
+        "final",
+        "fficm"
+      ],
+      "source_revision": "ba78988924d49daf9811ab584d6383194e2fe642875618f2ab560df4b4b72836",
+      "source_file_count": 9,
+      "case_ids": [
+        "physics-radiation-dose"
+      ],
+      "native_status": "unverified",
+      "native_route_candidate": "/physics/xray-radiation-safety"
+    },
+    {
+      "topic_id": "equipment-monitoring",
+      "title": "Anaesthetic Equipment & Monitoring",
+      "section": "physics",
+      "section_label": "Physics",
+      "route": "/physics/equipment-monitoring",
+      "exam_tags": [
+        "primary",
+        "final",
+        "fficm"
+      ],
+      "source_revision": "61acd066ef1902060c23110641603bb86c37917eed44bcf3530a21e4cd3f38c2",
+      "source_file_count": 10,
+      "case_ids": [
+        "physics-oximetry-pigment",
+        "physics-capnogram-shape",
+        "physics-arterial-damping",
+        "physics-mri-hazards",
+        "physics-overdamped-vs-resonant",
+        "physics-thermodilution-error",
+        "physics-oxygen-failure",
+        "physics-soda-lime-exhaustion",
+        "physics-nitrous-cylinder",
+        "physics-perioperative-hypothermia",
+        "physics-ultrasound-artefact",
+        "physics-hme-failure",
+        "physics-vaporiser-wrong-agent",
+        "physics-transducer-levelling-head-injury",
+        "physics-mri-projectile"
+      ],
+      "native_status": "unverified",
+      "native_route_candidate": "/physics/equipment-monitoring"
+    },
+    {
+      "topic_id": "vaporisers",
+      "title": "Anaesthetic Vaporisers",
+      "section": "physics",
+      "section_label": "Physics",
+      "route": "/physics/vaporisers",
+      "exam_tags": [
+        "primary",
+        "final",
+        "fficm"
+      ],
+      "source_revision": "a7faf91f33ed5e8926e3fe1a77276e3427f316c8872cbdc7171b45111a3e21f1",
+      "source_file_count": 4,
+      "case_ids": [
+        "physics-vaporiser-wrong-agent",
+        "pharmacology-mac-second-gas-elderly"
+      ],
+      "native_status": "unverified",
+      "native_route_candidate": "/physics/vaporisers"
+    },
+    {
+      "topic_id": "breathing-circuits",
+      "title": "Anaesthetic Breathing Systems",
+      "section": "physics",
+      "section_label": "Physics",
+      "route": "/physics/breathing-circuits",
+      "exam_tags": [
+        "primary",
+        "final",
+        "fficm"
+      ],
+      "source_revision": "1b382d629deaa10acc603b9611e8f2521b7b8f0ab116f71c160de73810cd147b",
+      "source_file_count": 4,
+      "case_ids": [
+        "physics-soda-lime-exhaustion",
+        "physics-hme-failure",
+        "physics-scavenging-failure"
+      ],
+      "native_status": "unverified",
+      "native_route_candidate": "/physics/breathing-circuits"
+    },
+    {
+      "topic_id": "ventilator-modes",
+      "title": "Ventilator Modes",
+      "section": "physics",
+      "section_label": "Physics",
+      "route": "/physics/ventilator-modes",
+      "exam_tags": [
+        "final",
+        "fficm"
+      ],
+      "source_revision": "76b247a2be62fff1ce52bde872df4dee041701201ba8aac05456a4cfd2f9d8be",
+      "source_file_count": 2,
+      "case_ids": [],
+      "native_status": "unverified",
+      "native_route_candidate": "/physics/ventilator-modes"
+    },
+    {
+      "topic_id": "capnography",
+      "title": "Capnography",
+      "section": "physics",
+      "section_label": "Physics",
+      "route": "/physics/capnography",
+      "exam_tags": [
+        "primary",
+        "final",
+        "fficm"
+      ],
+      "source_revision": "60c8313ac3a06b7b8afb6ecd2312b64b1b5198ae089d2b8993038e31692c7f26",
+      "source_file_count": 2,
+      "case_ids": [
+        "physics-capnogram-shape",
+        "physics-soda-lime-exhaustion"
+      ],
+      "native_status": "unverified",
+      "native_route_candidate": "/physics/capnography"
+    },
+    {
+      "topic_id": "clinical-measurement",
+      "title": "Clinical Measurement",
+      "section": "physics",
+      "section_label": "Physics",
+      "route": "/physics/clinical-measurement",
+      "exam_tags": [
+        "primary",
+        "final",
+        "fficm"
+      ],
+      "source_revision": "f90ff214a63bb9242f4d7c059ad105a78d38c9a963fb7830b9798f0436a81f6c",
+      "source_file_count": 4,
+      "case_ids": [
+        "physics-oximetry-pigment",
+        "physics-capnogram-shape",
+        "physics-arterial-damping",
+        "physics-overdamped-vs-resonant",
+        "physics-thermodilution-error"
+      ],
+      "native_status": "unverified",
+      "native_route_candidate": "/physics/clinical-measurement"
+    },
+    {
+      "topic_id": "pulse-oximetry",
+      "title": "Pulse Oximetry & Capnography",
+      "section": "physics",
+      "section_label": "Physics",
+      "route": "/physics/pulse-oximetry",
+      "exam_tags": [
+        "primary",
+        "final",
+        "fficm"
+      ],
+      "source_revision": "e1b75d7a2e11f8f53761cb74edf4db4f4a3eac0fb1bd7036cbe999c722f9585b",
+      "source_file_count": 4,
+      "case_ids": [
+        "physics-oximetry-pigment",
+        "physiology-oxygen-dissociation"
+      ],
+      "native_status": "unverified",
+      "native_route_candidate": "/physics/pulse-oximetry"
+    },
+    {
+      "topic_id": "abg-analyser",
+      "title": "ABG Analyser & Gas Measurement",
+      "section": "physics",
+      "section_label": "Physics",
+      "route": "/physics/abg-analyser",
+      "exam_tags": [
+        "primary",
+        "final"
+      ],
+      "source_revision": "d202133c50c27c0f5b7f9dd51f0a6752c196d489c13d8e0f32a0a1d4741fa6dd",
+      "source_file_count": 4,
+      "case_ids": [
+        "physiology-oxygen-dissociation"
+      ],
+      "native_status": "unverified",
+      "native_route_candidate": "/physics/abg-analyser"
+    },
+    {
+      "topic_id": "depth-of-anaesthesia",
+      "title": "Depth of Anaesthesia Monitoring",
+      "section": "physics",
+      "section_label": "Physics",
+      "route": "/physics/depth-of-anaesthesia",
+      "exam_tags": [
+        "primary",
+        "final",
+        "fficm"
+      ],
+      "source_revision": "33b45bb9cc0db675e78851cc39db07e9b04f7719cf7fe658219a0d4b87cca27b",
+      "source_file_count": 7,
+      "case_ids": [
+        "pharmacology-tiva-obesity"
+      ],
+      "native_status": "unverified",
+      "native_route_candidate": "/physics/depth-of-anaesthesia"
+    },
+    {
+      "topic_id": "statistics-ebm",
+      "title": "Statistics & Evidence-Based Medicine",
+      "section": "physics",
+      "section_label": "Physics",
+      "route": "/physics/statistics-ebm",
+      "exam_tags": [
+        "primary",
+        "final",
+        "fficm"
+      ],
+      "source_revision": "df8387010a015867e4533dd3f174ce753a78c223fbac9ef4e756080bbaa75ff0",
+      "source_file_count": 6,
+      "case_ids": [],
+      "native_status": "unverified",
+      "native_route_candidate": "/physics/statistics-ebm"
+    },
+    {
+      "topic_id": "physiology-overview",
+      "title": "Physiology Overview: Homeostasis, Feedback & Organ Systems",
+      "section": "physiology",
+      "section_label": "Physiology",
+      "route": "/physiology/physiology-overview",
+      "exam_tags": [
+        "primary",
+        "final",
+        "fficm"
+      ],
+      "source_revision": "51a5cc48b9c70c48e7280c3a5898846a9fda5867efc4bf5dc50cbd61361db99d",
+      "source_file_count": 2,
+      "case_ids": [],
+      "native_status": "unverified",
+      "native_route_candidate": "/physiology/physiology-overview"
+    },
+    {
+      "topic_id": "renal-system-overview",
+      "title": "Renal System Overview: Filtration, Concentration & Hormonal Control",
+      "section": "physiology",
+      "section_label": "Physiology",
+      "route": "/physiology/renal-system-overview",
+      "exam_tags": [
+        "primary",
+        "final",
+        "fficm"
+      ],
+      "source_revision": "5c9c635c24c27542de9057b8d5fc0e0388a54554408dbfa1d0824d23efbb85ff",
+      "source_file_count": 2,
+      "case_ids": [],
+      "native_status": "unverified",
+      "native_route_candidate": "/physiology/renal-system-overview"
+    },
+    {
+      "topic_id": "cardiovascular-system-overview",
+      "title": "Cardiovascular System Overview: Cardiac Output & Blood Pressure",
+      "section": "physiology",
+      "section_label": "Physiology",
+      "route": "/physiology/cardiovascular-system-overview",
+      "exam_tags": [
+        "primary",
+        "final",
+        "fficm"
+      ],
+      "source_revision": "c303ef1654db0adafbae287be2761a1f5e3a2cd8499f9e860c04fac9bc610647",
+      "source_file_count": 2,
+      "case_ids": [],
+      "native_status": "unverified",
+      "native_route_candidate": "/physiology/cardiovascular-system-overview"
+    },
+    {
+      "topic_id": "respiratory-system-overview",
+      "title": "Respiratory System Overview: Ventilation, Gas Exchange & Transport",
+      "section": "physiology",
+      "section_label": "Physiology",
+      "route": "/physiology/respiratory-system-overview",
+      "exam_tags": [
+        "primary",
+        "final",
+        "fficm"
+      ],
+      "source_revision": "0c3a506932b15f6cddef2838f74c76dff2df525808090862ae5b7a3d8d2fa35f",
+      "source_file_count": 2,
+      "case_ids": [],
+      "native_status": "unverified",
+      "native_route_candidate": "/physiology/respiratory-system-overview"
+    },
+    {
+      "topic_id": "cardiac-cycle",
+      "title": "The Cardiac Cycle",
+      "section": "physiology",
+      "section_label": "Physiology",
+      "route": "/physiology/cardiac-cycle",
+      "exam_tags": [
+        "primary",
+        "final",
+        "fficm"
+      ],
+      "source_revision": "b1e25752bba0a3927a45e70423a5dc23cb205d01a08e4a7ade3f81423da3c861",
+      "source_file_count": 9,
+      "case_ids": [
+        "physiology-aortic-stenosis",
+        "physiology-tamponade",
+        "physiology-autonomic-neuropathy",
+        "physiology-diastolic-dysfunction",
+        "paed-fontan-appendicectomy",
+        "paed-tet-spell"
+      ],
+      "native_status": "unverified",
+      "native_route_candidate": "/physiology/cardiac-cycle"
+    },
+    {
+      "topic_id": "cardiac-electrophysiology",
+      "title": "Cardiac Electrophysiology",
+      "section": "physiology",
+      "section_label": "Physiology",
+      "route": "/physiology/cardiac-electrophysiology",
+      "exam_tags": [
+        "primary",
+        "final",
+        "fficm"
+      ],
+      "source_revision": "edec2732b0e7ea71522d137ef29411c67e82bdf5dee719bebfa3ecbf3cd1ba80",
+      "source_file_count": 14,
+      "case_ids": [
+        "physiology-long-qt",
+        "pharmacology-arrhythmia-drugs",
+        "pharmacology-tox-tca-adolescent"
+      ],
+      "native_status": "unverified",
+      "native_route_candidate": "/physiology/cardiac-electrophysiology"
+    },
+    {
+      "topic_id": "starling-forces",
+      "title": "Starling Forces & Fluid Exchange",
+      "section": "physiology",
+      "section_label": "Physiology",
+      "route": "/physiology/starling-forces",
+      "exam_tags": [
+        "primary",
+        "final",
+        "fficm"
+      ],
+      "source_revision": "5f42e0a4c03b07874af355308b2c314853d40cedc0960f21a3b952caf24ca55c",
+      "source_file_count": 4,
+      "case_ids": [
+        "physiology-tamponade",
+        "physiology-preeclampsia"
+      ],
+      "native_status": "unverified",
+      "native_route_candidate": "/physiology/starling-forces"
+    },
+    {
+      "topic_id": "lung-mechanics",
+      "title": "Lung Mechanics",
+      "section": "physiology",
+      "section_label": "Physiology",
+      "route": "/physiology/lung-mechanics",
+      "exam_tags": [
+        "primary",
+        "final",
+        "fficm"
+      ],
+      "source_revision": "0d10ec8b6b35282d0911e2cd552a73c0e9ac2f069430a0d9c70996d1325bccad",
+      "source_file_count": 20,
+      "case_ids": [
+        "physiology-one-lung",
+        "physiology-laparoscopy-compliance",
+        "physiology-altitude-hypoxia",
+        "physiology-cerebral-autoregulation",
+        "icu-ards-proning",
+        "icu-asthma-autopeep"
+      ],
+      "native_status": "unverified",
+      "native_route_candidate": "/physiology/lung-mechanics"
+    },
+    {
+      "topic_id": "ventilation-perfusion",
+      "title": "Ventilation-Perfusion Matching",
+      "section": "physiology",
+      "section_label": "Physiology",
+      "route": "/physiology/ventilation-perfusion",
+      "exam_tags": [
+        "primary",
+        "final",
+        "fficm"
+      ],
+      "source_revision": "6fcc593cc730e2f00975c367544c0f65fc67a0f75268af217853d768defcfd1d",
+      "source_file_count": 3,
+      "case_ids": [
+        "physiology-one-lung",
+        "physiology-altitude-hypoxia",
+        "icu-ards-proning"
+      ],
+      "native_status": "unverified",
+      "native_route_candidate": "/physiology/ventilation-perfusion"
+    },
+    {
+      "topic_id": "oxygen-haemoglobin",
+      "title": "Oxygen-Haemoglobin Dissociation",
+      "section": "physiology",
+      "section_label": "Physiology",
+      "route": "/physiology/oxygen-haemoglobin",
+      "exam_tags": [
+        "primary",
+        "final",
+        "fficm"
+      ],
+      "source_revision": "f4dfc4b2d826ae4fa779426aa50170a43bb4183b839e466a0ee0abe5108f88de",
+      "source_file_count": 3,
+      "case_ids": [
+        "physics-oximetry-pigment",
+        "physiology-oxygen-dissociation",
+        "physiology-altitude-hypoxia"
+      ],
+      "native_status": "unverified",
+      "native_route_candidate": "/physiology/oxygen-haemoglobin"
+    },
+    {
+      "topic_id": "autonomic-nervous",
+      "title": "Autonomic Nervous System",
+      "section": "physiology",
+      "section_label": "Physiology",
+      "route": "/physiology/autonomic-nervous",
+      "exam_tags": [
+        "primary",
+        "final"
+      ],
+      "source_revision": "22b95497c8599d5327fe1edba41687d8910b3eb6929606758f513820b35c6a06",
+      "source_file_count": 4,
+      "case_ids": [
+        "physiology-dysreflexia",
+        "physiology-autonomic-neuropathy"
+      ],
+      "native_status": "unverified",
+      "native_route_candidate": "/physiology/autonomic-nervous"
+    },
+    {
+      "topic_id": "neuromuscular",
+      "title": "Neuromuscular Transmission",
+      "section": "physiology",
+      "section_label": "Physiology",
+      "route": "/physiology/neuromuscular",
+      "exam_tags": [
+        "primary",
+        "final"
+      ],
+      "source_revision": "f5214de988cf7c708d3165410e40c3336a3cb9e168003b662d40ce85d1536c26",
+      "source_file_count": 4,
+      "case_ids": [
+        "physiology-residual-block",
+        "physiology-nmj-myasthenia-lambert-eaton",
+        "pharmacology-reversal-choice",
+        "pharmacology-sux-apnoea",
+        "pharmacology-nmb-anaphylaxis",
+        "pharmacology-sugammadex-vs-neostigmine"
+      ],
+      "native_status": "unverified",
+      "native_route_candidate": "/physiology/neuromuscular"
+    },
+    {
+      "topic_id": "renal-physiology",
+      "title": "Renal Physiology",
+      "section": "physiology",
+      "section_label": "Physiology",
+      "route": "/physiology/renal-physiology",
+      "exam_tags": [
+        "primary",
+        "final",
+        "fficm"
+      ],
+      "source_revision": "351eb2e6444d3097c6143db40fe880422a9a91d40cbbf9a92f49875d0750bbd3",
+      "source_file_count": 14,
+      "case_ids": [
+        "physiology-postop-oliguria",
+        "physiology-siadh-diabetes-insipidus",
+        "pharmacology-tox-lithium-dialysis",
+        "icu-aki-rrt",
+        "txa-renal"
+      ],
+      "native_status": "unverified",
+      "native_route_candidate": "/physiology/renal-physiology"
+    },
+    {
+      "topic_id": "gi-physiology",
+      "title": "Gastrointestinal Physiology",
+      "section": "physiology",
+      "section_label": "Physiology",
+      "route": "/physiology/gi-physiology",
+      "exam_tags": [
+        "primary",
+        "final"
+      ],
+      "source_revision": "dd22629e252555fa754149bcf960ec0c4ae30ca0f3499666ce5eff9e14081ba0",
+      "source_file_count": 3,
+      "case_ids": [],
+      "native_status": "unverified",
+      "native_route_candidate": "/physiology/gi-physiology"
+    },
+    {
+      "topic_id": "hepatic-physiology",
+      "title": "Hepatic Physiology",
+      "section": "physiology",
+      "section_label": "Physiology",
+      "route": "/physiology/hepatic-physiology",
+      "exam_tags": [
+        "primary",
+        "final",
+        "fficm"
+      ],
+      "source_revision": "08b111ef556302a22fc540161d2887a8b5f15219c3685b92470f89ff52e80dad",
+      "source_file_count": 5,
+      "case_ids": [
+        "physiology-liver-coagulopathy",
+        "pharmacology-hepatic-drug-handling",
+        "pharmacology-warfarin-enzyme-interaction",
+        "icu-paracetamol-overdose"
+      ],
+      "native_status": "unverified",
+      "native_route_candidate": "/physiology/hepatic-physiology"
+    },
+    {
+      "topic_id": "endocrine-physiology",
+      "title": "Endocrine Physiology",
+      "section": "physiology",
+      "section_label": "Physiology",
+      "route": "/physiology/endocrine-physiology",
+      "exam_tags": [
+        "primary",
+        "final"
+      ],
+      "source_revision": "ac713532046552257b74920d52f373473a0ee9dffc37c17e269601cf8e161908",
+      "source_file_count": 3,
+      "case_ids": [
+        "physiology-siadh-diabetes-insipidus",
+        "steroid-colectomy",
+        "steroid-inhaled",
+        "steroid-addisons",
+        "steroid-joint",
+        "phaeo-prep",
+        "phaeo-beta",
+        "phaeo-handling",
+        "phaeo-recovery",
+        "steroid-dental",
+        "steroid-pituitary",
+        "phaeo-pregnancy",
+        "phaeo-incidental"
+      ],
+      "native_status": "unverified",
+      "native_route_candidate": "/physiology/endocrine-physiology"
+    },
+    {
+      "topic_id": "haematology-immunity",
+      "title": "Haematology & Immunity",
+      "section": "physiology",
+      "section_label": "Physiology",
+      "route": "/physiology/haematology-immunity",
+      "exam_tags": [
+        "primary",
+        "final",
+        "fficm"
+      ],
+      "source_revision": "4f581a1a17f0c5c48b8dbd563f97faf1a34576cca9368c170394837c4617bf15",
+      "source_file_count": 9,
+      "case_ids": [
+        "icu-neutropenic-sepsis",
+        "icu-asplenic-infection",
+        "txa-trauma",
+        "txa-pph",
+        "txa-elective",
+        "txa-dic",
+        "txa-renal",
+        "txa-cardiac"
+      ],
+      "native_status": "unverified",
+      "native_route_candidate": "/physiology/haematology-immunity"
+    },
+    {
+      "topic_id": "maternal-physiology",
+      "title": "Maternal Physiology",
+      "section": "physiology",
+      "section_label": "Physiology",
+      "route": "/physiology/maternal-physiology",
+      "exam_tags": [
+        "primary",
+        "final"
+      ],
+      "source_revision": "6737ba11d7984fa48eaa994c034b787a0ec17b23997998c30ce0afaf177a6822",
+      "source_file_count": 3,
+      "case_ids": [
+        "physiology-preeclampsia",
+        "physiology-neonatal-transition"
+      ],
+      "native_status": "unverified",
+      "native_route_candidate": "/physiology/maternal-physiology"
+    },
+    {
+      "topic_id": "foetal-circulation",
+      "title": "Foetal Circulation",
+      "section": "physiology",
+      "section_label": "Physiology",
+      "route": "/physiology/foetal-circulation",
+      "exam_tags": [
+        "primary",
+        "final"
+      ],
+      "source_revision": "c19406813265e30fc7d64302f412f502d7d06ef47405ab24f6173eb8aa1d4e9a",
+      "source_file_count": 4,
+      "case_ids": [
+        "physiology-neonatal-transition"
+      ],
+      "native_status": "unverified",
+      "native_route_candidate": "/physiology/foetal-circulation"
+    },
+    {
+      "topic_id": "paediatric-physiology",
+      "title": "Paediatric Physiology",
+      "section": "physiology",
+      "section_label": "Physiology",
+      "route": "/physiology/paediatric-physiology",
+      "exam_tags": [
+        "primary",
+        "final"
+      ],
+      "source_revision": "96b62589808e30c595232da3a9d5dbd305c46520b2f2fc44fb69a9e4e1f76fde",
+      "source_file_count": 1,
+      "case_ids": [
+        "icu-paed-neonatal-resuscitation",
+        "icu-paed-neonatal-septic-shock",
+        "icu-paed-major-trauma",
+        "icu-paed-burns"
+      ],
+      "native_status": "unverified",
+      "native_route_candidate": "/physiology/paediatric-physiology"
+    },
+    {
+      "topic_id": "pharmacokinetics",
+      "title": "Pharmacokinetic Principles",
+      "section": "pharmacology",
+      "section_label": "Pharmacology",
+      "route": "/pharmacology/pharmacokinetics",
+      "exam_tags": [
+        "primary",
+        "final",
+        "fficm"
+      ],
+      "source_revision": "e1c68c3e235a8c3f6161be41d6f1d3bda6514d3f59b2e9b4cc1d42a1b7dc4491",
+      "source_file_count": 6,
+      "case_ids": [
+        "pharmacology-tiva-obesity",
+        "pharmacology-reversal-choice",
+        "pharmacology-antimicrobial-dosing",
+        "pharmacology-sux-apnoea",
+        "pharmacology-mac-second-gas-elderly",
+        "pharmacology-hepatic-drug-handling",
+        "pharmacology-vancomycin-tdm",
+        "pharmacology-warfarin-enzyme-interaction",
+        "pharmacology-sugammadex-vs-neostigmine",
+        "pharmacology-apixaban-emergency-reversal",
+        "pharmacology-crrt-drug-dosing",
+        "pharmacology-tox-paracetamol-child",
+        "pharmacology-tox-lithium-dialysis",
+        "pharmacology-tox-paediatric-last",
+        "txa-elective",
+        "txa-renal",
+        "txa-cardiac"
+      ],
+      "native_status": "unverified",
+      "native_route_candidate": "/pharmacology/pharmacokinetics"
+    },
+    {
+      "topic_id": "pharmacodynamics",
+      "title": "Pharmacodynamics & Drug Receptors",
+      "section": "pharmacology",
+      "section_label": "Pharmacology",
+      "route": "/pharmacology/pharmacodynamics",
+      "exam_tags": [
+        "primary",
+        "final"
+      ],
+      "source_revision": "c40fcbfae16791212719890e33808504b2f6224f0949e9ad127208a0a5025cad",
+      "source_file_count": 5,
+      "case_ids": [
+        "pharmacology-vasopressor-choice",
+        "pharmacology-antimicrobial-dosing",
+        "pharmacology-vasoplegic-shock",
+        "pharmacology-clozapine-perioperative",
+        "pharmacology-tox-tca-adolescent",
+        "pharmacology-tox-ccb-hiet",
+        "phaeo-prep",
+        "phaeo-beta"
+      ],
+      "native_status": "unverified",
+      "native_route_candidate": "/pharmacology/pharmacodynamics"
+    },
+    {
+      "topic_id": "iv-anaesthetics",
+      "title": "Intravenous Anaesthetic Agents",
+      "section": "pharmacology",
+      "section_label": "Pharmacology",
+      "route": "/pharmacology/iv-anaesthetics",
+      "exam_tags": [
+        "primary",
+        "final",
+        "fficm"
+      ],
+      "source_revision": "bcb08a47e3e6c01dd076a5ab88e4144c37b744708827e5bb37841b5df81fa39f",
+      "source_file_count": 14,
+      "case_ids": [
+        "pharmacology-icu-sedation"
+      ],
+      "native_status": "unverified",
+      "native_route_candidate": "/pharmacology/iv-anaesthetics"
+    },
+    {
+      "topic_id": "volatile-agents",
+      "title": "Volatile Anaesthetic Agents",
+      "section": "pharmacology",
+      "section_label": "Pharmacology",
+      "route": "/pharmacology/volatile-agents",
+      "exam_tags": [
+        "primary",
+        "final"
+      ],
+      "source_revision": "01ce1d6d01cc391bc2bd6980e7aac15eb961cdd781b89587e28690168bb943e6",
+      "source_file_count": 6,
+      "case_ids": [
+        "physics-vaporiser-wrong-agent",
+        "physiology-one-lung",
+        "pharmacology-malignant-hyperthermia",
+        "pharmacology-mac-second-gas-elderly"
+      ],
+      "native_status": "unverified",
+      "native_route_candidate": "/pharmacology/volatile-agents"
+    },
+    {
+      "topic_id": "muscle-relaxants",
+      "title": "Neuromuscular Blocking Agents",
+      "section": "pharmacology",
+      "section_label": "Pharmacology",
+      "route": "/pharmacology/muscle-relaxants",
+      "exam_tags": [
+        "primary",
+        "final"
+      ],
+      "source_revision": "34fbeb7bb9509bea653f8a0dbd1578cc7e19c999c86cb726a177cf45e4c6c5d2",
+      "source_file_count": 7,
+      "case_ids": [
+        "physiology-residual-block",
+        "physiology-nmj-myasthenia-lambert-eaton",
+        "pharmacology-malignant-hyperthermia",
+        "pharmacology-reversal-choice",
+        "pharmacology-sux-apnoea",
+        "pharmacology-nmb-anaphylaxis",
+        "pharmacology-sugammadex-vs-neostigmine"
+      ],
+      "native_status": "unverified",
+      "native_route_candidate": "/pharmacology/muscle-relaxants"
+    },
+    {
+      "topic_id": "rocuronium",
+      "title": "Rocuronium",
+      "section": "pharmacology",
+      "section_label": "Pharmacology",
+      "route": "/pharmacology/rocuronium",
+      "exam_tags": [
+        "primary",
+        "final"
+      ],
+      "source_revision": "874c816d8c2e9ecfb83aa4d78a33aa33123b4749f8637cdba617577e987f1b9d",
+      "source_file_count": 5,
+      "case_ids": [
+        "physiology-residual-block",
+        "physiology-nmj-myasthenia-lambert-eaton",
+        "pharmacology-reversal-choice",
+        "pharmacology-sugammadex-vs-neostigmine"
+      ],
+      "native_status": "unverified",
+      "native_route_candidate": "/pharmacology/rocuronium"
+    },
+    {
+      "topic_id": "local-anaesthetics",
+      "title": "Local Anaesthetic Agents",
+      "section": "pharmacology",
+      "section_label": "Pharmacology",
+      "route": "/pharmacology/local-anaesthetics",
+      "exam_tags": [
+        "primary",
+        "final"
+      ],
+      "source_revision": "912e88a6fd851a816fabf08f30a29f320f1d60282415d8bef39a174904bfef4f",
+      "source_file_count": 8,
+      "case_ids": [
+        "pharmacology-la-toxicity",
+        "pharmacology-last-lipid-rescue",
+        "pharmacology-tox-paediatric-last"
+      ],
+      "native_status": "unverified",
+      "native_route_candidate": "/pharmacology/local-anaesthetics"
+    },
+    {
+      "topic_id": "opioids",
+      "title": "Opioid Pharmacology",
+      "section": "pharmacology",
+      "section_label": "Pharmacology",
+      "route": "/pharmacology/opioids",
+      "exam_tags": [
+        "primary",
+        "final",
+        "fficm"
+      ],
+      "source_revision": "fa57f6d739621893fea6ebbb18af29f34bb9b777b97be671900e6787ec3b3c92",
+      "source_file_count": 14,
+      "case_ids": [
+        "pharmacology-opioid-tolerance",
+        "pharmacology-paediatric-analgesia",
+        "pharmacology-serotonin-syndrome"
+      ],
+      "native_status": "unverified",
+      "native_route_candidate": "/pharmacology/opioids"
+    },
+    {
+      "topic_id": "nsaids-paracetamol",
+      "title": "NSAIDs & Paracetamol",
+      "section": "pharmacology",
+      "section_label": "Pharmacology",
+      "route": "/pharmacology/nsaids-paracetamol",
+      "exam_tags": [
+        "primary",
+        "final"
+      ],
+      "source_revision": "ba2783168ebd27959b03064cd4939847de9a0b0374ec3e6ae2c91994689b9f00",
+      "source_file_count": 4,
+      "case_ids": [
+        "physiology-postop-oliguria",
+        "pharmacology-paediatric-analgesia"
+      ],
+      "native_status": "unverified",
+      "native_route_candidate": "/pharmacology/nsaids-paracetamol"
+    },
+    {
+      "topic_id": "vasoactive-agents",
+      "title": "Vasoactive & Inotropic Agents",
+      "section": "pharmacology",
+      "section_label": "Pharmacology",
+      "route": "/pharmacology/vasoactive-agents",
+      "exam_tags": [
+        "primary",
+        "final",
+        "fficm"
+      ],
+      "source_revision": "f23458caa1e18cb5a79f0552d7c12933b007c58844d25b78f49070e599921be5",
+      "source_file_count": 5,
+      "case_ids": [
+        "pharmacology-vasopressor-choice",
+        "pharmacology-vasoplegic-shock",
+        "pharmacology-tox-ccb-hiet",
+        "icu-asthma-autopeep",
+        "icu-paediatric-septic-shock",
+        "icu-paed-septic-shock-escalation",
+        "icu-paed-neonatal-septic-shock",
+        "icu-paed-sepsis-ward-escalation"
+      ],
+      "native_status": "unverified",
+      "native_route_candidate": "/pharmacology/vasoactive-agents"
+    },
+    {
+      "topic_id": "antiarrhythmics",
+      "title": "Antiarrhythmic Drugs",
+      "section": "pharmacology",
+      "section_label": "Pharmacology",
+      "route": "/pharmacology/antiarrhythmics",
+      "exam_tags": [
+        "primary",
+        "final",
+        "fficm"
+      ],
+      "source_revision": "8626a6d941cc0d7818a6a1da01c812ad57224142b21775bbb6f705cab76f86bd",
+      "source_file_count": 3,
+      "case_ids": [
+        "physiology-long-qt",
+        "pharmacology-arrhythmia-drugs"
+      ],
+      "native_status": "unverified",
+      "native_route_candidate": "/pharmacology/antiarrhythmics"
+    },
+    {
+      "topic_id": "anticoagulants",
+      "title": "Anticoagulant Pharmacology",
+      "section": "pharmacology",
+      "section_label": "Pharmacology",
+      "route": "/pharmacology/anticoagulants",
+      "exam_tags": [
+        "primary",
+        "final",
+        "fficm"
+      ],
+      "source_revision": "fddf160bb97cf39087d52d81df6c326d2767ca6e36468baf5601658bab7374ce",
+      "source_file_count": 4,
+      "case_ids": [
+        "physiology-liver-coagulopathy",
+        "pharmacology-anticoagulant-reversal",
+        "pharmacology-warfarin-enzyme-interaction",
+        "pharmacology-apixaban-emergency-reversal",
+        "icu-massive-transfusion"
+      ],
+      "native_status": "unverified",
+      "native_route_candidate": "/pharmacology/anticoagulants"
+    },
+    {
+      "topic_id": "antimicrobials-pharm",
+      "title": "Antimicrobials",
+      "section": "pharmacology",
+      "section_label": "Pharmacology",
+      "route": "/pharmacology/antimicrobials-pharm",
+      "exam_tags": [
+        "primary",
+        "final",
+        "fficm"
+      ],
+      "source_revision": "22a79740e18a450afe16f4e96568b9af8d2738c9f194c9e4c8574b51ccdc43cd",
+      "source_file_count": 16,
+      "case_ids": [],
+      "native_status": "unverified",
+      "native_route_candidate": "/pharmacology/antimicrobials-pharm"
+    },
+    {
+      "topic_id": "antiemetics",
+      "title": "Antiemetics",
+      "section": "pharmacology",
+      "section_label": "Pharmacology",
+      "route": "/pharmacology/antiemetics",
+      "exam_tags": [
+        "primary",
+        "final"
+      ],
+      "source_revision": "cf645fbc08fb45feb07854e31eea6cfa4c17411f98167bc7b0af31c2571f324b",
+      "source_file_count": 3,
+      "case_ids": [
+        "physiology-long-qt"
+      ],
+      "native_status": "unverified",
+      "native_route_candidate": "/pharmacology/antiemetics"
+    },
+    {
+      "topic_id": "corticosteroids",
+      "title": "Corticosteroids & Endocrine Pharmacology",
+      "section": "pharmacology",
+      "section_label": "Pharmacology",
+      "route": "/pharmacology/corticosteroids",
+      "exam_tags": [
+        "primary",
+        "final",
+        "fficm"
+      ],
+      "source_revision": "b82aca714f1354e9bfdcc7e576abc29b69b3eb40736a8fd56fd6e6f606802534",
+      "source_file_count": 5,
+      "case_ids": [
+        "steroid-colectomy",
+        "steroid-inhaled",
+        "steroid-addisons",
+        "steroid-joint",
+        "steroid-dental",
+        "steroid-pituitary"
+      ],
+      "native_status": "unverified",
+      "native_route_candidate": "/pharmacology/corticosteroids"
+    },
+    {
+      "topic_id": "head-neck-anatomy",
+      "title": "Head, Neck & Airway Anatomy",
+      "section": "anatomy",
+      "section_label": "Anatomy",
+      "route": "/anatomy/head-neck-anatomy",
+      "exam_tags": [
+        "primary",
+        "final"
+      ],
+      "source_revision": "e58a6ae91eb456b893f58665c60ea49b390c01ebf7e547d23f62cf96eb8f9bf6",
+      "source_file_count": 18,
+      "case_ids": [],
+      "native_status": "unverified",
+      "native_route_candidate": "/anatomy/head-neck-anatomy"
+    },
+    {
+      "topic_id": "neuroanatomy",
+      "title": "Neuroanatomy",
+      "section": "anatomy",
+      "section_label": "Anatomy",
+      "route": "/anatomy/neuroanatomy",
+      "exam_tags": [
+        "primary",
+        "final",
+        "fficm"
+      ],
+      "source_revision": "eaac26520b149326f71863fb0eb008526b7313b16e0acb919eff4dea27454560",
+      "source_file_count": 13,
+      "case_ids": [
+        "icu-tbi-neuroprotection"
+      ],
+      "native_status": "unverified",
+      "native_route_candidate": "/anatomy/neuroanatomy"
+    },
+    {
+      "topic_id": "spinal-anatomy",
+      "title": "Vertebral Column & Spinal Cord",
+      "section": "anatomy",
+      "section_label": "Anatomy",
+      "route": "/anatomy/spinal-anatomy",
+      "exam_tags": [
+        "primary",
+        "final"
+      ],
+      "source_revision": "87158196d37070ee3ebf4141f70de38917f9a5c5975daeac1d629b0dc89dd02f",
+      "source_file_count": 13,
+      "case_ids": [
+        "physiology-dysreflexia"
+      ],
+      "native_status": "unverified",
+      "native_route_candidate": "/anatomy/spinal-anatomy"
+    },
+    {
+      "topic_id": "thoracic-anatomy",
+      "title": "Thoracic Anatomy",
+      "section": "anatomy",
+      "section_label": "Anatomy",
+      "route": "/anatomy/thoracic-anatomy",
+      "exam_tags": [
+        "primary",
+        "final"
+      ],
+      "source_revision": "88abbb33dbfd78b3660f29e749c08a803e740c74b55d427055720f36752ebff2",
+      "source_file_count": 11,
+      "case_ids": [
+        "physiology-one-lung"
+      ],
+      "native_status": "unverified",
+      "native_route_candidate": "/anatomy/thoracic-anatomy"
+    },
+    {
+      "topic_id": "cardiac-anatomy",
+      "title": "Cardiac & Great Vessel Anatomy",
+      "section": "anatomy",
+      "section_label": "Anatomy",
+      "route": "/anatomy/cardiac-anatomy",
+      "exam_tags": [
+        "primary",
+        "final",
+        "fficm"
+      ],
+      "source_revision": "264dd10d3c238bccd5f2bff56a6129e26f045d1bf5e80a830270a429a7e6dc45",
+      "source_file_count": 14,
+      "case_ids": [
+        "physiology-aortic-stenosis",
+        "physiology-tamponade"
+      ],
+      "native_status": "unverified",
+      "native_route_candidate": "/anatomy/cardiac-anatomy"
+    },
+    {
+      "topic_id": "abdominal-anatomy",
+      "title": "Abdominal & Pelvic Anatomy",
+      "section": "anatomy",
+      "section_label": "Anatomy",
+      "route": "/anatomy/abdominal-anatomy",
+      "exam_tags": [
+        "primary",
+        "final"
+      ],
+      "source_revision": "d1bc874ad54cb6c7dbaab39c2baad288ece4403f0ef8a769bc0d43f2bbb5ba91",
+      "source_file_count": 6,
+      "case_ids": [],
+      "native_status": "unverified",
+      "native_route_candidate": "/anatomy/abdominal-anatomy"
+    },
+    {
+      "topic_id": "upper-limb-anatomy",
+      "title": "Upper Limb Anatomy",
+      "section": "anatomy",
+      "section_label": "Anatomy",
+      "route": "/anatomy/upper-limb-anatomy",
+      "exam_tags": [
+        "primary",
+        "final"
+      ],
+      "source_revision": "7cf11b067d19d2bc86e08afcffe0103dcca10010b6275784b960abe876e55638",
+      "source_file_count": 13,
+      "case_ids": [],
+      "native_status": "unverified",
+      "native_route_candidate": "/anatomy/upper-limb-anatomy"
+    },
+    {
+      "topic_id": "brachial-plexus",
+      "title": "Brachial Plexus",
+      "section": "anatomy",
+      "section_label": "Anatomy",
+      "route": "/anatomy/brachial-plexus",
+      "exam_tags": [
+        "primary",
+        "final"
+      ],
+      "source_revision": "2365983339f94feadff5486ffd0ac2f3bca3c086da0e3c98e876665ccd7b7901",
+      "source_file_count": 9,
+      "case_ids": [
+        "pharmacology-la-toxicity"
+      ],
+      "native_status": "unverified",
+      "native_route_candidate": "/anatomy/brachial-plexus"
+    },
+    {
+      "topic_id": "lower-limb-anatomy",
+      "title": "Lower Limb & Lumbosacral Plexus",
+      "section": "anatomy",
+      "section_label": "Anatomy",
+      "route": "/anatomy/lower-limb-anatomy",
+      "exam_tags": [
+        "primary",
+        "final"
+      ],
+      "source_revision": "fd8dc95813f11c604941ed3195fa0b914238674d06b3cbf54c6e0dc478cee27e",
+      "source_file_count": 11,
+      "case_ids": [],
+      "native_status": "unverified",
+      "native_route_candidate": "/anatomy/lower-limb-anatomy"
+    },
+    {
+      "topic_id": "operating-theatre-environment",
+      "title": "The Operating Theatre & Theatre Complex",
+      "section": "clinical",
+      "section_label": "Clinical Anaesthesia",
+      "route": "/clinical/operating-theatre-environment",
+      "exam_tags": [
+        "primary",
+        "final"
+      ],
+      "source_revision": "cb0b92e72c476ab4a1c41a412a1d6fec557f5ea194bb89914eb63eabf6f6d866",
+      "source_file_count": 8,
+      "case_ids": [
+        "physics-microshock",
+        "physics-airway-fire",
+        "physics-radiation-dose",
+        "physics-diathermy-burn",
+        "physics-oxygen-failure",
+        "physics-scavenging-failure"
+      ],
+      "native_status": "unverified",
+      "native_route_candidate": "/clinical/operating-theatre-environment"
+    },
+    {
+      "topic_id": "airway-management",
+      "title": "Airway Management",
+      "section": "clinical",
+      "section_label": "Clinical Anaesthesia",
+      "route": "/clinical/airway-management",
+      "exam_tags": [
+        "final",
+        "fficm"
+      ],
+      "source_revision": "4e154583dacddfda9c906c4f67c574c6cb27337dd8d27e43ad2df9521dd40b37",
+      "source_file_count": 16,
+      "case_ids": [
+        "physics-capnogram-shape",
+        "physics-airway-fire",
+        "physiology-residual-block",
+        "pharmacology-sux-apnoea",
+        "pharmacology-last-lipid-rescue",
+        "icu-burns-parkland",
+        "paed-inhaled-foreign-body"
+      ],
+      "native_status": "unverified",
+      "native_route_candidate": "/clinical/airway-management"
+    },
+    {
+      "topic_id": "regional-anaesthesia",
+      "title": "Regional & Neuraxial Anaesthesia",
+      "section": "clinical",
+      "section_label": "Clinical Anaesthesia",
+      "route": "/clinical/regional-anaesthesia",
+      "exam_tags": [
+        "final"
+      ],
+      "source_revision": "bc2cff1352fc2c569bdee7b860bf29b651b8ea784a54ff9ffdc4c14b39da8a30",
+      "source_file_count": 14,
+      "case_ids": [
+        "physiology-dysreflexia",
+        "physiology-preeclampsia",
+        "pharmacology-la-toxicity",
+        "pharmacology-last-lipid-rescue",
+        "pharmacology-tox-paediatric-last"
+      ],
+      "native_status": "unverified",
+      "native_route_candidate": "/clinical/regional-anaesthesia"
+    },
+    {
+      "topic_id": "tiva",
+      "title": "Total Intravenous Anaesthesia (TIVA)",
+      "section": "clinical",
+      "section_label": "Clinical Anaesthesia",
+      "route": "/clinical/tiva",
+      "exam_tags": [
+        "primary",
+        "final",
+        "fficm"
+      ],
+      "source_revision": "0f6d8e9b1d8393941074cb2bbf460ba42c71e6745aa6df28d8988e0e441c26bf",
+      "source_file_count": 7,
+      "case_ids": [],
+      "native_status": "unverified",
+      "native_route_candidate": "/clinical/tiva"
+    },
+    {
+      "topic_id": "anaesthesia-basics",
+      "title": "Anaesthesia Basics: EEG, Awareness & TIVA",
+      "section": "clinical",
+      "section_label": "Clinical Anaesthesia",
+      "route": "/clinical/anaesthesia-basics",
+      "exam_tags": [
+        "primary",
+        "final"
+      ],
+      "source_revision": "8391f0aa78ae3f07a1995edaa146c0ad328d32a7fb434ee8b6e82904a956acf6",
+      "source_file_count": 2,
+      "case_ids": [],
+      "native_status": "unverified",
+      "native_route_candidate": "/clinical/anaesthesia-basics"
+    },
+    {
+      "topic_id": "pain-medicine",
+      "title": "Pain Medicine",
+      "section": "clinical",
+      "section_label": "Clinical Anaesthesia",
+      "route": "/clinical/pain-medicine",
+      "exam_tags": [
+        "final",
+        "fficm"
+      ],
+      "source_revision": "592dabc75e5c95f61ca5c7d94fb937881c8f0b8be14df7b5cc107328dfd6e132",
+      "source_file_count": 9,
+      "case_ids": [
+        "pharmacology-paediatric-analgesia",
+        "pharmacology-serotonin-syndrome"
+      ],
+      "native_status": "unverified",
+      "native_route_candidate": "/clinical/pain-medicine"
+    },
+    {
+      "topic_id": "obstetric-anaesthesia",
+      "title": "Obstetric Anaesthesia",
+      "section": "clinical",
+      "section_label": "Clinical Anaesthesia",
+      "route": "/clinical/obstetric-anaesthesia",
+      "exam_tags": [
+        "final"
+      ],
+      "source_revision": "c79863cafd4c47435c07af9addd1b7fced5eed8364afe74b9e4acf3d2fff5369",
+      "source_file_count": 8,
+      "case_ids": [
+        "physiology-preeclampsia",
+        "txa-pph",
+        "phaeo-pregnancy",
+        "paed-neonatal-resuscitation"
+      ],
+      "native_status": "unverified",
+      "native_route_candidate": "/clinical/obstetric-anaesthesia"
+    },
+    {
+      "topic_id": "paediatric-anaesthesia",
+      "title": "Paediatric Anaesthesia",
+      "section": "clinical",
+      "section_label": "Clinical Anaesthesia",
+      "route": "/clinical/paediatric-anaesthesia",
+      "exam_tags": [
+        "final"
+      ],
+      "source_revision": "cede5f994559c53cc5a03f95da387230de0ae5b0967b1aaa2376d13dade8de5f",
+      "source_file_count": 10,
+      "case_ids": [
+        "physics-mri-hazards",
+        "physiology-neonatal-transition",
+        "pharmacology-paediatric-analgesia",
+        "pharmacology-tox-paracetamol-child",
+        "pharmacology-tox-iron-toddler",
+        "pharmacology-tox-paediatric-last",
+        "icu-paediatric-septic-shock",
+        "icu-paed-septic-shock-escalation",
+        "icu-paed-bronchiolitis",
+        "icu-paed-neonatal-resuscitation",
+        "paed-fontan-appendicectomy",
+        "paed-neonatal-resuscitation",
+        "paed-ex-premature-hernia",
+        "paed-pyloric-stenosis",
+        "paed-tet-spell",
+        "paed-inhaled-foreign-body"
+      ],
+      "native_status": "unverified",
+      "native_route_candidate": "/clinical/paediatric-anaesthesia"
+    },
+    {
+      "topic_id": "paediatric-core",
+      "title": "Paediatric Core Essentials",
+      "section": "clinical",
+      "section_label": "Clinical Anaesthesia",
+      "route": "/clinical/paediatric-core",
+      "exam_tags": [
+        "primary",
+        "final"
+      ],
+      "source_revision": "6c028ad700c0814d4731908a67ffc48e1a879f988940855e9dbe88aad44abd13",
+      "source_file_count": 4,
+      "case_ids": [
+        "icu-paed-neonatal-resuscitation",
+        "icu-paed-neonatal-septic-shock",
+        "icu-paed-sepsis-ward-escalation",
+        "icu-paed-major-trauma",
+        "icu-paed-burns"
+      ],
+      "native_status": "unverified",
+      "native_route_candidate": "/clinical/paediatric-core"
+    },
+    {
+      "topic_id": "neuroanaesthesia",
+      "title": "Neuroanaesthesia",
+      "section": "clinical",
+      "section_label": "Clinical Anaesthesia",
+      "route": "/clinical/neuroanaesthesia",
+      "exam_tags": [
+        "final"
+      ],
+      "source_revision": "5cf53dd9046f9c2b32b4142e431b1e5e4135c38d6fed9b6923e3fc896c468fa3",
+      "source_file_count": 6,
+      "case_ids": [
+        "physics-mri-hazards",
+        "physics-transducer-levelling-head-injury",
+        "pharmacology-anticoagulant-reversal",
+        "icu-tbi-neuroprotection"
+      ],
+      "native_status": "unverified",
+      "native_route_candidate": "/clinical/neuroanaesthesia"
+    },
+    {
+      "topic_id": "cardiothoracic",
+      "title": "Cardiothoracic Anaesthesia",
+      "section": "clinical",
+      "section_label": "Clinical Anaesthesia",
+      "route": "/clinical/cardiothoracic",
+      "exam_tags": [
+        "final"
+      ],
+      "source_revision": "2531c873d1b069e926cda577567a76a5e82be1147f7c35ffad27a19e99442d5d",
+      "source_file_count": 8,
+      "case_ids": [
+        "physiology-one-lung",
+        "pharmacology-arrhythmia-drugs",
+        "pharmacology-vasoplegic-shock",
+        "txa-cardiac"
+      ],
+      "native_status": "unverified",
+      "native_route_candidate": "/clinical/cardiothoracic"
+    },
+    {
+      "topic_id": "orthopaedic-anaesthesia",
+      "title": "Orthopaedic Anaesthesia",
+      "section": "clinical",
+      "section_label": "Clinical Anaesthesia",
+      "route": "/clinical/orthopaedic-anaesthesia",
+      "exam_tags": [
+        "final"
+      ],
+      "source_revision": "56f87de2d119a8bc1c711dac1b7fc12f933b583c32f307ab7139907b880e3074",
+      "source_file_count": 5,
+      "case_ids": [
+        "physiology-aortic-stenosis",
+        "steroid-joint",
+        "txa-renal"
+      ],
+      "native_status": "unverified",
+      "native_route_candidate": "/clinical/orthopaedic-anaesthesia"
+    },
+    {
+      "topic_id": "vascular-anaesthesia",
+      "title": "Vascular Anaesthesia",
+      "section": "clinical",
+      "section_label": "Clinical Anaesthesia",
+      "route": "/clinical/vascular-anaesthesia",
+      "exam_tags": [
+        "final"
+      ],
+      "source_revision": "dfa0dddc93ee1ed6761b8f62b27842a786272155e12aa1ad18fd328f84c3745f",
+      "source_file_count": 1,
+      "case_ids": [
+        "physics-radiation-dose"
+      ],
+      "native_status": "unverified",
+      "native_route_candidate": "/clinical/vascular-anaesthesia"
+    },
+    {
+      "topic_id": "ent-anaesthesia",
+      "title": "ENT & Maxillofacial Anaesthesia",
+      "section": "clinical",
+      "section_label": "Clinical Anaesthesia",
+      "route": "/clinical/ent-anaesthesia",
+      "exam_tags": [
+        "final"
+      ],
+      "source_revision": "d57d5aaedc423fbe74573b5fa27ae131fe4a8f31d243f63b07261ea4a89e70d5",
+      "source_file_count": 8,
+      "case_ids": [
+        "physics-airway-fire",
+        "pharmacology-paediatric-analgesia",
+        "steroid-dental",
+        "paed-inhaled-foreign-body"
+      ],
+      "native_status": "unverified",
+      "native_route_candidate": "/clinical/ent-anaesthesia"
+    },
+    {
+      "topic_id": "ophthalmic-anaesthesia",
+      "title": "Ophthalmic Anaesthesia",
+      "section": "clinical",
+      "section_label": "Clinical Anaesthesia",
+      "route": "/clinical/ophthalmic-anaesthesia",
+      "exam_tags": [
+        "final"
+      ],
+      "source_revision": "cfb8c52b9169d5b229e3b6a4fa38382a8d81e61fea428c2d7dd70b5a50d4a122",
+      "source_file_count": 7,
+      "case_ids": [],
+      "native_status": "unverified",
+      "native_route_candidate": "/clinical/ophthalmic-anaesthesia"
+    },
+    {
+      "topic_id": "surgical-protocols",
+      "title": "Perioperative Protocols by Surgery Type",
+      "section": "clinical",
+      "section_label": "Clinical Anaesthesia",
+      "route": "/clinical/surgical-protocols",
+      "exam_tags": [
+        "final"
+      ],
+      "source_revision": "a93eb22430955e377e66d357a620554dbc95ee7f58c2dcf3d7f13993a04c9e78",
+      "source_file_count": 2,
+      "case_ids": [],
+      "native_status": "unverified",
+      "native_route_candidate": "/clinical/surgical-protocols"
+    },
+    {
+      "topic_id": "general-colorectal-surgery",
+      "title": "General & Colorectal Surgery",
+      "section": "clinical",
+      "section_label": "Clinical Anaesthesia",
+      "route": "/clinical/general-colorectal-surgery",
+      "exam_tags": [
+        "final"
+      ],
+      "source_revision": "488f91b320d4061b648a481f7d10a03a518308b4f6f93234d210ea7c7cdb1bdd",
+      "source_file_count": 3,
+      "case_ids": [],
+      "native_status": "unverified",
+      "native_route_candidate": "/clinical/general-colorectal-surgery"
+    },
+    {
+      "topic_id": "urological-anaesthesia",
+      "title": "Urological Anaesthesia",
+      "section": "clinical",
+      "section_label": "Clinical Anaesthesia",
+      "route": "/clinical/urological-anaesthesia",
+      "exam_tags": [
+        "final"
+      ],
+      "source_revision": "a94e7cf0b1755612afe580cf257cd68068d2974feea4f39d2e82e8a649ec1d6d",
+      "source_file_count": 5,
+      "case_ids": [
+        "physiology-laparoscopy-compliance",
+        "physiology-dysreflexia"
+      ],
+      "native_status": "unverified",
+      "native_route_candidate": "/clinical/urological-anaesthesia"
+    },
+    {
+      "topic_id": "gynaecological-anaesthesia",
+      "title": "Gynaecological Anaesthesia",
+      "section": "clinical",
+      "section_label": "Clinical Anaesthesia",
+      "route": "/clinical/gynaecological-anaesthesia",
+      "exam_tags": [
+        "final"
+      ],
+      "source_revision": "07bf01bcd77cd0648bd8fd7d4272f5c9f03256a97d14109fd87912fff2981eba",
+      "source_file_count": 4,
+      "case_ids": [
+        "physiology-laparoscopy-compliance"
+      ],
+      "native_status": "unverified",
+      "native_route_candidate": "/clinical/gynaecological-anaesthesia"
+    },
+    {
+      "topic_id": "hepatobiliary-transplant",
+      "title": "Hepatobiliary & Transplant Anaesthesia",
+      "section": "clinical",
+      "section_label": "Clinical Anaesthesia",
+      "route": "/clinical/hepatobiliary-transplant",
+      "exam_tags": [
+        "final",
+        "fficm"
+      ],
+      "source_revision": "dc03698e76af5ba255cc5f9a26b29a2d4c2d044cf482ad17d2d1b59b3a5d1aa0",
+      "source_file_count": 3,
+      "case_ids": [],
+      "native_status": "unverified",
+      "native_route_candidate": "/clinical/hepatobiliary-transplant"
+    },
+    {
+      "topic_id": "burns-plastics",
+      "title": "Burns & Plastic Surgery",
+      "section": "clinical",
+      "section_label": "Clinical Anaesthesia",
+      "route": "/clinical/burns-plastics",
+      "exam_tags": [
+        "final",
+        "fficm"
+      ],
+      "source_revision": "9188fb8ddd1b42b0d0ecb8c77602c4cea5ac100807c25e959f09382be5acb979",
+      "source_file_count": 3,
+      "case_ids": [
+        "icu-burns-parkland",
+        "icu-paed-burns"
+      ],
+      "native_status": "unverified",
+      "native_route_candidate": "/clinical/burns-plastics"
+    },
+    {
+      "topic_id": "plastic-surgery",
+      "title": "Plastic Surgery & Microsurgery",
+      "section": "clinical",
+      "section_label": "Clinical Anaesthesia",
+      "route": "/clinical/plastic-surgery",
+      "exam_tags": [
+        "final"
+      ],
+      "source_revision": "7b1cdcf56a7fa6f45d9e3e43ec97b48259a48d76c13ac47155528ec3a01fccf7",
+      "source_file_count": 2,
+      "case_ids": [],
+      "native_status": "unverified",
+      "native_route_candidate": "/clinical/plastic-surgery"
+    },
+    {
+      "topic_id": "bariatric-anaesthesia",
+      "title": "Bariatric Anaesthesia",
+      "section": "clinical",
+      "section_label": "Clinical Anaesthesia",
+      "route": "/clinical/bariatric-anaesthesia",
+      "exam_tags": [
+        "final"
+      ],
+      "source_revision": "381674d9e47bf17ad9ea7cddb5283bc16435996d61f0d59ebf9db6927b689966",
+      "source_file_count": 5,
+      "case_ids": [
+        "physiology-laparoscopy-compliance",
+        "pharmacology-tiva-obesity"
+      ],
+      "native_status": "unverified",
+      "native_route_candidate": "/clinical/bariatric-anaesthesia"
+    },
+    {
+      "topic_id": "elderly-anaesthesia",
+      "title": "Anaesthesia for the Elderly",
+      "section": "clinical",
+      "section_label": "Clinical Anaesthesia",
+      "route": "/clinical/elderly-anaesthesia",
+      "exam_tags": [
+        "final",
+        "fficm"
+      ],
+      "source_revision": "e722d53226d503a3886b44999bbf4b9ab9180ff2a4cae22e76bf69632ce951bf",
+      "source_file_count": 6,
+      "case_ids": [
+        "physiology-aortic-stenosis",
+        "physiology-diastolic-dysfunction",
+        "pharmacology-mac-second-gas-elderly"
+      ],
+      "native_status": "unverified",
+      "native_route_candidate": "/clinical/elderly-anaesthesia"
+    },
+    {
+      "topic_id": "day-surgery",
+      "title": "Day Surgery",
+      "section": "clinical",
+      "section_label": "Clinical Anaesthesia",
+      "route": "/clinical/day-surgery",
+      "exam_tags": [
+        "final"
+      ],
+      "source_revision": "fb16af883ceac4794f538a3da73b27905338f167584f0ccc856040a4cab51fb0",
+      "source_file_count": 1,
+      "case_ids": [
+        "steroid-dental",
+        "paed-ex-premature-hernia"
+      ],
+      "native_status": "unverified",
+      "native_route_candidate": "/clinical/day-surgery"
+    },
+    {
+      "topic_id": "procedural-sedation",
+      "title": "Procedural Sedation",
+      "section": "clinical",
+      "section_label": "Clinical Anaesthesia",
+      "route": "/clinical/procedural-sedation",
+      "exam_tags": [
+        "primary",
+        "final"
+      ],
+      "source_revision": "d90e11dd9375f483244e93f860c13b8762576d15cf20fea05a44cceee1aacf52",
+      "source_file_count": 3,
+      "case_ids": [],
+      "native_status": "unverified",
+      "native_route_candidate": "/clinical/procedural-sedation"
+    },
+    {
+      "topic_id": "interventional-radiology",
+      "title": "Anaesthesia for Interventional Radiology",
+      "section": "clinical",
+      "section_label": "Clinical Anaesthesia",
+      "route": "/clinical/interventional-radiology",
+      "exam_tags": [
+        "final"
+      ],
+      "source_revision": "741ad3768c3f8a4ee558c7f664042e9e030b9db17beef9e9c4a7e761bdbf3c29",
+      "source_file_count": 6,
+      "case_ids": [
+        "physics-radiation-dose"
+      ],
+      "native_status": "unverified",
+      "native_route_candidate": "/clinical/interventional-radiology"
+    },
+    {
+      "topic_id": "transfer-medicine",
+      "title": "Transfer of the Critically Ill Patient",
+      "section": "clinical",
+      "section_label": "Clinical Anaesthesia",
+      "route": "/clinical/transfer-medicine",
+      "exam_tags": [
+        "final",
+        "fficm"
+      ],
+      "source_revision": "36be761fd885c36c5ee8b5d84a100bae5f1308c73b331178cc0cf0dd77269e75",
+      "source_file_count": 4,
+      "case_ids": [],
+      "native_status": "unverified",
+      "native_route_candidate": "/clinical/transfer-medicine"
+    },
+    {
+      "topic_id": "patient-positioning",
+      "title": "Patient Positioning in Anaesthesia",
+      "section": "clinical",
+      "section_label": "Clinical Anaesthesia",
+      "route": "/clinical/patient-positioning",
+      "exam_tags": [
+        "primary",
+        "final",
+        "fficm"
+      ],
+      "source_revision": "1c34c388fa352cff6a0cb22b2fa734551079a39046ec0a93db409b480586e7d6",
+      "source_file_count": 7,
+      "case_ids": [
+        "physiology-laparoscopy-compliance"
+      ],
+      "native_status": "unverified",
+      "native_route_candidate": "/clinical/patient-positioning"
+    },
+    {
+      "topic_id": "emergency-surgery",
+      "title": "Anaesthesia for Emergency Surgery",
+      "section": "clinical",
+      "section_label": "Clinical Anaesthesia",
+      "route": "/clinical/emergency-surgery",
+      "exam_tags": [
+        "final",
+        "fficm"
+      ],
+      "source_revision": "fb7ef7d28bcc94e55e020a8d81d3fb7ba6b01f66624867f330aea9fb5feb5a76",
+      "source_file_count": 7,
+      "case_ids": [
+        "steroid-colectomy",
+        "steroid-addisons",
+        "paed-fontan-appendicectomy",
+        "paed-pyloric-stenosis"
+      ],
+      "native_status": "unverified",
+      "native_route_candidate": "/clinical/emergency-surgery"
+    },
+    {
+      "topic_id": "trauma-emergency",
+      "title": "Trauma & Emergency Anaesthesia",
+      "section": "clinical",
+      "section_label": "Clinical Anaesthesia",
+      "route": "/clinical/trauma-emergency",
+      "exam_tags": [
+        "final",
+        "fficm"
+      ],
+      "source_revision": "13b56b22eddda6e5fc1c734d2864322c19e61e89924464fb977ac46e46ba152c",
+      "source_file_count": 3,
+      "case_ids": [
+        "pharmacology-anticoagulant-reversal",
+        "pharmacology-apixaban-emergency-reversal",
+        "icu-massive-transfusion",
+        "icu-tbi-neuroprotection",
+        "icu-paed-major-trauma",
+        "txa-trauma",
+        "paed-neonatal-resuscitation"
+      ],
+      "native_status": "unverified",
+      "native_route_candidate": "/clinical/trauma-emergency"
+    },
+    {
+      "topic_id": "clinical-incidents",
+      "title": "Critical Incidents",
+      "section": "clinical",
+      "section_label": "Clinical Anaesthesia",
+      "route": "/clinical/clinical-incidents",
+      "exam_tags": [
+        "final",
+        "fficm"
+      ],
+      "source_revision": "0e1e501424a2cdcbeb5a6ccb8242f4498dcb19224f1328d9752444c61720bfad",
+      "source_file_count": 6,
+      "case_ids": [
+        "physiology-residual-block",
+        "pharmacology-malignant-hyperthermia",
+        "pharmacology-la-toxicity",
+        "pharmacology-nmb-anaphylaxis",
+        "pharmacology-last-lipid-rescue"
+      ],
+      "native_status": "unverified",
+      "native_route_candidate": "/clinical/clinical-incidents"
+    },
+    {
+      "topic_id": "resource-poor-anaesthesia",
+      "title": "Anaesthesia in Resource-Poor Settings",
+      "section": "clinical",
+      "section_label": "Clinical Anaesthesia",
+      "route": "/clinical/resource-poor-anaesthesia",
+      "exam_tags": [
+        "final",
+        "fficm"
+      ],
+      "source_revision": "3eeb2fd26e68f3ad99fadc9969055f7d8860bbabc469624ad6b8a4c1a6d79814",
+      "source_file_count": 3,
+      "case_ids": [],
+      "native_status": "unverified",
+      "native_route_candidate": "/clinical/resource-poor-anaesthesia"
+    },
+    {
+      "topic_id": "mass-casualty-military",
+      "title": "Mass Casualty, CRM & Military Anaesthesia",
+      "section": "clinical",
+      "section_label": "Clinical Anaesthesia",
+      "route": "/clinical/mass-casualty-military",
+      "exam_tags": [
+        "final",
+        "fficm"
+      ],
+      "source_revision": "af34801c98427f4639b24c03f0ab5ba5cd11dbab7e26f46df815ffdab10dc435",
+      "source_file_count": 5,
+      "case_ids": [
+        "txa-trauma"
+      ],
+      "native_status": "unverified",
+      "native_route_candidate": "/clinical/mass-casualty-military"
+    },
+    {
+      "topic_id": "mechanical-ventilation",
+      "title": "Mechanical Ventilation",
+      "section": "intensive-care",
+      "section_label": "Intensive Care",
+      "route": "/intensive-care/mechanical-ventilation",
+      "exam_tags": [
+        "final",
+        "fficm",
+        "edic"
+      ],
+      "source_revision": "72d9c87308f2d4faade5cc6c13c0962b94f63e980fc9358a09948ab66d74bb9a",
+      "source_file_count": 12,
+      "case_ids": [
+        "pharmacology-icu-sedation",
+        "icu-copd-mixed",
+        "icu-ards-proning",
+        "icu-asthma-autopeep",
+        "icu-tbi-neuroprotection",
+        "icu-post-arrest-care",
+        "icu-ventilator-associated-pneumonia",
+        "icu-paed-ards",
+        "icu-paed-bronchiolitis"
+      ],
+      "native_status": "unverified",
+      "native_route_candidate": "/intensive-care/mechanical-ventilation"
+    },
+    {
+      "topic_id": "ventilation-protocols",
+      "title": "ICU Ventilation Protocols",
+      "section": "intensive-care",
+      "section_label": "Intensive Care",
+      "route": "/intensive-care/ventilation-protocols",
+      "exam_tags": [
+        "final",
+        "fficm",
+        "edic"
+      ],
+      "source_revision": "2cca86b80a45f167f18a32b55668096c8b4974d49700ee6e5feb7d608d2f611a",
+      "source_file_count": 2,
+      "case_ids": [],
+      "native_status": "unverified",
+      "native_route_candidate": "/intensive-care/ventilation-protocols"
+    },
+    {
+      "topic_id": "peep-management",
+      "title": "PEEP Management",
+      "section": "intensive-care",
+      "section_label": "Intensive Care",
+      "route": "/intensive-care/peep-management",
+      "exam_tags": [
+        "final",
+        "fficm",
+        "edic"
+      ],
+      "source_revision": "7bc08a70c18ef0d454d50dd98a977569bd1550145dd156498211cc781b1540e8",
+      "source_file_count": 5,
+      "case_ids": [],
+      "native_status": "unverified",
+      "native_route_candidate": "/intensive-care/peep-management"
+    },
+    {
+      "topic_id": "ards",
+      "title": "ARDS & Lung Injury",
+      "section": "intensive-care",
+      "section_label": "Intensive Care",
+      "route": "/intensive-care/ards",
+      "exam_tags": [
+        "final",
+        "fficm",
+        "edic"
+      ],
+      "source_revision": "57f7ae457b595cada0cb585aff32abe7908cbaf9e81b62364d36a4416cbf37df",
+      "source_file_count": 11,
+      "case_ids": [
+        "icu-ards-proning",
+        "icu-paed-ards"
+      ],
+      "native_status": "unverified",
+      "native_route_candidate": "/intensive-care/ards"
+    },
+    {
+      "topic_id": "bronchospastic-failure",
+      "title": "Bronchospastic Respiratory Failure",
+      "section": "intensive-care",
+      "section_label": "Intensive Care",
+      "route": "/intensive-care/bronchospastic-failure",
+      "exam_tags": [
+        "final",
+        "fficm",
+        "edic"
+      ],
+      "source_revision": "ffb511db9477f339c194114f04401ef1c3caf55ae79cb783321f451402e912ea",
+      "source_file_count": 6,
+      "case_ids": [
+        "physics-capnogram-shape",
+        "icu-copd-mixed",
+        "icu-asthma-autopeep",
+        "icu-paed-bronchiolitis"
+      ],
+      "native_status": "unverified",
+      "native_route_candidate": "/intensive-care/bronchospastic-failure"
+    },
+    {
+      "topic_id": "circulatory-failure",
+      "title": "Circulatory Failure, Shock & Mechanical Circulatory Support",
+      "section": "intensive-care",
+      "section_label": "Intensive Care",
+      "route": "/intensive-care/circulatory-failure",
+      "exam_tags": [
+        "final",
+        "fficm",
+        "edic"
+      ],
+      "source_revision": "db4bcae5ba7cc0fc54a5e4253e51e61f174c1fe2a01440911079099e2c795ba5",
+      "source_file_count": 9,
+      "case_ids": [
+        "physiology-tamponade",
+        "pharmacology-arrhythmia-drugs",
+        "pharmacology-tox-tca-adolescent",
+        "pharmacology-tox-ccb-hiet",
+        "icu-massive-transfusion",
+        "phaeo-beta",
+        "phaeo-handling",
+        "phaeo-recovery"
+      ],
+      "native_status": "unverified",
+      "native_route_candidate": "/intensive-care/circulatory-failure"
+    },
+    {
+      "topic_id": "cardiac-output-monitoring",
+      "title": "Cardiac Output Monitoring",
+      "section": "intensive-care",
+      "section_label": "Intensive Care",
+      "route": "/intensive-care/cardiac-output-monitoring",
+      "exam_tags": [
+        "final",
+        "fficm",
+        "edic"
+      ],
+      "source_revision": "512cf9f069dcb06a481e91c0f2b633fb87586526631a328e23fd672a966581f9",
+      "source_file_count": 13,
+      "case_ids": [
+        "physics-arterial-damping",
+        "physics-thermodilution-error",
+        "physiology-cerebral-autoregulation",
+        "physiology-diastolic-dysfunction",
+        "pharmacology-vasopressor-choice",
+        "pharmacology-vasoplegic-shock"
+      ],
+      "native_status": "unverified",
+      "native_route_candidate": "/intensive-care/cardiac-output-monitoring"
+    },
+    {
+      "topic_id": "pulmonary-hypertension",
+      "title": "Pulmonary Hypertension Management",
+      "section": "intensive-care",
+      "section_label": "Intensive Care",
+      "route": "/intensive-care/pulmonary-hypertension",
+      "exam_tags": [
+        "final",
+        "fficm",
+        "edic"
+      ],
+      "source_revision": "a84893260c88e1a004b201269212c62ecf6203d3dc4231049c54293140ac3aa4",
+      "source_file_count": 6,
+      "case_ids": [
+        "physiology-neonatal-transition"
+      ],
+      "native_status": "unverified",
+      "native_route_candidate": "/intensive-care/pulmonary-hypertension"
+    },
+    {
+      "topic_id": "arrhythmias-ecg-icu",
+      "title": "Arrhythmias & ECG Interpretation",
+      "section": "intensive-care",
+      "section_label": "Intensive Care",
+      "route": "/intensive-care/arrhythmias-ecg-icu",
+      "exam_tags": [
+        "final",
+        "fficm",
+        "edic"
+      ],
+      "source_revision": "314ac191eaa2d63806c213f131674315211067f6cf709624e605ada14c7e1173",
+      "source_file_count": 16,
+      "case_ids": [
+        "physiology-long-qt",
+        "pharmacology-arrhythmia-drugs",
+        "pharmacology-clozapine-perioperative",
+        "pharmacology-last-lipid-rescue",
+        "icu-post-arrest-care"
+      ],
+      "native_status": "unverified",
+      "native_route_candidate": "/intensive-care/arrhythmias-ecg-icu"
+    },
+    {
+      "topic_id": "cardiac-arrest-post-resus",
+      "title": "Cardiac Arrest & Post-Resuscitation Care",
+      "section": "intensive-care",
+      "section_label": "Intensive Care",
+      "route": "/intensive-care/cardiac-arrest-post-resus",
+      "exam_tags": [
+        "final",
+        "fficm",
+        "edic"
+      ],
+      "source_revision": "b65d528ea4eb6f6a5384e054e106796390717ef7d2dc9d05fc2ee9b0185b83e7",
+      "source_file_count": 16,
+      "case_ids": [
+        "physics-defibrillator-impedance",
+        "pharmacology-la-toxicity",
+        "icu-post-arrest-care",
+        "icu-death-neuro-criteria-donation",
+        "icu-neuroprognostication-cardiac-arrest",
+        "icu-paed-neonatal-resuscitation"
+      ],
+      "native_status": "unverified",
+      "native_route_candidate": "/intensive-care/cardiac-arrest-post-resus"
+    },
+    {
+      "topic_id": "neuroprognostication",
+      "title": "Neuroprognostication after Cardiac Arrest",
+      "section": "intensive-care",
+      "section_label": "Intensive Care",
+      "route": "/intensive-care/neuroprognostication",
+      "exam_tags": [
+        "fficm",
+        "edic"
+      ],
+      "source_revision": "fe1de2563c9962ff19abd3d979b69df26a9c0dbafc01a9e5bd53bfe4e99ea185",
+      "source_file_count": 3,
+      "case_ids": [
+        "icu-post-arrest-care",
+        "icu-neuroprognostication-cardiac-arrest"
+      ],
+      "native_status": "unverified",
+      "native_route_candidate": "/intensive-care/neuroprognostication"
+    },
+    {
+      "topic_id": "ecmo",
+      "title": "Extracorporeal Membrane Oxygenation (ECMO)",
+      "section": "intensive-care",
+      "section_label": "Intensive Care",
+      "route": "/intensive-care/ecmo",
+      "exam_tags": [
+        "fficm",
+        "edic"
+      ],
+      "source_revision": "3cb8fa08e78ea2c2fc7e73214c459e18c577806d33472e2821b009d8067733ce",
+      "source_file_count": 5,
+      "case_ids": [
+        "icu-paed-ards"
+      ],
+      "native_status": "unverified",
+      "native_route_candidate": "/intensive-care/ecmo"
+    },
+    {
+      "topic_id": "icu-discharge-planning",
+      "title": "ICU Discharge Planning and Longer-Term Recovery",
+      "section": "intensive-care",
+      "section_label": "Intensive Care",
+      "route": "/intensive-care/icu-discharge-planning",
+      "exam_tags": [
+        "final",
+        "fficm",
+        "edic"
+      ],
+      "source_revision": "c5c4a845ccff92ea7a51e52b4c1ff4882ab51cadf5f7821065d6aebe5da4b031",
+      "source_file_count": 2,
+      "case_ids": [
+        "icu-quality-improvement-handover"
+      ],
+      "native_status": "unverified",
+      "native_route_candidate": "/intensive-care/icu-discharge-planning"
+    },
+    {
+      "topic_id": "icu-outcomes",
+      "title": "ICU Outcomes: Survival, Length of Stay and Readmission",
+      "section": "intensive-care",
+      "section_label": "Intensive Care",
+      "route": "/intensive-care/icu-outcomes",
+      "exam_tags": [
+        "final",
+        "fficm",
+        "edic"
+      ],
+      "source_revision": "d549c9a081709feb51a63fbc06151b09dad12a59af573fbd7f575d86b2a727dd",
+      "source_file_count": 2,
+      "case_ids": [],
+      "native_status": "unverified",
+      "native_route_candidate": "/intensive-care/icu-outcomes"
+    },
+    {
+      "topic_id": "icu-anaphylaxis",
+      "title": "Anaphylaxis in Critical Care",
+      "section": "intensive-care",
+      "section_label": "Intensive Care",
+      "route": "/intensive-care/icu-anaphylaxis",
+      "exam_tags": [
+        "primary",
+        "final",
+        "fficm",
+        "edic"
+      ],
+      "source_revision": "6ed7c53a16acae15797126ab271e470a028c34ca0ade2cd746ec1d6b5bd3731f",
+      "source_file_count": 2,
+      "case_ids": [],
+      "native_status": "unverified",
+      "native_route_candidate": "/intensive-care/icu-anaphylaxis"
+    },
+    {
+      "topic_id": "icu-general-unit",
+      "title": "The General Adult ICU: Staffing and Costs",
+      "section": "intensive-care",
+      "section_label": "Intensive Care",
+      "route": "/intensive-care/icu-general-unit",
+      "exam_tags": [
+        "final",
+        "fficm",
+        "edic"
+      ],
+      "source_revision": "15305130f15662a85ede070c474243bfd61d54b7a0de9c58b61ab2b8f9f6cf7d",
+      "source_file_count": 2,
+      "case_ids": [],
+      "native_status": "unverified",
+      "native_route_candidate": "/intensive-care/icu-general-unit"
+    },
+    {
+      "topic_id": "icu-cardiac-unit",
+      "title": "The Cardiothoracic ICU: Staffing and Costs",
+      "section": "intensive-care",
+      "section_label": "Intensive Care",
+      "route": "/intensive-care/icu-cardiac-unit",
+      "exam_tags": [
+        "final",
+        "fficm",
+        "edic"
+      ],
+      "source_revision": "23b5af8d740ff41b440a7cc490243099a6e1de739b3e938f412d2a369ea5f48b",
+      "source_file_count": 2,
+      "case_ids": [],
+      "native_status": "unverified",
+      "native_route_candidate": "/intensive-care/icu-cardiac-unit"
+    },
+    {
+      "topic_id": "icu-neuro-unit",
+      "title": "The Neurocritical Care Unit: Staffing and Costs",
+      "section": "intensive-care",
+      "section_label": "Intensive Care",
+      "route": "/intensive-care/icu-neuro-unit",
+      "exam_tags": [
+        "final",
+        "fficm",
+        "edic"
+      ],
+      "source_revision": "b9ee8fd7497c62ddba903ec9b894499829622b28d6f8807fab0a667f26119476",
+      "source_file_count": 2,
+      "case_ids": [],
+      "native_status": "unverified",
+      "native_route_candidate": "/intensive-care/icu-neuro-unit"
+    },
+    {
+      "topic_id": "icu-liver-unit",
+      "title": "The Liver ICU: Staffing and Costs",
+      "section": "intensive-care",
+      "section_label": "Intensive Care",
+      "route": "/intensive-care/icu-liver-unit",
+      "exam_tags": [
+        "final",
+        "fficm",
+        "edic"
+      ],
+      "source_revision": "1aa68fb571d9ac8ab7f1346731c886e40d83193ba9d5fb70a44d45355d4b7ca0",
+      "source_file_count": 2,
+      "case_ids": [],
+      "native_status": "unverified",
+      "native_route_candidate": "/intensive-care/icu-liver-unit"
+    },
+    {
+      "topic_id": "icu-obstetric-unit",
+      "title": "Obstetric Critical Care: Staffing and Costs",
+      "section": "intensive-care",
+      "section_label": "Intensive Care",
+      "route": "/intensive-care/icu-obstetric-unit",
+      "exam_tags": [
+        "final",
+        "fficm",
+        "edic"
+      ],
+      "source_revision": "8c96c43f034a3c1d7185c3ee4cbda9d8372c68f70345a082fc38f608a9b78418",
+      "source_file_count": 2,
+      "case_ids": [],
+      "native_status": "unverified",
+      "native_route_candidate": "/intensive-care/icu-obstetric-unit"
+    },
+    {
+      "topic_id": "icu-staffing-ratios",
+      "title": "ICU Staffing: Roles, Specialist Units and International Standards",
+      "section": "intensive-care",
+      "section_label": "Intensive Care",
+      "route": "/intensive-care/icu-staffing-ratios",
+      "exam_tags": [
+        "final",
+        "fficm",
+        "edic"
+      ],
+      "source_revision": "924919ab53628b7273c1fd2c43a9ac437f7dd4061062f5866063badc0c4a93c5",
+      "source_file_count": 4,
+      "case_ids": [],
+      "native_status": "unverified",
+      "native_route_candidate": "/intensive-care/icu-staffing-ratios"
+    },
+    {
+      "topic_id": "icu-costs",
+      "title": "ICU Costs: NHS Trends, Conditions and International Comparisons",
+      "section": "intensive-care",
+      "section_label": "Intensive Care",
+      "route": "/intensive-care/icu-costs",
+      "exam_tags": [
+        "final",
+        "fficm",
+        "edic"
+      ],
+      "source_revision": "9a71452f91a06a8aac1a5f65b9b424503b1a199f2bcc632478f11e8803fb06a2",
+      "source_file_count": 6,
+      "case_ids": [],
+      "native_status": "unverified",
+      "native_route_candidate": "/intensive-care/icu-costs"
+    },
+    {
+      "topic_id": "icu-length-of-stay",
+      "title": "ICU Length of Stay by Condition and Organ Support",
+      "section": "intensive-care",
+      "section_label": "Intensive Care",
+      "route": "/intensive-care/icu-length-of-stay",
+      "exam_tags": [
+        "final",
+        "fficm",
+        "edic"
+      ],
+      "source_revision": "ac253d2fd3b4128d18c6fed1e16da7e199a3a23f1c3e16a6edb8352849d8d781",
+      "source_file_count": 2,
+      "case_ids": [],
+      "native_status": "unverified",
+      "native_route_candidate": "/intensive-care/icu-length-of-stay"
+    },
+    {
+      "topic_id": "icu-eclampsia",
+      "title": "Severe Pre-eclampsia and Eclampsia in Critical Care",
+      "section": "intensive-care",
+      "section_label": "Intensive Care",
+      "route": "/intensive-care/icu-eclampsia",
+      "exam_tags": [
+        "final",
+        "fficm",
+        "edic"
+      ],
+      "source_revision": "152208442d119d2cbdd64380cc296852f2443868b285ee29c5840486d600d1ac",
+      "source_file_count": 2,
+      "case_ids": [],
+      "native_status": "unverified",
+      "native_route_candidate": "/intensive-care/icu-eclampsia"
+    },
+    {
+      "topic_id": "sepsis-resuscitation",
+      "title": "ICU Resuscitation: The First Hour of Septic Shock",
+      "section": "intensive-care",
+      "section_label": "Intensive Care",
+      "route": "/intensive-care/sepsis-resuscitation",
+      "exam_tags": [
+        "final",
+        "fficm",
+        "edic"
+      ],
+      "source_revision": "975b5579565160bf2c398d831cb13f66f38ee1063f962b5e40f53d3eb55080e7",
+      "source_file_count": 2,
+      "case_ids": [],
+      "native_status": "unverified",
+      "native_route_candidate": "/intensive-care/sepsis-resuscitation"
+    },
+    {
+      "topic_id": "septic-shock",
+      "title": "Septic Shock: Vasopressors, MAP & Steroids",
+      "section": "intensive-care",
+      "section_label": "Intensive Care",
+      "route": "/intensive-care/septic-shock",
+      "exam_tags": [
+        "final",
+        "fficm",
+        "edic"
+      ],
+      "source_revision": "1318f1b151e8e513064e9b84cb6b2fbf3c3b50d2cb1d81ee511a1253f1d59c15",
+      "source_file_count": 2,
+      "case_ids": [],
+      "native_status": "unverified",
+      "native_route_candidate": "/intensive-care/septic-shock"
+    },
+    {
+      "topic_id": "sepsis",
+      "title": "Sepsis & Septic Shock",
+      "section": "intensive-care",
+      "section_label": "Intensive Care",
+      "route": "/intensive-care/sepsis",
+      "exam_tags": [
+        "final",
+        "fficm",
+        "edic"
+      ],
+      "source_revision": "f13dad34e68f34325008d9563920b47007b8014fcf5cfeb339f8ba162b699b4a",
+      "source_file_count": 17,
+      "case_ids": [
+        "physiology-oxygen-dissociation",
+        "pharmacology-vasopressor-choice",
+        "pharmacology-antimicrobial-dosing",
+        "pharmacology-vancomycin-tdm",
+        "pharmacology-clozapine-perioperative",
+        "pharmacology-crrt-drug-dosing",
+        "icu-ards-proning",
+        "icu-neutropenic-sepsis",
+        "icu-asplenic-infection",
+        "icu-aki-rrt",
+        "icu-ventilator-associated-pneumonia",
+        "icu-paediatric-septic-shock",
+        "icu-immunoparalysis-secondary-infection",
+        "icu-paed-septic-shock-escalation",
+        "icu-paed-neonatal-septic-shock",
+        "icu-paed-sepsis-ward-escalation",
+        "txa-dic"
+      ],
+      "native_status": "unverified",
+      "native_route_candidate": "/intensive-care/sepsis"
+    },
+    {
+      "topic_id": "infectious-disease-icu",
+      "title": "Infectious Disease in ICU",
+      "section": "intensive-care",
+      "section_label": "Intensive Care",
+      "route": "/intensive-care/infectious-disease-icu",
+      "exam_tags": [
+        "final",
+        "fficm",
+        "edic"
+      ],
+      "source_revision": "c19b8254afc1d8f822c2cbdf67bc2c2e9eda37d987449c829345faf759f12c3f",
+      "source_file_count": 7,
+      "case_ids": [
+        "pharmacology-vancomycin-tdm",
+        "pharmacology-crrt-drug-dosing",
+        "icu-ventilator-associated-pneumonia",
+        "icu-immunoparalysis-secondary-infection"
+      ],
+      "native_status": "unverified",
+      "native_route_candidate": "/intensive-care/infectious-disease-icu"
+    },
+    {
+      "topic_id": "antimicrobials-icu",
+      "title": "Antimicrobials in ICU",
+      "section": "intensive-care",
+      "section_label": "Intensive Care",
+      "route": "/intensive-care/antimicrobials-icu",
+      "exam_tags": [
+        "fficm",
+        "edic"
+      ],
+      "source_revision": "937d8f545734f520f0a7459431035c679a271e8ff65de35842f09d7725e5abb0",
+      "source_file_count": 4,
+      "case_ids": [
+        "pharmacology-vancomycin-tdm",
+        "pharmacology-crrt-drug-dosing",
+        "icu-ventilator-associated-pneumonia"
+      ],
+      "native_status": "unverified",
+      "native_route_candidate": "/intensive-care/antimicrobials-icu"
+    },
+    {
+      "topic_id": "acid-base",
+      "title": "Acid-Base Disorders",
+      "section": "intensive-care",
+      "section_label": "Intensive Care",
+      "route": "/intensive-care/acid-base",
+      "exam_tags": [
+        "primary",
+        "final",
+        "fficm",
+        "edic"
+      ],
+      "source_revision": "4f48bc1fc28ce7b761c895a5dede9b8d41dd30d4ca0bdaf52e6aeb0b6c510214",
+      "source_file_count": 17,
+      "case_ids": [
+        "physiology-long-qt",
+        "physiology-altitude-hypoxia",
+        "physiology-cerebral-autoregulation",
+        "pharmacology-icu-sedation",
+        "icu-hagma-dka",
+        "icu-copd-mixed",
+        "icu-aki-rrt",
+        "icu-paracetamol-overdose",
+        "icu-massive-transfusion",
+        "icu-paed-dka-cerebral-oedema",
+        "paed-pyloric-stenosis"
+      ],
+      "native_status": "unverified",
+      "native_route_candidate": "/intensive-care/acid-base"
+    },
+    {
+      "topic_id": "metabolic-alkalosis",
+      "title": "Metabolic Alkalosis",
+      "section": "intensive-care",
+      "section_label": "Intensive Care",
+      "route": "/intensive-care/metabolic-alkalosis",
+      "exam_tags": [
+        "primary",
+        "final",
+        "fficm",
+        "edic"
+      ],
+      "source_revision": "33c77945b65846dc64efcf119437d1364c13db1a9cd91ce75768d285832e0bce",
+      "source_file_count": 3,
+      "case_ids": [],
+      "native_status": "unverified",
+      "native_route_candidate": "/intensive-care/metabolic-alkalosis"
+    },
+    {
+      "topic_id": "critical-care-overview",
+      "title": "Critical Care Overview: Structure, Team & Communication",
+      "section": "intensive-care",
+      "section_label": "Intensive Care",
+      "route": "/intensive-care/critical-care-overview",
+      "exam_tags": [
+        "final",
+        "fficm",
+        "edic"
+      ],
+      "source_revision": "2abcea656c9a1f69c80846b6dcfe7df701753dd54d84e58edcf4995c945b22cb",
+      "source_file_count": 2,
+      "case_ids": [
+        "icu-teaching-supervised-handover"
+      ],
+      "native_status": "unverified",
+      "native_route_candidate": "/intensive-care/critical-care-overview"
+    },
+    {
+      "topic_id": "icu-inpatient-journey",
+      "title": "The ICU Inpatient Journey: Admission to Discharge",
+      "section": "intensive-care",
+      "section_label": "Intensive Care",
+      "route": "/intensive-care/icu-inpatient-journey",
+      "exam_tags": [
+        "final",
+        "fficm",
+        "edic"
+      ],
+      "source_revision": "3a394a62726ccdf780699d292635bef98d967d2effd3bded52123941a77757f6",
+      "source_file_count": 3,
+      "case_ids": [],
+      "native_status": "unverified",
+      "native_route_candidate": "/intensive-care/icu-inpatient-journey"
+    },
+    {
+      "topic_id": "haemorrhagic-shock",
+      "title": "Haemorrhagic Shock & Resuscitation",
+      "section": "intensive-care",
+      "section_label": "Intensive Care",
+      "route": "/intensive-care/haemorrhagic-shock",
+      "exam_tags": [
+        "final",
+        "fficm",
+        "edic"
+      ],
+      "source_revision": "1b710df8a7eed77a4f623513fb7f62a193940dd8ff852f2eb1b05877ebfb702a",
+      "source_file_count": 2,
+      "case_ids": [],
+      "native_status": "unverified",
+      "native_route_candidate": "/intensive-care/haemorrhagic-shock"
+    },
+    {
+      "topic_id": "hypovolaemia",
+      "title": "Hypovolaemia & Fluid Resuscitation",
+      "section": "intensive-care",
+      "section_label": "Intensive Care",
+      "route": "/intensive-care/hypovolaemia",
+      "exam_tags": [
+        "final",
+        "fficm",
+        "edic"
+      ],
+      "source_revision": "0518c9a46de3d2f43ceda12c8bf3948bfde1bf17662c0bd07385b1816a3c7b9a",
+      "source_file_count": 2,
+      "case_ids": [],
+      "native_status": "unverified",
+      "native_route_candidate": "/intensive-care/hypovolaemia"
+    },
+    {
+      "topic_id": "peritonitis",
+      "title": "Peritonitis & Intra-abdominal Sepsis",
+      "section": "intensive-care",
+      "section_label": "Intensive Care",
+      "route": "/intensive-care/peritonitis",
+      "exam_tags": [
+        "final",
+        "fficm",
+        "edic"
+      ],
+      "source_revision": "842a274d23bc33b8dbe4b8675063e841e8ab1872bad76b61574a44b3bb3bf2ad",
+      "source_file_count": 2,
+      "case_ids": [],
+      "native_status": "unverified",
+      "native_route_candidate": "/intensive-care/peritonitis"
+    },
+    {
+      "topic_id": "fluid-balance",
+      "title": "Fluid Balance and Tonicity",
+      "section": "intensive-care",
+      "section_label": "Intensive Care",
+      "route": "/intensive-care/fluid-balance",
+      "exam_tags": [
+        "primary",
+        "final",
+        "fficm",
+        "edic"
+      ],
+      "source_revision": "3fed8db8de10dd80f33f794858565aea7c8ac48c68e341c7a068b3bbf6619170",
+      "source_file_count": 2,
+      "case_ids": [],
+      "native_status": "unverified",
+      "native_route_candidate": "/intensive-care/fluid-balance"
+    },
+    {
+      "topic_id": "aki-rrt",
+      "title": "Acute Kidney Injury & RRT",
+      "section": "intensive-care",
+      "section_label": "Intensive Care",
+      "route": "/intensive-care/aki-rrt",
+      "exam_tags": [
+        "final",
+        "fficm",
+        "edic"
+      ],
+      "source_revision": "1b759da14d6c4a1d03ee7b9b998d9a033d51866ef9fd53f729b53f4aa1b12b0b",
+      "source_file_count": 10,
+      "case_ids": [
+        "physiology-postop-oliguria",
+        "pharmacology-reversal-choice",
+        "pharmacology-antimicrobial-dosing",
+        "pharmacology-hepatic-drug-handling",
+        "pharmacology-vancomycin-tdm",
+        "pharmacology-crrt-drug-dosing",
+        "pharmacology-tox-lithium-dialysis",
+        "icu-hagma-dka",
+        "icu-aki-rrt",
+        "icu-burns-parkland",
+        "icu-ttp-vs-tma",
+        "icu-paed-hus-tma",
+        "txa-renal"
+      ],
+      "native_status": "unverified",
+      "native_route_candidate": "/intensive-care/aki-rrt"
+    },
+    {
+      "topic_id": "icu-nutrition",
+      "title": "Nutrition in Critical Care",
+      "section": "intensive-care",
+      "section_label": "Intensive Care",
+      "route": "/intensive-care/icu-nutrition",
+      "exam_tags": [
+        "fficm",
+        "edic"
+      ],
+      "source_revision": "7dfcd798ca5dcad84941370fbdc6e04c1a6372220a46439d5f8bf6bd92f5afa6",
+      "source_file_count": 7,
+      "case_ids": [],
+      "native_status": "unverified",
+      "native_route_candidate": "/intensive-care/icu-nutrition"
+    },
+    {
+      "topic_id": "icu-endocrine-emergencies",
+      "title": "Endocrine Emergencies in ICU",
+      "section": "intensive-care",
+      "section_label": "Intensive Care",
+      "route": "/intensive-care/icu-endocrine-emergencies",
+      "exam_tags": [
+        "final",
+        "fficm",
+        "edic"
+      ],
+      "source_revision": "c2e84e4c05015a044bbb9bad3f5f145a6a8f55eefe24326e9f1fda65f3aa9e1a",
+      "source_file_count": 11,
+      "case_ids": [
+        "physiology-siadh-diabetes-insipidus",
+        "steroid-colectomy",
+        "steroid-inhaled",
+        "steroid-addisons",
+        "steroid-joint",
+        "phaeo-prep",
+        "phaeo-beta",
+        "phaeo-handling",
+        "phaeo-recovery",
+        "steroid-dental",
+        "steroid-pituitary",
+        "phaeo-pregnancy",
+        "phaeo-incidental"
+      ],
+      "native_status": "unverified",
+      "native_route_candidate": "/intensive-care/icu-endocrine-emergencies"
+    },
+    {
+      "topic_id": "dka",
+      "title": "Diabetic Ketoacidosis (DKA)",
+      "section": "intensive-care",
+      "section_label": "Intensive Care",
+      "route": "/intensive-care/dka",
+      "exam_tags": [
+        "primary",
+        "final",
+        "fficm",
+        "edic"
+      ],
+      "source_revision": "5d2648c66ac029afb1b0235adde73ef134d976bfa7391ef4823f85afb15775c9",
+      "source_file_count": 3,
+      "case_ids": [],
+      "native_status": "unverified",
+      "native_route_candidate": "/intensive-care/dka"
+    },
+    {
+      "topic_id": "thyroid-storm",
+      "title": "Thyroid Storm",
+      "section": "intensive-care",
+      "section_label": "Intensive Care",
+      "route": "/intensive-care/thyroid-storm",
+      "exam_tags": [
+        "final",
+        "fficm",
+        "edic"
+      ],
+      "source_revision": "7be8a4589574429c2774c726334b8d3e6d366a68581663602fad77c33fe758e5",
+      "source_file_count": 3,
+      "case_ids": [],
+      "native_status": "unverified",
+      "native_route_candidate": "/intensive-care/thyroid-storm"
+    },
+    {
+      "topic_id": "adrenal-crisis",
+      "title": "Adrenal Crisis",
+      "section": "intensive-care",
+      "section_label": "Intensive Care",
+      "route": "/intensive-care/adrenal-crisis",
+      "exam_tags": [
+        "final",
+        "fficm",
+        "edic"
+      ],
+      "source_revision": "6a7273d079390143c72436ff003e190966a6b10f46ac0b8a9b0040e01ed7c0bd",
+      "source_file_count": 3,
+      "case_ids": [],
+      "native_status": "unverified",
+      "native_route_candidate": "/intensive-care/adrenal-crisis"
+    },
+    {
+      "topic_id": "pituitary-apoplexy",
+      "title": "Pituitary Apoplexy",
+      "section": "intensive-care",
+      "section_label": "Intensive Care",
+      "route": "/intensive-care/pituitary-apoplexy",
+      "exam_tags": [
+        "final",
+        "fficm",
+        "edic"
+      ],
+      "source_revision": "b2f44697aa597c0fe501e9d3b2ed10185a588ffaa56696d2d9e725f1b4e5752f",
+      "source_file_count": 3,
+      "case_ids": [],
+      "native_status": "unverified",
+      "native_route_candidate": "/intensive-care/pituitary-apoplexy"
+    },
+    {
+      "topic_id": "neurointensive-care",
+      "title": "Neurointensive Care",
+      "section": "intensive-care",
+      "section_label": "Intensive Care",
+      "route": "/intensive-care/neurointensive-care",
+      "exam_tags": [
+        "final",
+        "fficm",
+        "edic"
+      ],
+      "source_revision": "dea64e7c2f39e3131b292dc733f9b94c1be4f4e5191330f1838df7e8adf741e2",
+      "source_file_count": 10,
+      "case_ids": [
+        "physiology-siadh-diabetes-insipidus",
+        "physiology-cerebral-autoregulation",
+        "pharmacology-anticoagulant-reversal",
+        "icu-tbi-neuroprotection",
+        "icu-death-neuro-criteria-donation",
+        "icu-neuroprognostication-cardiac-arrest",
+        "icu-paed-dka-cerebral-oedema",
+        "icu-paed-tbi"
+      ],
+      "native_status": "unverified",
+      "native_route_candidate": "/intensive-care/neurointensive-care"
+    },
+    {
+      "topic_id": "icu-sedation-delirium",
+      "title": "ICU Sedation & Delirium",
+      "section": "intensive-care",
+      "section_label": "Intensive Care",
+      "route": "/intensive-care/icu-sedation-delirium",
+      "exam_tags": [
+        "fficm",
+        "edic"
+      ],
+      "source_revision": "5ca73b58887de201972eba736c20b430df7a0a2906f0543fbeb4865f9677709b",
+      "source_file_count": 4,
+      "case_ids": [
+        "pharmacology-icu-sedation",
+        "pharmacology-serotonin-syndrome"
+      ],
+      "native_status": "unverified",
+      "native_route_candidate": "/intensive-care/icu-sedation-delirium"
+    },
+    {
+      "topic_id": "acute-liver-failure",
+      "title": "Acute Liver Failure",
+      "section": "intensive-care",
+      "section_label": "Intensive Care",
+      "route": "/intensive-care/acute-liver-failure",
+      "exam_tags": [
+        "fficm",
+        "edic"
+      ],
+      "source_revision": "28995b5c25058a4690502d27612b52d9bccc88f2152bb39bf8646713f69f5559",
+      "source_file_count": 5,
+      "case_ids": [
+        "physiology-liver-coagulopathy",
+        "pharmacology-tox-paracetamol-child",
+        "pharmacology-tox-iron-toddler",
+        "icu-paracetamol-overdose"
+      ],
+      "native_status": "unverified",
+      "native_route_candidate": "/intensive-care/acute-liver-failure"
+    },
+    {
+      "topic_id": "acute-pancreatitis",
+      "title": "Acute Severe Pancreatitis",
+      "section": "intensive-care",
+      "section_label": "Intensive Care",
+      "route": "/intensive-care/acute-pancreatitis",
+      "exam_tags": [
+        "final",
+        "fficm",
+        "edic"
+      ],
+      "source_revision": "a7a6cbc7c1d919a3e4c6857a63b8afd6cf705c1e892368a9f9305be297328b68",
+      "source_file_count": 10,
+      "case_ids": [],
+      "native_status": "unverified",
+      "native_route_candidate": "/intensive-care/acute-pancreatitis"
+    },
+    {
+      "topic_id": "abdominal-compartment-syndrome",
+      "title": "Abdominal Compartment Syndrome",
+      "section": "intensive-care",
+      "section_label": "Intensive Care",
+      "route": "/intensive-care/abdominal-compartment-syndrome",
+      "exam_tags": [
+        "final",
+        "fficm",
+        "edic"
+      ],
+      "source_revision": "0786d21fb12637f61b73e008b8030754508938f9b1cf6baeb3f03a3c7b616cfe",
+      "source_file_count": 3,
+      "case_ids": [],
+      "native_status": "unverified",
+      "native_route_candidate": "/intensive-care/abdominal-compartment-syndrome"
+    },
+    {
+      "topic_id": "toxicology",
+      "title": "Toxicology & Poisoning",
+      "section": "intensive-care",
+      "section_label": "Intensive Care",
+      "route": "/intensive-care/toxicology",
+      "exam_tags": [
+        "final",
+        "fficm",
+        "edic"
+      ],
+      "source_revision": "63b7df01c5b9987a944d340d13c1e96f05395996d67354e9dd5512e48ba1f638",
+      "source_file_count": 5,
+      "case_ids": [
+        "pharmacology-icu-sedation",
+        "pharmacology-serotonin-syndrome",
+        "pharmacology-nmb-anaphylaxis",
+        "pharmacology-tox-paracetamol-child",
+        "pharmacology-tox-tca-adolescent",
+        "pharmacology-tox-ccb-hiet",
+        "pharmacology-tox-iron-toddler",
+        "pharmacology-tox-lithium-dialysis",
+        "pharmacology-tox-paediatric-last",
+        "icu-paracetamol-overdose"
+      ],
+      "native_status": "unverified",
+      "native_route_candidate": "/intensive-care/toxicology"
+    },
+    {
+      "topic_id": "transfusion-coagulation",
+      "title": "Transfusion & Coagulation",
+      "section": "intensive-care",
+      "section_label": "Intensive Care",
+      "route": "/intensive-care/transfusion-coagulation",
+      "exam_tags": [
+        "final",
+        "fficm",
+        "edic"
+      ],
+      "source_revision": "3adc5abacbee9236ff97a9b49e2462204fc8da2f442df2b5815cbee80e3b358f",
+      "source_file_count": 11,
+      "case_ids": [
+        "physiology-oxygen-dissociation",
+        "physiology-liver-coagulopathy",
+        "pharmacology-anticoagulant-reversal",
+        "pharmacology-hepatic-drug-handling",
+        "pharmacology-warfarin-enzyme-interaction",
+        "pharmacology-apixaban-emergency-reversal",
+        "icu-massive-transfusion",
+        "icu-paed-hus-tma",
+        "txa-trauma",
+        "txa-pph",
+        "txa-elective",
+        "txa-dic",
+        "txa-renal",
+        "txa-cardiac"
+      ],
+      "native_status": "unverified",
+      "native_route_candidate": "/intensive-care/transfusion-coagulation"
+    },
+    {
+      "topic_id": "haematology-icu",
+      "title": "Haematological & Immunological Disorders",
+      "section": "intensive-care",
+      "section_label": "Intensive Care",
+      "route": "/intensive-care/haematology-icu",
+      "exam_tags": [
+        "fficm",
+        "edic"
+      ],
+      "source_revision": "1b88fe64c71216400b941754b7a914a5d7c15073a0e39995fe73ed4b7c9c77b9",
+      "source_file_count": 8,
+      "case_ids": [
+        "icu-ttp-vs-tma",
+        "icu-paed-hus-tma",
+        "icu-paed-major-trauma"
+      ],
+      "native_status": "unverified",
+      "native_route_candidate": "/intensive-care/haematology-icu"
+    },
+    {
+      "topic_id": "immunology-intensivists",
+      "title": "Immunology for Intensivists",
+      "section": "intensive-care",
+      "section_label": "Intensive Care",
+      "route": "/intensive-care/immunology-intensivists",
+      "exam_tags": [
+        "fficm",
+        "edic"
+      ],
+      "source_revision": "2f32542e30bdf59e1d54da2faa73a84f5755811ce354849571510f6a5768a381",
+      "source_file_count": 3,
+      "case_ids": [
+        "icu-neutropenic-sepsis",
+        "icu-asplenic-infection",
+        "icu-ventilator-associated-pneumonia",
+        "icu-immunoparalysis-secondary-infection",
+        "icu-paed-hus-tma"
+      ],
+      "native_status": "unverified",
+      "native_route_candidate": "/intensive-care/immunology-intensivists"
+    },
+    {
+      "topic_id": "postop-high-risk-icu",
+      "title": "Critical Care of the High-Risk Surgical Patient",
+      "section": "intensive-care",
+      "section_label": "Intensive Care",
+      "route": "/intensive-care/postop-high-risk-icu",
+      "exam_tags": [
+        "final",
+        "fficm",
+        "edic"
+      ],
+      "source_revision": "641e186ef1ffb10abe79172f8bba4d675546c399eb0f494d28ee232458461d3d",
+      "source_file_count": 7,
+      "case_ids": [
+        "physiology-postop-oliguria"
+      ],
+      "native_status": "unverified",
+      "native_route_candidate": "/intensive-care/postop-high-risk-icu"
+    },
+    {
+      "topic_id": "paediatric-icu",
+      "title": "Paediatric Intensive Care & Emergencies",
+      "section": "intensive-care",
+      "section_label": "Intensive Care",
+      "route": "/intensive-care/paediatric-icu",
+      "exam_tags": [
+        "fficm",
+        "edic"
+      ],
+      "source_revision": "376eea9545dd8568771cb8f8709500c30b7f1c2fad2dc3535b959632d9564cab",
+      "source_file_count": 5,
+      "case_ids": [
+        "physiology-neonatal-transition",
+        "pharmacology-tox-paracetamol-child",
+        "pharmacology-tox-iron-toddler",
+        "icu-paediatric-septic-shock",
+        "icu-paed-ards",
+        "icu-paed-septic-shock-escalation",
+        "icu-paed-hus-tma",
+        "icu-paed-dka-cerebral-oedema",
+        "icu-paed-bronchiolitis",
+        "icu-paed-tbi",
+        "icu-paed-neonatal-resuscitation",
+        "icu-paed-neonatal-septic-shock",
+        "icu-paed-sepsis-ward-escalation",
+        "icu-paed-major-trauma",
+        "icu-paed-burns",
+        "paed-fontan-appendicectomy",
+        "paed-neonatal-resuscitation",
+        "paed-tet-spell"
+      ],
+      "native_status": "unverified",
+      "native_route_candidate": "/intensive-care/paediatric-icu"
+    },
+    {
+      "topic_id": "burns-icu",
+      "title": "Burns Intensive Care",
+      "section": "intensive-care",
+      "section_label": "Intensive Care",
+      "route": "/intensive-care/burns-icu",
+      "exam_tags": [
+        "final",
+        "fficm",
+        "edic"
+      ],
+      "source_revision": "cfcc2c8e001a716206819c6c19e59503452825cdd41f7b01655369f208d3ecb4",
+      "source_file_count": 9,
+      "case_ids": [
+        "icu-burns-parkland",
+        "icu-paed-burns"
+      ],
+      "native_status": "unverified",
+      "native_route_candidate": "/intensive-care/burns-icu"
+    },
+    {
+      "topic_id": "organ-donation",
+      "title": "Organ Donation",
+      "section": "intensive-care",
+      "section_label": "Intensive Care",
+      "route": "/intensive-care/organ-donation",
+      "exam_tags": [
+        "fficm",
+        "edic"
+      ],
+      "source_revision": "eb1b4bae38cfe90e2ea458e6dbc5f42a970ac1a21e0621c799ce970a81f65e96",
+      "source_file_count": 4,
+      "case_ids": [
+        "icu-death-neuro-criteria-donation"
+      ],
+      "native_status": "unverified",
+      "native_route_candidate": "/intensive-care/organ-donation"
+    },
+    {
+      "topic_id": "prognostication-ethics-icu",
+      "title": "Prognostication, Ethics & Outcomes",
+      "section": "intensive-care",
+      "section_label": "Intensive Care",
+      "route": "/intensive-care/prognostication-ethics-icu",
+      "exam_tags": [
+        "final",
+        "fficm",
+        "edic"
+      ],
+      "source_revision": "5347162a4bb4b114288868f5a73f62e017d3f9c0f58de4545f36ea5a6fa2a0f7",
+      "source_file_count": 6,
+      "case_ids": [
+        "icu-paracetamol-overdose",
+        "icu-death-neuro-criteria-donation",
+        "icu-immunoparalysis-secondary-infection",
+        "icu-ttp-vs-tma",
+        "icu-neuroprognostication-cardiac-arrest"
+      ],
+      "native_status": "unverified",
+      "native_route_candidate": "/intensive-care/prognostication-ethics-icu"
+    },
+    {
+      "topic_id": "pics-follow-up",
+      "title": "PICS Follow-Up Plan",
+      "section": "intensive-care",
+      "section_label": "Intensive Care",
+      "route": "/intensive-care/pics-follow-up",
+      "exam_tags": [
+        "final",
+        "fficm",
+        "edic"
+      ],
+      "source_revision": "bc65f2463814cf9e52801c412d71a53331b0886b84371ca439adf53024c9fc7f",
+      "source_file_count": 2,
+      "case_ids": [],
+      "native_status": "unverified",
+      "native_route_candidate": "/intensive-care/pics-follow-up"
+    },
+    {
+      "topic_id": "end-of-life-communication",
+      "title": "End-of-Life Care & Communication",
+      "section": "intensive-care",
+      "section_label": "Intensive Care",
+      "route": "/intensive-care/end-of-life-communication",
+      "exam_tags": [
+        "fficm",
+        "edic"
+      ],
+      "source_revision": "a20b1e3bd63b999d0921755bb3ce0413fb6c9be7539fb0756486b5928faef554",
+      "source_file_count": 2,
+      "case_ids": [
+        "icu-post-arrest-care"
+      ],
+      "native_status": "unverified",
+      "native_route_candidate": "/intensive-care/end-of-life-communication"
+    },
+    {
+      "topic_id": "non-technical-skills",
+      "title": "Non-Technical Skills & Human Factors",
+      "section": "intensive-care",
+      "section_label": "Intensive Care",
+      "route": "/intensive-care/non-technical-skills",
+      "exam_tags": [
+        "fficm",
+        "edic"
+      ],
+      "source_revision": "edf82829f6ea3163298915078fc1dad4465ba304bc328b0096745999176045b6",
+      "source_file_count": 2,
+      "case_ids": [
+        "icu-teaching-supervised-handover",
+        "icu-quality-improvement-handover"
+      ],
+      "native_status": "unverified",
+      "native_route_candidate": "/intensive-care/non-technical-skills"
+    },
+    {
+      "topic_id": "operative-steps",
+      "title": "Operations Library: Surgical Steps for Anaesthetists",
+      "section": "perioperative",
+      "section_label": "Perioperative Medicine",
+      "route": "/perioperative/operative-steps",
+      "exam_tags": [
+        "final"
+      ],
+      "source_revision": "252a0bda2ee47f607ce55351616a64efcb0a2fbbad05604ba39ad2cb8201e067",
+      "source_file_count": 9,
+      "case_ids": [],
+      "native_status": "unverified",
+      "native_route_candidate": "/perioperative/operative-steps"
+    },
+    {
+      "topic_id": "preoperative-assessment",
+      "title": "Preoperative Assessment",
+      "section": "perioperative",
+      "section_label": "Perioperative Medicine",
+      "route": "/perioperative/preoperative-assessment",
+      "exam_tags": [
+        "final"
+      ],
+      "source_revision": "cf3c8e69ae2cd6e1fff44a374aa78b16b11d1e9f0d9a2ea7cc6eac97b8c477eb",
+      "source_file_count": 3,
+      "case_ids": [
+        "physiology-autonomic-neuropathy",
+        "pharmacology-warfarin-enzyme-interaction",
+        "pharmacology-apixaban-emergency-reversal",
+        "pharmacology-clozapine-perioperative",
+        "steroid-joint",
+        "phaeo-prep",
+        "txa-elective",
+        "steroid-pituitary",
+        "phaeo-incidental",
+        "paed-ex-premature-hernia"
+      ],
+      "native_status": "unverified",
+      "native_route_candidate": "/perioperative/preoperative-assessment"
+    },
+    {
+      "topic_id": "anaesthetic-risk",
+      "title": "Anaesthetic Risk & Informed Consent",
+      "section": "perioperative",
+      "section_label": "Perioperative Medicine",
+      "route": "/perioperative/anaesthetic-risk",
+      "exam_tags": [
+        "primary",
+        "final",
+        "fficm",
+        "edic"
+      ],
+      "source_revision": "2be5a37a1e361111acf2053e058d816f8862d59f5a5290b3a9c5d271df06f365",
+      "source_file_count": 9,
+      "case_ids": [],
+      "native_status": "unverified",
+      "native_route_candidate": "/perioperative/anaesthetic-risk"
+    },
+    {
+      "topic_id": "enhanced-recovery",
+      "title": "Enhanced Recovery (ERAS)",
+      "section": "perioperative",
+      "section_label": "Perioperative Medicine",
+      "route": "/perioperative/enhanced-recovery",
+      "exam_tags": [
+        "final"
+      ],
+      "source_revision": "918fd650b0ae0c49293244ba4fa5a3b9ae7094d84a9ec1b4fa97796ed8e8ddef",
+      "source_file_count": 1,
+      "case_ids": [],
+      "native_status": "unverified",
+      "native_route_candidate": "/perioperative/enhanced-recovery"
+    },
+    {
+      "topic_id": "perioperative-fluids",
+      "title": "Perioperative Fluid Therapy",
+      "section": "perioperative",
+      "section_label": "Perioperative Medicine",
+      "route": "/perioperative/perioperative-fluids",
+      "exam_tags": [
+        "final",
+        "fficm"
+      ],
+      "source_revision": "374abe39153f3269ad9626a87e953627f283bac54900d08ae3101be8da1f88b5",
+      "source_file_count": 5,
+      "case_ids": [
+        "physiology-postop-oliguria",
+        "icu-hagma-dka",
+        "icu-aki-rrt",
+        "icu-burns-parkland",
+        "icu-paed-dka-cerebral-oedema",
+        "paed-pyloric-stenosis"
+      ],
+      "native_status": "unverified",
+      "native_route_candidate": "/perioperative/perioperative-fluids"
+    },
+    {
+      "topic_id": "vascular-access-devices",
+      "title": "Vascular Access Devices",
+      "section": "perioperative",
+      "section_label": "Perioperative Medicine",
+      "route": "/perioperative/vascular-access-devices",
+      "exam_tags": [
+        "primary",
+        "final",
+        "fficm"
+      ],
+      "source_revision": "8f45baa8e939983765ab1e917be60e56826e1ae3b2021828a24b05a49a5bbd55",
+      "source_file_count": 5,
+      "case_ids": [
+        "physics-ultrasound-artefact",
+        "physiology-tamponade"
+      ],
+      "native_status": "unverified",
+      "native_route_candidate": "/perioperative/vascular-access-devices"
+    },
+    {
+      "topic_id": "cardiovascular-disease",
+      "title": "Cardiovascular Co-Existing Disease",
+      "section": "perioperative",
+      "section_label": "Perioperative Medicine",
+      "route": "/perioperative/cardiovascular-disease",
+      "exam_tags": [
+        "primary",
+        "final",
+        "fficm"
+      ],
+      "source_revision": "81b18b49a6fbad436a17d181aabff357a1b114b7adbdea50005aaa9957cd811b",
+      "source_file_count": 3,
+      "case_ids": [
+        "physiology-aortic-stenosis",
+        "physiology-diastolic-dysfunction",
+        "paed-fontan-appendicectomy",
+        "paed-tet-spell"
+      ],
+      "native_status": "unverified",
+      "native_route_candidate": "/perioperative/cardiovascular-disease"
+    },
+    {
+      "topic_id": "respiratory-disease",
+      "title": "Respiratory Co-Existing Disease",
+      "section": "perioperative",
+      "section_label": "Perioperative Medicine",
+      "route": "/perioperative/respiratory-disease",
+      "exam_tags": [
+        "primary",
+        "final",
+        "fficm"
+      ],
+      "source_revision": "6e7b3876a4d51526e540772748a7c84fd2256691a6f2a30a6c6348e4f1f14e59",
+      "source_file_count": 9,
+      "case_ids": [
+        "icu-copd-mixed",
+        "steroid-inhaled"
+      ],
+      "native_status": "unverified",
+      "native_route_candidate": "/perioperative/respiratory-disease"
+    },
+    {
+      "topic_id": "endocrine-disease",
+      "title": "Endocrine Co-Existing Disease",
+      "section": "perioperative",
+      "section_label": "Perioperative Medicine",
+      "route": "/perioperative/endocrine-disease",
+      "exam_tags": [
+        "primary",
+        "final",
+        "fficm"
+      ],
+      "source_revision": "dc8fa350ffbec842d8c8eb86d565efd302c7ebd003dad7a91ba3dcccc2443d5c",
+      "source_file_count": 7,
+      "case_ids": [
+        "physiology-autonomic-neuropathy",
+        "steroid-colectomy",
+        "steroid-inhaled",
+        "steroid-addisons",
+        "steroid-joint",
+        "phaeo-prep",
+        "phaeo-beta",
+        "phaeo-handling",
+        "phaeo-recovery",
+        "steroid-dental",
+        "steroid-pituitary",
+        "phaeo-pregnancy",
+        "phaeo-incidental"
+      ],
+      "native_status": "unverified",
+      "native_route_candidate": "/perioperative/endocrine-disease"
+    },
+    {
+      "topic_id": "thyroid-function",
+      "title": "Thyroid Function",
+      "section": "perioperative",
+      "section_label": "Perioperative Medicine",
+      "route": "/perioperative/thyroid-function",
+      "exam_tags": [
+        "primary",
+        "final",
+        "fficm"
+      ],
+      "source_revision": "ed1177592ec4b08279ec8b75a7b1eaf09823a673565682ab9a20a89f32b93c5c",
+      "source_file_count": 3,
+      "case_ids": [],
+      "native_status": "unverified",
+      "native_route_candidate": "/perioperative/thyroid-function"
+    },
+    {
+      "topic_id": "diabetes-management",
+      "title": "Diabetes Management",
+      "section": "perioperative",
+      "section_label": "Perioperative Medicine",
+      "route": "/perioperative/diabetes-management",
+      "exam_tags": [
+        "primary",
+        "final",
+        "fficm"
+      ],
+      "source_revision": "c6557d8fa446889eed1aa265139c1a58737cabdbb0a4e48c2f771aa92d10849d",
+      "source_file_count": 3,
+      "case_ids": [],
+      "native_status": "unverified",
+      "native_route_candidate": "/perioperative/diabetes-management"
+    },
+    {
+      "topic_id": "endocrine-tumours",
+      "title": "Endocrine Tumours",
+      "section": "perioperative",
+      "section_label": "Perioperative Medicine",
+      "route": "/perioperative/endocrine-tumours",
+      "exam_tags": [
+        "primary",
+        "final",
+        "fficm"
+      ],
+      "source_revision": "5e79458d983c26e5ebcd3223a7962c5cf068e0f89e8fd17937e3275a117e501e",
+      "source_file_count": 3,
+      "case_ids": [],
+      "native_status": "unverified",
+      "native_route_candidate": "/perioperative/endocrine-tumours"
+    },
+    {
+      "topic_id": "neurological-disease",
+      "title": "Neurological Co-Existing Disease",
+      "section": "perioperative",
+      "section_label": "Perioperative Medicine",
+      "route": "/perioperative/neurological-disease",
+      "exam_tags": [
+        "primary",
+        "final",
+        "fficm"
+      ],
+      "source_revision": "6510b015565d2b04074e5f1b1cb0b348fdae924525e89b310e8ab27b35320f93",
+      "source_file_count": 7,
+      "case_ids": [
+        "physiology-dysreflexia",
+        "physiology-autonomic-neuropathy",
+        "physiology-nmj-myasthenia-lambert-eaton",
+        "pharmacology-serotonin-syndrome"
+      ],
+      "native_status": "unverified",
+      "native_route_candidate": "/perioperative/neurological-disease"
+    },
+    {
+      "topic_id": "haematological-disease",
+      "title": "Haematological Co-Existing Disease",
+      "section": "perioperative",
+      "section_label": "Perioperative Medicine",
+      "route": "/perioperative/haematological-disease",
+      "exam_tags": [
+        "primary",
+        "final",
+        "fficm"
+      ],
+      "source_revision": "4dc84518e9878cd8c5885bcd67713f20b0e0cc0b6f7789c3e7038c06446f08b0",
+      "source_file_count": 1,
+      "case_ids": [
+        "physiology-preeclampsia",
+        "icu-ttp-vs-tma",
+        "txa-trauma",
+        "txa-pph",
+        "txa-elective",
+        "txa-dic",
+        "txa-renal",
+        "txa-cardiac"
+      ],
+      "native_status": "unverified",
+      "native_route_candidate": "/perioperative/haematological-disease"
+    },
+    {
+      "topic_id": "hepatic-disease",
+      "title": "Hepatic Co-Existing Disease",
+      "section": "perioperative",
+      "section_label": "Perioperative Medicine",
+      "route": "/perioperative/hepatic-disease",
+      "exam_tags": [
+        "final",
+        "fficm"
+      ],
+      "source_revision": "3a39654742c1192923fa1505e13638a5c46a8a50b14366dd7d821a7df57ed01e",
+      "source_file_count": 1,
+      "case_ids": [
+        "physiology-liver-coagulopathy",
+        "pharmacology-hepatic-drug-handling"
+      ],
+      "native_status": "unverified",
+      "native_route_candidate": "/perioperative/hepatic-disease"
+    },
+    {
+      "topic_id": "renal-disease",
+      "title": "Renal Co-Existing Disease",
+      "section": "perioperative",
+      "section_label": "Perioperative Medicine",
+      "route": "/perioperative/renal-disease",
+      "exam_tags": [
+        "primary",
+        "final",
+        "fficm"
+      ],
+      "source_revision": "0a7ffe4dab0fe467d0148bb29e8b21145f214d5c4ff165c5fc8f846d25306603",
+      "source_file_count": 2,
+      "case_ids": [],
+      "native_status": "unverified",
+      "native_route_candidate": "/perioperative/renal-disease"
+    },
+    {
+      "topic_id": "musculoskeletal-disease",
+      "title": "Musculoskeletal & Rheumatological Disease",
+      "section": "perioperative",
+      "section_label": "Perioperative Medicine",
+      "route": "/perioperative/musculoskeletal-disease",
+      "exam_tags": [
+        "final",
+        "fficm"
+      ],
+      "source_revision": "595e8cc8d66b9e8460638e5944705c7842b9fc6cfee3c1a3cf8191119366a5be",
+      "source_file_count": 1,
+      "case_ids": [],
+      "native_status": "unverified",
+      "native_route_candidate": "/perioperative/musculoskeletal-disease"
+    },
+    {
+      "topic_id": "gastrointestinal-disease",
+      "title": "Gastrointestinal Co-Existing Disease",
+      "section": "perioperative",
+      "section_label": "Perioperative Medicine",
+      "route": "/perioperative/gastrointestinal-disease",
+      "exam_tags": [
+        "final",
+        "fficm"
+      ],
+      "source_revision": "e6fc1cd5d20e08fe7bc3db8b746f9e4abe7671e3d31207e83d2ad46359bec6c0",
+      "source_file_count": 1,
+      "case_ids": [],
+      "native_status": "unverified",
+      "native_route_candidate": "/perioperative/gastrointestinal-disease"
+    },
+    {
+      "topic_id": "psychiatric-substance-disease",
+      "title": "Psychiatric Disease & Substance Misuse",
+      "section": "perioperative",
+      "section_label": "Perioperative Medicine",
+      "route": "/perioperative/psychiatric-substance-disease",
+      "exam_tags": [
+        "final",
+        "fficm"
+      ],
+      "source_revision": "7fbf9f08829adb44ba34971a9905fd7a9111e8461a53cf3c78b3df756446cc52",
+      "source_file_count": 1,
+      "case_ids": [
+        "pharmacology-tox-lithium-dialysis"
+      ],
+      "native_status": "unverified",
+      "native_route_candidate": "/perioperative/psychiatric-substance-disease"
+    },
+    {
+      "topic_id": "complex-needs-anaesthesia",
+      "title": "Anaesthesia for Patients with Complex Needs",
+      "section": "perioperative",
+      "section_label": "Perioperative Medicine",
+      "route": "/perioperative/complex-needs-anaesthesia",
+      "exam_tags": [
+        "final",
+        "fficm"
+      ],
+      "source_revision": "a9b2bf4fa16ac0edd9c2a3768a158717ca9b5c953bd053709f532c509980b848",
+      "source_file_count": 1,
+      "case_ids": [],
+      "native_status": "unverified",
+      "native_route_candidate": "/perioperative/complex-needs-anaesthesia"
+    },
+    {
+      "topic_id": "immunosuppression-hiv",
+      "title": "Immunosuppression & HIV",
+      "section": "perioperative",
+      "section_label": "Perioperative Medicine",
+      "route": "/perioperative/immunosuppression-hiv",
+      "exam_tags": [
+        "final",
+        "fficm"
+      ],
+      "source_revision": "22fc6bf03ca81f27c0e13b6cd048e32765c157f236aca29a7019e995e563ec1c",
+      "source_file_count": 1,
+      "case_ids": [],
+      "native_status": "unverified",
+      "native_route_candidate": "/perioperative/immunosuppression-hiv"
+    },
+    {
+      "topic_id": "genetic-syndromes",
+      "title": "Genetic Syndromes & Anaesthesia",
+      "section": "perioperative",
+      "section_label": "Perioperative Medicine",
+      "route": "/perioperative/genetic-syndromes",
+      "exam_tags": [
+        "final",
+        "fficm"
+      ],
+      "source_revision": "d798448364165a96ab5a5dc59f144bcd3a20b64186ef15b4a2da03b560701c67",
+      "source_file_count": 1,
+      "case_ids": [
+        "pharmacology-sux-apnoea",
+        "pharmacology-nmb-anaphylaxis"
+      ],
+      "native_status": "unverified",
+      "native_route_candidate": "/perioperative/genetic-syndromes"
+    },
+    {
+      "topic_id": "atomic-structure-bonding",
+      "title": "Atomic Structure & Chemical Bonding",
+      "section": "chemistry",
+      "section_label": "Chemistry Foundations",
+      "route": "/chemistry/atomic-structure-bonding",
+      "exam_tags": [
+        "primary"
+      ],
+      "source_revision": "e537d7f6612dd3c021a53e4d5ae6db49e137f3bd6e372dbb962d33a1bbb8859b",
+      "source_file_count": 5,
+      "case_ids": [],
+      "native_status": "unverified",
+      "native_route_candidate": "/chemistry/atomic-structure-bonding"
+    },
+    {
+      "topic_id": "temperature-ph",
+      "title": "Temperature & pH",
+      "section": "chemistry",
+      "section_label": "Chemistry Foundations",
+      "route": "/chemistry/temperature-ph",
+      "exam_tags": [
+        "primary",
+        "final",
+        "fficm"
+      ],
+      "source_revision": "b6768fa8d035dff77ce4ef8b145afd14446888e25072341bdd89bb26709af4f8",
+      "source_file_count": 2,
+      "case_ids": [],
+      "native_status": "unverified",
+      "native_route_candidate": "/chemistry/temperature-ph"
+    },
+    {
+      "topic_id": "acids-bases-buffers",
+      "title": "Acids, Bases & Buffer Systems",
+      "section": "chemistry",
+      "section_label": "Chemistry Foundations",
+      "route": "/chemistry/acids-bases-buffers",
+      "exam_tags": [
+        "primary",
+        "final",
+        "fficm"
+      ],
+      "source_revision": "5861488297bc3225ac1197ad93ebd03be47d511895e0d4b95fbc9d6fceffd614",
+      "source_file_count": 4,
+      "case_ids": [],
+      "native_status": "unverified",
+      "native_route_candidate": "/chemistry/acids-bases-buffers"
+    },
+    {
+      "topic_id": "organic-chemistry",
+      "title": "Organic Chemistry for Anaesthetists",
+      "section": "chemistry",
+      "section_label": "Chemistry Foundations",
+      "route": "/chemistry/organic-chemistry",
+      "exam_tags": [
+        "primary"
+      ],
+      "source_revision": "b22caf3897112148be21f1d82f5dc711cc24538ec69505649e16ea0f6b6ef304",
+      "source_file_count": 7,
+      "case_ids": [],
+      "native_status": "unverified",
+      "native_route_candidate": "/chemistry/organic-chemistry"
+    },
+    {
+      "topic_id": "solutions-concentration",
+      "title": "Solutions & Concentration",
+      "section": "chemistry",
+      "section_label": "Chemistry Foundations",
+      "route": "/chemistry/solutions-concentration",
+      "exam_tags": [
+        "primary",
+        "final"
+      ],
+      "source_revision": "726b6c5863a3af8329f4da13192225d446fc3096f08d2d4aa7798698c2fb5055",
+      "source_file_count": 3,
+      "case_ids": [],
+      "native_status": "unverified",
+      "native_route_candidate": "/chemistry/solutions-concentration"
+    },
+    {
+      "topic_id": "oxidation-reduction",
+      "title": "Oxidation, Reduction & Electrochemistry",
+      "section": "chemistry",
+      "section_label": "Chemistry Foundations",
+      "route": "/chemistry/oxidation-reduction",
+      "exam_tags": [
+        "primary"
+      ],
+      "source_revision": "8c176ca05ab7fdcab31d320593a32c2855bc308a65cec334630c8c985e6121b2",
+      "source_file_count": 3,
+      "case_ids": [],
+      "native_status": "unverified",
+      "native_route_candidate": "/chemistry/oxidation-reduction"
+    }
+  ]
+}

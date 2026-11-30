@@ -2088,7 +2088,8 @@
       "topicId": "defibrillation-pacing",
       "file": "src/pages/topics/DefibrillationPacingTopic.tsx",
       "requiredLabels": [
-        "BJA Educ 2005"
+        "Cross & Plunkett Ch.14",
+        "RCUK ALS 2025"
       ]
     },
     {

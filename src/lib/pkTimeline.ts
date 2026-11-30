@@ -1,9 +1,14 @@
 /**
- * Derives numeric pharmacokinetic values (half-life, volume of distribution,
- * clearance) from the free-text kinetics data in src/data/pk so they can be
- * plotted as an elimination curve and half-life timeline.
+ * Builds the ICU pharmacokinetic timeline chart model.
+ *
+ * Half-lives are NOT inferred from prose: audit AC-005 found that free-text
+ * parsing could prefer an anuric "6–10 days" value over a normal-renal
+ * "4–6 hours" value in the same string. Clinical charts now use the audited,
+ * structured models in src/data/pk/halfLifeModels.ts, and no curve is drawn
+ * when a defensible structured value does not exist.
  */
 import type { DrugPharmacokinetics } from "@/data/pk/types";
+import { pkHalfLifeModels } from "@/data/pk/halfLifeModels";
 
 export interface NumericRange {
   low: number;
@@ -12,9 +17,23 @@ export interface NumericRange {
   mid: number;
 }
 
-export interface PkTimelineModel {
-  /** Elimination half-life in hours. */
+export interface PkTimelineScenario {
+  label: string;
   halfLifeHours: NumericRange;
+  note?: string;
+  /** Only the default (first) scenario is drawn. */
+  drawn: boolean;
+}
+
+export interface PkTimelineModel {
+  /** Elimination half-life of the drawn (default) scenario, in hours. */
+  halfLifeHours: NumericRange;
+  /** Label of the drawn scenario, e.g. "Normal renal function". */
+  scenarioLabel: string;
+  /** All audited scenarios, including labelled impairment states. */
+  scenarios: PkTimelineScenario[];
+  source: string;
+  sourceUrl?: string;
   /** Volume of distribution in L/kg, when quoted that way. */
   vdLPerKg?: NumericRange;
   /** Clearance in mL/kg/min, when quoted that way. */
@@ -39,38 +58,61 @@ function matchRange(text: string, unitPattern: string, from = 0): NumericRange |
   return range(low, high);
 }
 
-/** Half-life text may quote minutes or hours, and several phases. */
+const HALF_LIFE_UNITS = [
+  { pattern: String.raw`days?\b`, factor: 24 },
+  { pattern: String.raw`h\b|hours?\b`, factor: 1 },
+  { pattern: String.raw`min\b|minutes?\b`, factor: 1 / 60 },
+];
+
+/**
+ * Best-effort numeric reading of a free-text half-life. Retained as a utility
+ * and regression target for AC-005, but deliberately NOT used to draw clinical
+ * graphs. It returns `undefined` when the text mixes units (for example a
+ * normal-renal "4–6 hours" alongside an anuric "6–10 days"), because choosing
+ * either value without population context would be unsafe.
+ */
 export function parseHalfLifeHours(text: string): NumericRange | undefined {
-  const lower = text.toLowerCase();
-  // Prefer the elimination/terminal phase when the text describes several phases.
-  const anchors = ["elimination half-life", "terminal", "half-life", "half life"];
-  const units = [
-    { pattern: String.raw`days?\b`, factor: 24 },
-    { pattern: String.raw`h\b|hours?\b`, factor: 1 },
-    { pattern: String.raw`min\b|minutes?\b`, factor: 1 / 60 },
-  ];
-  const search = (text: string) => {
-    for (const { pattern, factor } of units) {
-      const r = matchRange(text, pattern);
-      if (r) return range(r.low * factor, r.high * factor);
-    }
-    return undefined;
-  };
-  for (const anchor of anchors) {
-    const idx = lower.indexOf(anchor);
-    if (idx === -1) continue;
-    const found = search(text.slice(idx, idx + 160));
-    if (found) return found;
+  const found: Array<NumericRange & { factor: number; index: number }> = [];
+  for (const { pattern, factor } of HALF_LIFE_UNITS) {
+    const re = new RegExp(`${NUM}(?:${DASH}${NUM})?\\s*(?:${pattern})`, "i");
+    const m = re.exec(text);
+    if (!m) continue;
+    const low = Number(m[1]);
+    const high = m[2] === undefined ? undefined : Number(m[2]);
+    if (!Number.isFinite(low) || low <= 0) continue;
+    const r = range(low * factor, (high ?? low) * factor);
+    found.push({ ...r, factor, index: m.index });
   }
-  return search(text);
+  if (found.length === 0) return undefined;
+  // Mixed units mean the string quotes different populations; do not guess.
+  if (new Set(found.map((f) => f.factor)).size > 1) return undefined;
+  found.sort((a, b) => a.index - b.index);
+  const first = found[0];
+  return range(first.low, first.high);
 }
 
-export function buildPkTimeline(pk: DrugPharmacokinetics | undefined): PkTimelineModel | undefined {
-  if (!pk) return undefined;
-  const halfLifeHours = parseHalfLifeHours(pk.halfLife);
-  if (!halfLifeHours) return undefined;
+export function buildPkTimeline(
+  pk: DrugPharmacokinetics | undefined,
+  slug: string | undefined,
+): PkTimelineModel | undefined {
+  if (!pk || !slug) return undefined;
+  const model = pkHalfLifeModels[slug];
+  if (!model || !model.drawCurve || model.scenarios.length === 0) return undefined;
+
+  const scenarios: PkTimelineScenario[] = model.scenarios.map((scenario, index) => ({
+    label: scenario.label,
+    note: scenario.note,
+    drawn: index === 0,
+    halfLifeHours: range(scenario.lowHours, scenario.highHours),
+  }));
+  const drawn = scenarios[0];
+
   return {
-    halfLifeHours,
+    halfLifeHours: drawn.halfLifeHours,
+    scenarioLabel: drawn.label,
+    scenarios,
+    source: model.source,
+    sourceUrl: model.sourceUrl,
     vdLPerKg: matchRange(pk.volumeOfDistribution, String.raw`L\/kg`),
     clearanceMlPerKgMin: matchRange(pk.clearance, String.raw`mL\/kg\/min`),
   };

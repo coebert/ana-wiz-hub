@@ -42,7 +42,9 @@ export const icuDrugSafetyGroups: DrugSafetyGroup[] = [
           "Lipid load interacts with parenteral nutrition and other lipid emulsions: count 1.1 kcal/mL towards the daily energy and triglyceride burden.",
         ],
         contraindications: [
-          "Known egg, soya or peanut anaphylaxis (relative — modern formulations use purified lecithin, but avoid if a true reaction is documented).",
+          "Known hypersensitivity to propofol or to any excipient of the specific formulation (Propofol 2%, Aspen, emc 1365, section 4.3).",
+          "Propofol 2% contains soya-bean oil: its SmPC contraindicates use in patients hypersensitive to peanut or soya. This is a product-specific contraindication — check the SmPC of the formulation in use.",
+          "Egg allergy alone does not contraindicate every propofol formulation: the refined egg phosphatide excipient is generally tolerated, but assess the severity of the food allergy and the specific product before use. A documented reaction to a previous propofol formulation or to an excipient warrants avoidance and specialist allergy advice.",
           "UK Propofol 2% (emc 1365): contraindicated for ICU sedation at age 16 years or younger; no short-duration exception. Anaesthesia/procedural sedation are separate product/age-specific indications.",
           "Avoid as a sole sedative in haemodynamic instability, severe aortic stenosis or fixed cardiac output states.",
           "Disordered fat metabolism, familial hypertriglyceridaemia and pancreatitis with hypertriglyceridaemia.",
@@ -140,10 +142,12 @@ export const icuDrugSafetyGroups: DrugSafetyGroup[] = [
           "Second- or third-degree heart block and untreated bradycardia.",
           "Uncontrolled hypotension or severe ventricular dysfunction reliant on chronotropy.",
           "Not a substitute for anaesthesia or muscle relaxation; poor choice when deep sedation is essential.",
+          "UK benefit–risk warning (MHRA/DHPC, 16 June 2022): in ICU sedation, use with particular caution in patients aged 65 years or younger. A subgroup analysis of SPICE III suggested increased mortality in this age group, while the overall trial result was neutral. This is a qualified benefit–risk warning, not an absolute contraindication.",
         ],
         monitoring: [
           "Continuous ECG and blood pressure — bradycardia and hypotension are dose-related; loading doses are usually omitted in ICU.",
           "RASS aiming for an arousable, cooperative patient.",
+          "Review benefit and risk daily in patients aged 65 years or younger (MHRA/DHPC 2022), and stop when ICU sedation is no longer required.",
           "Watch for rebound hypertension and agitation if stopped abruptly after several days.",
         ],
       },
@@ -168,7 +172,7 @@ export const icuDrugSafetyGroups: DrugSafetyGroup[] = [
         drug: "Ketamine",
         slug: "ketamine",
         interactions: [
-          "Sympathomimetic effect is unmasked as catecholamine depletion develops in prolonged shock, when direct myocardial depression may dominate.",
+          "In catecholamine-depleted shock, sympathomimetic support may be attenuated and ketamine's direct myocardial depression may become apparent (Gelissen et al., Anesthesiology 1996); maintain haemodynamic monitoring and titrate carefully.",
           "Benzodiazepines reduce emergence phenomena; CYP3A4 inducers increase requirements.",
           "Additive hypertension and tachycardia with other sympathomimetics.",
         ],
@@ -262,7 +266,8 @@ export const icuDrugSafetyGroups: DrugSafetyGroup[] = [
         monitoring: [
           "Baseline ECG and repeat after each dose increase and whenever another QT-prolonging drug starts.",
           "Sedation score and respiratory rate for at least 72 h after every dose change — late respiratory depression is the classic harm.",
-          "Withdrawal score (CIWA-style or WAT-1/SOS in children), potassium and magnesium, and a documented taper plan with the discharging team.",
+          "Opioid withdrawal score using a validated opioid-specific tool (e.g. COWS in adults) or the local opioid-substitution protocol. Do not use CIWA-Ar, which is alcohol-specific (NICE CG100 1.1.2.2); WAT-1 and SOS are for the appropriate paediatric population only. Record the tool used and state it at handover, because alcohol, opioid and paediatric scores are not interchangeable.",
+          "Potassium and magnesium, and a documented taper plan with the discharging team.",
         ],
         alert:
           "Methadone accumulates for days after a dose change: escalate slowly and never treat breakthrough pain by increasing the methadone dose.",
@@ -273,20 +278,23 @@ export const icuDrugSafetyGroups: DrugSafetyGroup[] = [
         interactions: [
           "Enzyme inducers (phenytoin, carbamazepine, rifampicin) and chronic alcohol excess increase toxic NAPQI formation at therapeutic doses.",
           "Prolonged regular use modestly raises the INR on warfarin — recheck the INR.",
-          "Hidden duplication with combination analgesics (co-codamol, co-dydramol) and enteral preparations is the commonest overdose route.",
+          "Hidden duplication with combination analgesics (co-codamol, co-dydramol) and enteral preparations is the commonest overdose route — count every route and product in the 24-hour total.",
+          "Flucloxacillin: concurrent use is associated with high anion gap metabolic acidosis from pyroglutamic (5-oxoproline) acidosis, especially in severe renal impairment, sepsis, malnutrition or other glutathione deficiency (paracetamol SmPC 4.4–4.5). Check the anion gap and lactate if acidosis develops; do not diagnose pyroglutamic acidosis from the interaction alone.",
         ],
         contraindications: [
-          "Severe hepatic impairment or acute liver failure — reduce the dose or omit; never exceed 3 g/24 h.",
-          "Body weight below 50 kg, malnutrition, cachexia, glutathione depletion in sepsis: use 15 mg/kg with a 60 mg/kg/24 h ceiling.",
+          "Severe hepatocellular insufficiency or acute liver failure — the IV product is contraindicated (SmPC 4.3). Seek specialist hepatology advice and use an alternative analgesic.",
+          "Other risk states are not contraindications but require a reduced maximum daily dose and review: body weight ≤50 kg, chronic malnutrition or low glutathione reserves, chronic alcoholism, dehydration, and sepsis.",
           "IV administration in profound hypotension without observation — transient further hypotension is well described.",
         ],
         monitoring: [
-          "Running 24-hour total on the drug chart, cross-checked against combination products.",
-          "Liver function and INR every 48–72 h in prolonged use, low body weight, sepsis or liver disease.",
+          "Running 24-hour total across ALL paracetamol-containing products (IV, oral, enteral, combination analgesics), cross-checked at every handover — the SmPC caps assume no other paracetamol source.",
+          "IV dosing by weight band: ≤10 kg 7.5 mg/kg per dose (maximum 30 mg/kg/day); >10–33 kg 15 mg/kg per dose (maximum 60 mg/kg/day, not exceeding 2 g/day); >33–50 kg 15 mg/kg per dose (maximum 60 mg/kg/day, not exceeding 3 g/day); >50 kg 1 g per dose, with a maximum of 3 g/day if hepatotoxicity risk factors are present and 4 g/day if not.",
+          "Interval at least 4 h between IV doses (at least 6 h in severe renal impairment), no more than 4 doses in 24 h, each infused over 15 min.",
+          "Liver function and INR every 48–72 h in prolonged use, low body weight, sepsis or liver disease; check the anion gap/lactate if a high anion gap acidosis develops on flucloxacillin plus paracetamol.",
           "Blood pressure during and after IV doses in shocked patients; pain score to confirm it is actually helping before escalating opioids.",
         ],
         alert:
-          "Weight-based dose reduction below 50 kg is mandatory — 1 g four times a day in a small, septic or malnourished patient is a hepatotoxic dose.",
+          "The cumulative 24-hour total across all paracetamol products — not any single dose — is the usual route to harm. Weight-band caps are mandatory: 60 mg/kg/day (maximum 2 g for >10–33 kg; maximum 3 g for >33–50 kg) and 3 g/day above 50 kg with hepatotoxicity risk factors. In a small, septic or malnourished patient, a standard 1 g four-times-daily regimen exceeds these limits and raises the risk of liver injury; reduce the dose and total rather than assuming harm is inevitable.",
       },
       {
         drug: "Thiopental",

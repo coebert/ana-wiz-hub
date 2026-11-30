@@ -54,7 +54,7 @@ const WaveformsDiagram = () => (
         <text x="300" y="195" textAnchor="middle" className="fill-foreground text-[12px] font-bold">Comparison</text>
 
         {[
-          { feature: "Energy for VF", mono: "360 J", bi: "120–200 J" },
+          { feature: "Energy for VF", mono: "360 J", bi: "≥150 J (130–150 pulsed)" },
           { feature: "Efficacy", mono: "Good", bi: "Equal or superior" },
           { feature: "Myocardial damage", mono: "More (higher energy)", bi: "Less" },
           { feature: "Impedance compensation", mono: "No", bi: "Yes (adjusts waveform)" },
@@ -268,15 +268,15 @@ const DefibrillationPacingDiagram = () => {
               points={[
                 "Stored energy E = ½CV²; delivered energy depends on transthoracic impedance.",
                 "Monophasic (MDS): single polarity, up to 360 J for VF — largely superseded.",
-                "Biphasic (BTE / RLB): 120–200 J, equal/superior efficacy, less myocardial damage.",
+                "Biphasic (BTE / RLB): at least 150 J for adult VF/pVT (130–150 J pulsed), equal/superior efficacy, less myocardial damage.",
                 "Biphasic devices auto-compensate for impedance — delivered current is more consistent.",
               ]}
               sources={[
                 {
-                  label: "RCUK ALS 2021",
+                  label: "RCUK ALS 2025",
                   citation:
-                    "Soar J, Böttiger BW, Carli P et al. Resuscitation Council UK / European Resuscitation Council Guidelines 2021: Adult advanced life support. Resuscitation. 2021;161:115–151 — defibrillation waveforms and energy levels.",
-                  url: "https://doi.org/10.1016/j.resuscitation.2021.02.010",
+                    "Resuscitation Council UK. Adult advanced life support guidelines 2025 — defibrillation waveforms and energy levels (at least 150 J for a rectilinear or truncated-exponential biphasic waveform; 130–150 J pulsed biphasic; highest available setting if unknown).",
+                  url: "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/adult-advanced-life-support-guidelines",
                 },
                 {
                   label: "BJA Educ 2018",
@@ -292,7 +292,7 @@ const DefibrillationPacingDiagram = () => {
             <ImpedanceDiagram />
             <WorkedExampleCallout
               title="Reducing TTI at the bedside"
-              scenario="A hairy-chested adult arrests in the resus bay. Initial 200 J biphasic shock fails to terminate VF."
+              scenario="A hairy-chested adult arrests in the resus bay. An initial 150 J biphasic shock fails to terminate VF."
               numbers="Manoeuvres that drop TTI: shave the chest under the pads, apply firm 25 lb pressure, deliver during expiration, ensure conductive gel pads, and use the largest adult pads available. Each repeated shock also lowers TTI as tissue conductivity rises."
               takeaway="Before escalating energy, optimise pad contact — a 20–30% drop in TTI translates directly into a higher transmyocardial current at the same selected energy."
             />
@@ -307,10 +307,10 @@ const DefibrillationPacingDiagram = () => {
               ]}
               sources={[
                 {
-                  label: "RCUK ALS 2021",
+                  label: "RCUK ALS 2025",
                   citation:
-                    "Soar J et al. Resuscitation Council UK / ERC Guidelines 2021: Adult advanced life support. Resuscitation. 2021;161:115–151 — pad placement, TTI minimisation.",
-                  url: "https://doi.org/10.1016/j.resuscitation.2021.02.010",
+                    "Resuscitation Council UK. Adult advanced life support guidelines 2025 — pad placement and transthoracic impedance minimisation.",
+                  url: "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/adult-advanced-life-support-guidelines",
                 },
                 {
                   label: "Deakin & Nolan 2005",
