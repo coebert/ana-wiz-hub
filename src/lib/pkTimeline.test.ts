@@ -74,6 +74,10 @@ describe("buildPkTimeline structured half-life (AC-005/AC-006)", () => {
     expect(buildPkTimeline(icuDrugPharmacokinetics["unfractionated-heparin"], "unfractionated-heparin")).toBeUndefined();
   });
 
+  it("withholds candidate curves without independently checked source provenance", () => {
+    expect(buildPkTimeline(icuDrugPharmacokinetics.propofol, "propofol")).toBeUndefined();
+  });
+
   it("returns undefined without a slug or with an unknown slug", () => {
     expect(buildPkTimeline(vancomycin, undefined)).toBeUndefined();
     expect(buildPkTimeline(vancomycin, "not-a-drug")).toBeUndefined();
