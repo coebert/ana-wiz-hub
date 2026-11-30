@@ -1,3 +1,4 @@
+import ProbeOrientationLesson from "@/components/interactive/ProbeOrientationLesson";
 import { TopicTemplate } from "@/components/topic/TopicTemplate";
 import { TopicFaqs } from "@/components/topic/TopicFaqs";
 import { CollapsibleSubsection } from "@/components/topic/CollapsibleSubsection";
@@ -111,6 +112,7 @@ const UltrasoundPhysicsTopic = () => {
             </p>
             <UltrasoundPhysicsDiagram />
             </CollapsibleSubsection>
+            <div id="probe-orientation" className="mt-4 scroll-mt-24"><ProbeOrientationLesson /></div>
           </ExamSection>
 
           <ExamSection id="piezoelectric" exams={[Exam.PRIMARY, Exam.FINAL]}>

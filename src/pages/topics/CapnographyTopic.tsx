@@ -1,3 +1,4 @@
+import MainstreamSensorLesson from "@/components/interactive/MainstreamSensorLesson";
 import { Helmet } from "react-helmet-async";
 import { TopicTemplate } from "@/components/topic/TopicTemplate";
 import { Exam } from "@/data/curriculum";
@@ -245,6 +246,7 @@ const CapnographyTopic = () => {
             </div>
 
             <CapnographyWaveformDiagram />
+            <div id="sensor-cutaway" className="mt-4 scroll-mt-24"><MainstreamSensorLesson /></div>
 
             <p className="text-sm text-muted-foreground italic">
               Want the pattern-by-pattern interpretation guide? See{" "}
