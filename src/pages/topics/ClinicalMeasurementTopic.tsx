@@ -1,3 +1,4 @@
+import TransducerLevelLesson from "@/components/interactive/TransducerLevelLesson";
 import { ArterialDynamicResponseTeaching } from "@/components/topic/ArterialDynamicResponseTeaching";
 import { TopicTemplate } from "@/components/topic/TopicTemplate";
 import { TopicFaqs } from "@/components/topic/TopicFaqs";
@@ -112,6 +113,7 @@ const ClinicalMeasurementTopic = () => {
         <div>
           <h2 className="text-xl font-bold text-foreground mb-4">Interactive Diagrams</h2>
           <ClinicalMeasurementDiagram />
+          <div id="transducer-height" className="mt-4 scroll-mt-24"><TransducerLevelLesson /></div>
         </div>
 
         <div>

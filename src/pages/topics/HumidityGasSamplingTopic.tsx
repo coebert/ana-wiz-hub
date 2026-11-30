@@ -1,3 +1,4 @@
+import MainstreamSensorLesson from "@/components/interactive/MainstreamSensorLesson";
 import { MAINSTREAM_CAPABILITIES } from "@/lib/physics-fluid-teaching";
 import { TopicTemplate } from "@/components/topic/TopicTemplate";
 import { TopicFaqs } from "@/components/topic/TopicFaqs";
@@ -543,6 +544,7 @@ const HumidityGasSamplingTopic = () => {
               links={[{ topicId: "pulse-oximetry" }]}
             />
             </CollapsibleSubsection>
+            <div id="sensor-cutaway" className="mt-4 scroll-mt-24"><MainstreamSensorLesson /></div>
           </ExamSection>
 
           <ExamSection id="analyser-comparison" exams={[Exam.PRIMARY, Exam.FINAL]}>
