@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-30T11:34:39.741Z",
-  "note": "Maps each topic's podcast source text to an exact content revision. This does NOT approve audio: every entry is audio_reviewed=false and eligible_for_auto_approval=false. Existing audit holds are preserved and actual independent audio review is required before release.",
+  "generated_at": "2026-11-30T11:44:06.970Z",
+  "note": "Records candidate topic-source hashes for future podcast reconciliation; these are NOT verified hashes of existing podcast scripts or audio. This does NOT approve audio: every entry is audio_reviewed=false and eligible_for_auto_approval=false. Existing audit holds are preserved and actual independent audio review is required before release.",
   "entries": [
     {
       "topic_id": "si-units-thermodynamics",
@@ -45,7 +45,7 @@
     {
       "topic_id": "defibrillation-pacing",
       "topic_title": "Defibrillation & Pacing",
-      "source_revision": "d9d9e20e94d24071ef939f1b5cf226a44cda81e649acb2ea8fcf8f5fbf4de97d",
+      "source_revision": "8a532cbf86d85e7a69c1e21c0ec49c78d0c6ac492d587032c4e76b0e418be641",
       "text_chars": 24000,
       "audio_reviewed": false,
       "eligible_for_auto_approval": false

@@ -3019,7 +3019,7 @@ exports[`Topic FAQ source-of-truth snapshot regression > matches the full FAQ co
       "q": "What is the difference between monophasic and biphasic defibrillation?",
     },
     {
-      "a": "For unstable tachyarrhythmias with a pulse (AF, atrial flutter, SVT, VT with pulse). Synchronisation delivers the shock on the R wave to avoid the vulnerable T wave period — an unsynchronised shock on the T wave can induce VF. Energy: for AF, an initial synchronised shock at the device's maximum output is a reasonable strategy, not a mandatory rule; atrial flutter and SVT 70–120 J; stable VT with a pulse 120–150 J. The VF/pVT arrest waveform energies (at least 150 J) do not apply to AF.",
+      "a": "For unstable tachyarrhythmias with a pulse (AF, atrial flutter, SVT, VT with pulse). Synchronisation delivers the shock on the R wave to avoid the vulnerable T wave period — an unsynchronised shock on the T wave can induce VF. Energy: for AF, an initial synchronised shock at the device's maximum output is a reasonable strategy, not a mandatory rule; atrial flutter and SVT 70–120 J; VT with a pulse 120–150 J. The VF/pVT arrest waveform energies (at least 150 J) do not apply to AF.",
       "q": "When is synchronised cardioversion indicated and why must the shock be synchronised?",
     },
     {
@@ -9739,7 +9739,7 @@ exports[`Topic FAQ source-of-truth snapshot regression > matches the synthesised
         "@type": "Question",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "For unstable tachyarrhythmias with a pulse (AF, atrial flutter, SVT, VT with pulse). Synchronisation delivers the shock on the R wave to avoid the vulnerable T wave period — an unsynchronised shock on the T wave can induce VF. Energy: for AF, an initial synchronised shock at the device's maximum output is a reasonable strategy, not a mandatory rule; atrial flutter and SVT 70–120 J; stable VT with a pulse 120–150 J. The VF/pVT arrest waveform energies (at least 150 J) do not apply to AF.",
+          "text": "For unstable tachyarrhythmias with a pulse (AF, atrial flutter, SVT, VT with pulse). Synchronisation delivers the shock on the R wave to avoid the vulnerable T wave period — an unsynchronised shock on the T wave can induce VF. Energy: for AF, an initial synchronised shock at the device's maximum output is a reasonable strategy, not a mandatory rule; atrial flutter and SVT 70–120 J; VT with a pulse 120–150 J. The VF/pVT arrest waveform energies (at least 150 J) do not apply to AF.",
         },
         "name": "When is synchronised cardioversion indicated and why must the shock be synchronised?",
       },
