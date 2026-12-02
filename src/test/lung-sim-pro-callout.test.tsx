@@ -11,7 +11,9 @@ describe("Lung Sim Pro lesson callout", () => {
     vi.mocked(isNativeApp).mockReturnValue(false);
     render(<LungSimProCallout />);
     const link = screen.getByRole("link", { name: /View Lung Sim Pro on the App Store/ });
-    expect(link.getAttribute("href")).toBe("https://apps.apple.com/gb/app/lung-sim-pro/id6829721030");
+    expect(link.getAttribute("href")).toBe(
+      "https://apps.apple.com/gb/app/lung-sim-pro/id6829721030"
+    );
     expect(link.getAttribute("rel")).toBe("noopener");
     expect(link.getAttribute("referrerpolicy")).toBe("strict-origin-when-cross-origin");
     expect(screen.getByText(/For education only/)).toBeTruthy();
