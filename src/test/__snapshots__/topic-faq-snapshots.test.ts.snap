@@ -921,7 +921,7 @@ exports[`Topic FAQ source-of-truth snapshot regression > matches the full FAQ co
       "q": "What is the correct ETT size for a child?",
     },
     {
-      "a": "WETFLAG is a paediatric emergency checklist used to rapidly estimate weight and calculate critical drug doses and equipment sizes: W (Weight = (age + 4) × 2 kg), E (Energy for defibrillation = 4 J/kg), T (Tube size = age/4 + 4 mm uncuffed), F (Fluids = 10 mL/kg initial crystalloid bolus for children needing resuscitation (NICE NG29; term neonates and specialist pathways differ)), L (Length of ETT at lips = age/2 + 12 cm), A (Adrenaline = 10 µg/kg IV/IO for cardiac arrest; 0.1 µg/kg/min for infusion), G (Glucose = 2 mL/kg of 10% dextrose for hypoglycaemia). This ensures standardised, rapid preparation during paediatric emergencies and arrests.",
+      "a": "WETFLAG is a paediatric emergency checklist used to rapidly estimate weight and calculate critical drug doses and equipment sizes: W (Weight = (age + 4) × 2 kg), E (Energy for defibrillation = 4 J/kg for the first shock), T (Tube size = age/4 + 4 mm uncuffed), F (Fluids = 10 mL/kg initial crystalloid bolus for children needing resuscitation (NICE NG29; term neonates and specialist pathways differ)), L (Length of ETT at lips = age/2 + 12 cm), A (Adrenaline = 10 µg/kg IV/IO for cardiac arrest; 0.1 µg/kg/min for infusion), G (Glucose = 2 mL/kg of 10% dextrose for hypoglycaemia). For refractory VF/pVT, RCUK 2025 guidance escalates from the fifth shock stepwise to 8 J/kg (maximum 360 J); synchronised cardioversion is a separate pathway of 1 J/kg, doubling each attempt to a maximum of 4 J/kg. This ensures standardised, rapid preparation during paediatric emergencies and arrests.",
       "q": "What is the WETFLAG emergency drug dose framework?",
     },
     {
@@ -3015,11 +3015,11 @@ exports[`Topic FAQ source-of-truth snapshot regression > matches the full FAQ co
   ],
   "/physics/defibrillation-pacing": [
     {
-      "a": "Monophasic — current flows in one direction; 360 J for all shocks (older defibrillators). Biphasic — current reverses direction mid-shock, lowers myocardial damage and skin burns, higher first-shock success at lower energy (120–200 J device-specific). Biphasic is now standard; Resus Council recommends manufacturer's setting, typically 150 J then escalating.",
+      "a": "Monophasic — current flows in one direction; 360 J for all shocks (older defibrillators). Biphasic — current reverses direction mid-shock, lowers myocardial damage and skin burns, and achieves equal or higher first-shock success at lower energy. For adult VF/pVT, RCUK 2025 recommends at least 150 J with a rectilinear or truncated-exponential biphasic waveform (130–150 J for a pulsed biphasic waveform); if the device's adult setting is unknown, use the highest available setting.",
       "q": "What is the difference between monophasic and biphasic defibrillation?",
     },
     {
-      "a": "For unstable tachyarrhythmias with a pulse (AF, atrial flutter, SVT, VT with pulse). Synchronisation delivers the shock on the R wave to avoid the vulnerable T wave period — an unsynchronised shock on the T wave can induce VF. Energy: AF 120–200 J biphasic, atrial flutter and SVT 70–120 J, VT 100 J starting.",
+      "a": "For unstable tachyarrhythmias with a pulse (AF, atrial flutter, SVT, VT with pulse). Synchronisation delivers the shock on the R wave to avoid the vulnerable T wave period — an unsynchronised shock on the T wave can induce VF. Energy: for AF, an initial synchronised shock at the device's maximum output is a reasonable strategy, not a mandatory rule; atrial flutter and SVT 70–120 J; VT with a pulse 120–150 J. The VF/pVT arrest waveform energies (at least 150 J) do not apply to AF.",
       "q": "When is synchronised cardioversion indicated and why must the shock be synchronised?",
     },
     {
@@ -5329,7 +5329,7 @@ exports[`Topic FAQ source-of-truth snapshot regression > matches the synthesised
         "@type": "Question",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "WETFLAG is a paediatric emergency checklist used to rapidly estimate weight and calculate critical drug doses and equipment sizes: W (Weight = (age + 4) × 2 kg), E (Energy for defibrillation = 4 J/kg), T (Tube size = age/4 + 4 mm uncuffed), F (Fluids = 10 mL/kg initial crystalloid bolus for children needing resuscitation (NICE NG29; term neonates and specialist pathways differ)), L (Length of ETT at lips = age/2 + 12 cm), A (Adrenaline = 10 µg/kg IV/IO for cardiac arrest; 0.1 µg/kg/min for infusion), G (Glucose = 2 mL/kg of 10% dextrose for hypoglycaemia). This ensures standardised, rapid preparation during paediatric emergencies and arrests.",
+          "text": "WETFLAG is a paediatric emergency checklist used to rapidly estimate weight and calculate critical drug doses and equipment sizes: W (Weight = (age + 4) × 2 kg), E (Energy for defibrillation = 4 J/kg for the first shock), T (Tube size = age/4 + 4 mm uncuffed), F (Fluids = 10 mL/kg initial crystalloid bolus for children needing resuscitation (NICE NG29; term neonates and specialist pathways differ)), L (Length of ETT at lips = age/2 + 12 cm), A (Adrenaline = 10 µg/kg IV/IO for cardiac arrest; 0.1 µg/kg/min for infusion), G (Glucose = 2 mL/kg of 10% dextrose for hypoglycaemia). For refractory VF/pVT, RCUK 2025 guidance escalates from the fifth shock stepwise to 8 J/kg (maximum 360 J); synchronised cardioversion is a separate pathway of 1 J/kg, doubling each attempt to a maximum of 4 J/kg. This ensures standardised, rapid preparation during paediatric emergencies and arrests.",
         },
         "name": "What is the WETFLAG emergency drug dose framework?",
       },
@@ -9731,7 +9731,7 @@ exports[`Topic FAQ source-of-truth snapshot regression > matches the synthesised
         "@type": "Question",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Monophasic — current flows in one direction; 360 J for all shocks (older defibrillators). Biphasic — current reverses direction mid-shock, lowers myocardial damage and skin burns, higher first-shock success at lower energy (120–200 J device-specific). Biphasic is now standard; Resus Council recommends manufacturer's setting, typically 150 J then escalating.",
+          "text": "Monophasic — current flows in one direction; 360 J for all shocks (older defibrillators). Biphasic — current reverses direction mid-shock, lowers myocardial damage and skin burns, and achieves equal or higher first-shock success at lower energy. For adult VF/pVT, RCUK 2025 recommends at least 150 J with a rectilinear or truncated-exponential biphasic waveform (130–150 J for a pulsed biphasic waveform); if the device's adult setting is unknown, use the highest available setting.",
         },
         "name": "What is the difference between monophasic and biphasic defibrillation?",
       },
@@ -9739,7 +9739,7 @@ exports[`Topic FAQ source-of-truth snapshot regression > matches the synthesised
         "@type": "Question",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "For unstable tachyarrhythmias with a pulse (AF, atrial flutter, SVT, VT with pulse). Synchronisation delivers the shock on the R wave to avoid the vulnerable T wave period — an unsynchronised shock on the T wave can induce VF. Energy: AF 120–200 J biphasic, atrial flutter and SVT 70–120 J, VT 100 J starting.",
+          "text": "For unstable tachyarrhythmias with a pulse (AF, atrial flutter, SVT, VT with pulse). Synchronisation delivers the shock on the R wave to avoid the vulnerable T wave period — an unsynchronised shock on the T wave can induce VF. Energy: for AF, an initial synchronised shock at the device's maximum output is a reasonable strategy, not a mandatory rule; atrial flutter and SVT 70–120 J; VT with a pulse 120–150 J. The VF/pVT arrest waveform energies (at least 150 J) do not apply to AF.",
         },
         "name": "When is synchronised cardioversion indicated and why must the shock be synchronised?",
       },

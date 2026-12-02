@@ -936,7 +936,7 @@ export const physicsCaseBank: CaseBank = {
           answer: [
             "Rapidly clip or wipe away excess chest hair, ensure firm pad-to-skin contact with adequate applied pressure if using paddles, and confirm correct anterolateral or anteroposterior pad placement.",
             "Continue high-quality, minimally interrupted chest compressions between rhythm checks, since myocardial and pulmonary state at the time of shock affects impedance and success.",
-            "Follow the current resuscitation algorithm for escalating or repeating energy on subsequent shocks per manufacturer and Resuscitation Council guidance if ventricular fibrillation persists.",
+            "For VF/pVT the first shock is at least 150 J with a rectilinear or truncated-exponential biphasic waveform (130–150 J for a pulsed biphasic waveform); if the device's adult setting is unknown, use the highest available setting, then follow the current algorithm for subsequent shocks per manufacturer and RCUK guidance.",
           ],
         },
         {

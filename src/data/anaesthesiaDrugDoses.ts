@@ -33,7 +33,7 @@ export const anaesthesiaDrugDoseGroups: AnaesthesiaDrugGroup[] = [
         route: "IV, slow titrated bolus or TCI",
         frequency: "Single dose for induction",
         indications: "Induction of anaesthesia; maintenance as TIVA; procedural sedation (0.5–1 mg/kg)",
-        notes: "Causes hypotension from vasodilatation and myocardial depression; apnoea is common. Avoid in propofol allergy to egg/soya (relative). Pain on injection — add lidocaine or use a large vein.",
+        notes: "Causes hypotension from vasodilatation and myocardial depression; apnoea is common. Avoid the specific product in documented hypersensitivity to propofol or its excipients; Propofol 2% contains soya oil and its SmPC contraindicates peanut/soya hypersensitivity, while egg allergy alone does not contraindicate every formulation. Pain on injection — add lidocaine or use a large vein.",
         topicPaths: ["/pharmacology/iv-anaesthetics"],
       },
       {

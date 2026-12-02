@@ -53,7 +53,7 @@ const paediatricFaqs: Array<[string, string]> = [
   ],
   [
     "What is the WETFLAG emergency drug dose framework?",
-    "WETFLAG is a paediatric emergency checklist used to rapidly estimate weight and calculate critical drug doses and equipment sizes: W (Weight = (age + 4) × 2 kg), E (Energy for defibrillation = 4 J/kg), T (Tube size = age/4 + 4 mm uncuffed), F (Fluids = 10 mL/kg initial crystalloid bolus for children needing resuscitation (NICE NG29; term neonates and specialist pathways differ)), L (Length of ETT at lips = age/2 + 12 cm), A (Adrenaline = 10 µg/kg IV/IO for cardiac arrest; 0.1 µg/kg/min for infusion), G (Glucose = 2 mL/kg of 10% dextrose for hypoglycaemia). This ensures standardised, rapid preparation during paediatric emergencies and arrests.",
+    "WETFLAG is a paediatric emergency checklist used to rapidly estimate weight and calculate critical drug doses and equipment sizes: W (Weight = (age + 4) × 2 kg), E (Energy for defibrillation = 4 J/kg for the first shock), T (Tube size = age/4 + 4 mm uncuffed), F (Fluids = 10 mL/kg initial crystalloid bolus for children needing resuscitation (NICE NG29; term neonates and specialist pathways differ)), L (Length of ETT at lips = age/2 + 12 cm), A (Adrenaline = 10 µg/kg IV/IO for cardiac arrest; 0.1 µg/kg/min for infusion), G (Glucose = 2 mL/kg of 10% dextrose for hypoglycaemia). For refractory VF/pVT, RCUK 2025 guidance escalates from the fifth shock stepwise to 8 J/kg (maximum 360 J); synchronised cardioversion is a separate pathway of 1 J/kg, doubling each attempt to a maximum of 4 J/kg. This ensures standardised, rapid preparation during paediatric emergencies and arrests.",
   ],
   [
     "How do you manage laryngospasm in a child?",

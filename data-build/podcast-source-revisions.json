@@ -1,0 +1,1542 @@
+{
+  "generated_at": "2026-11-30T11:44:06.970Z",
+  "note": "Records candidate topic-source hashes for future podcast reconciliation; these are NOT verified hashes of existing podcast scripts or audio. This does NOT approve audio: every entry is audio_reviewed=false and eligible_for_auto_approval=false. Existing audit holds are preserved and actual independent audio review is required before release.",
+  "entries": [
+    {
+      "topic_id": "si-units-thermodynamics",
+      "topic_title": "SI Units & Thermodynamics",
+      "source_revision": "4d7262fb09c364e5f757fe9c5339b4a2804853884398d70ab5fe660efe6e0603",
+      "text_chars": 24000,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "math-concepts",
+      "topic_title": "Mathematical Concepts",
+      "source_revision": "815e7cf8513511a40cd59b9427eca709f4d1e0b0988fe72ec71c37104b9478f6",
+      "text_chars": 24000,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "gas-laws",
+      "topic_title": "Gas Laws",
+      "source_revision": "944b1fdffdb5a666152c3db54ebcd41134c3f0abd227a98f0f926fedba7593ed",
+      "text_chars": 59971,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "electricity-magnetism",
+      "topic_title": "Electricity & Magnetism",
+      "source_revision": "0baca4b72b0a8646c026e7237e59d101b0590029560f05bc490d1a8a2799747f",
+      "text_chars": 29213,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "electrical-safety",
+      "topic_title": "Electrical Safety",
+      "source_revision": "1d14cce5abb6beef37f5a30f18f12d394389bc4e8ca82e9d142b8cb412446cc4",
+      "text_chars": 24000,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "defibrillation-pacing",
+      "topic_title": "Defibrillation & Pacing",
+      "source_revision": "8a532cbf86d85e7a69c1e21c0ec49c78d0c6ac492d587032c4e76b0e418be641",
+      "text_chars": 24000,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "optics-light",
+      "topic_title": "Optics & Light",
+      "source_revision": "7106a1e2db847de1102ab5088e7031ba8175419476b2d954163c08cb473243a2",
+      "text_chars": 24000,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "lasers-fibreoptics",
+      "topic_title": "Lasers & Fibreoptics",
+      "source_revision": "deb7b24513b9302fc2d0fd4f71224ba6ff2bc10d49478feaede66e18e9ff0c91",
+      "text_chars": 24000,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "pressure-measurement",
+      "topic_title": "Pressure Measurement",
+      "source_revision": "a2c98668c6802cb52f6737701a5ff0de41462e5f898bef99e414f001e13daf66",
+      "text_chars": 59572,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "flow-measurement",
+      "topic_title": "Flow & Flowmeters",
+      "source_revision": "dde4238aa4acc5d498326c37f69c841e56ef51016c2c087623b78e679096eda3",
+      "text_chars": 64000,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "temperature-measurement",
+      "topic_title": "Temperature Measurement",
+      "source_revision": "b06af15da534ff0e13e228e0055fc70ba995124d43524495b07131912f6f5634",
+      "text_chars": 44391,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "humidity-gas-sampling",
+      "topic_title": "Humidity & Gas Analysis",
+      "source_revision": "0ea8f29222909a14194502c172c3fed09fabb3ac6699fb62f5cabcb0cbb18f63",
+      "text_chars": 24000,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "ultrasound-physics",
+      "topic_title": "Ultrasound Physics",
+      "source_revision": "57cbc7a693d7ab33e44fa6a709f1b596692516086d9295a9907746dbc97a8879",
+      "text_chars": 39068,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "mri-physics",
+      "topic_title": "MRI Physics",
+      "source_revision": "2fa9c011c982d3eef5b8932986d687bb5120e58524b77e2fd3cfe27fc2be9d11",
+      "text_chars": 24000,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "xray-radiation-safety",
+      "topic_title": "X-rays & Radiation Safety",
+      "source_revision": "ba78988924d49daf9811ab584d6383194e2fe642875618f2ab560df4b4b72836",
+      "text_chars": 24000,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "equipment-monitoring",
+      "topic_title": "Anaesthetic Equipment & Monitoring",
+      "source_revision": "61acd066ef1902060c23110641603bb86c37917eed44bcf3530a21e4cd3f38c2",
+      "text_chars": 24000,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "vaporisers",
+      "topic_title": "Anaesthetic Vaporisers",
+      "source_revision": "a7faf91f33ed5e8926e3fe1a77276e3427f316c8872cbdc7171b45111a3e21f1",
+      "text_chars": 24000,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "breathing-circuits",
+      "topic_title": "Anaesthetic Breathing Systems",
+      "source_revision": "1b382d629deaa10acc603b9611e8f2521b7b8f0ab116f71c160de73810cd147b",
+      "text_chars": 24000,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "ventilator-modes",
+      "topic_title": "Ventilator Modes",
+      "source_revision": "76b247a2be62fff1ce52bde872df4dee041701201ba8aac05456a4cfd2f9d8be",
+      "text_chars": 24000,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "capnography",
+      "topic_title": "Capnography",
+      "source_revision": "60c8313ac3a06b7b8afb6ecd2312b64b1b5198ae089d2b8993038e31692c7f26",
+      "text_chars": 24000,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "clinical-measurement",
+      "topic_title": "Clinical Measurement",
+      "source_revision": "f90ff214a63bb9242f4d7c059ad105a78d38c9a963fb7830b9798f0436a81f6c",
+      "text_chars": 24000,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "pulse-oximetry",
+      "topic_title": "Pulse Oximetry & Capnography",
+      "source_revision": "e1b75d7a2e11f8f53761cb74edf4db4f4a3eac0fb1bd7036cbe999c722f9585b",
+      "text_chars": 24000,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "abg-analyser",
+      "topic_title": "ABG Analyser & Gas Measurement",
+      "source_revision": "d202133c50c27c0f5b7f9dd51f0a6752c196d489c13d8e0f32a0a1d4741fa6dd",
+      "text_chars": 24000,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "depth-of-anaesthesia",
+      "topic_title": "Depth of Anaesthesia Monitoring",
+      "source_revision": "33b45bb9cc0db675e78851cc39db07e9b04f7719cf7fe658219a0d4b87cca27b",
+      "text_chars": 24000,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "statistics-ebm",
+      "topic_title": "Statistics & Evidence-Based Medicine",
+      "source_revision": "df8387010a015867e4533dd3f174ce753a78c223fbac9ef4e756080bbaa75ff0",
+      "text_chars": 24000,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "physiology-overview",
+      "topic_title": "Physiology Overview: Homeostasis, Feedback & Organ Systems",
+      "source_revision": "51a5cc48b9c70c48e7280c3a5898846a9fda5867efc4bf5dc50cbd61361db99d",
+      "text_chars": 9058,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "renal-system-overview",
+      "topic_title": "Renal System Overview: Filtration, Concentration & Hormonal Control",
+      "source_revision": "5c9c635c24c27542de9057b8d5fc0e0388a54554408dbfa1d0824d23efbb85ff",
+      "text_chars": 9413,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "cardiovascular-system-overview",
+      "topic_title": "Cardiovascular System Overview: Cardiac Output & Blood Pressure",
+      "source_revision": "c303ef1654db0adafbae287be2761a1f5e3a2cd8499f9e860c04fac9bc610647",
+      "text_chars": 9113,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "respiratory-system-overview",
+      "topic_title": "Respiratory System Overview: Ventilation, Gas Exchange & Transport",
+      "source_revision": "0c3a506932b15f6cddef2838f74c76dff2df525808090862ae5b7a3d8d2fa35f",
+      "text_chars": 9108,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "cardiac-cycle",
+      "topic_title": "The Cardiac Cycle",
+      "source_revision": "b1e25752bba0a3927a45e70423a5dc23cb205d01a08e4a7ade3f81423da3c861",
+      "text_chars": 24000,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "cardiac-electrophysiology",
+      "topic_title": "Cardiac Electrophysiology",
+      "source_revision": "edec2732b0e7ea71522d137ef29411c67e82bdf5dee719bebfa3ecbf3cd1ba80",
+      "text_chars": 24000,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "starling-forces",
+      "topic_title": "Starling Forces & Fluid Exchange",
+      "source_revision": "5f42e0a4c03b07874af355308b2c314853d40cedc0960f21a3b952caf24ca55c",
+      "text_chars": 24000,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "lung-mechanics",
+      "topic_title": "Lung Mechanics",
+      "source_revision": "0d10ec8b6b35282d0911e2cd552a73c0e9ac2f069430a0d9c70996d1325bccad",
+      "text_chars": 24000,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "ventilation-perfusion",
+      "topic_title": "Ventilation-Perfusion Matching",
+      "source_revision": "6fcc593cc730e2f00975c367544c0f65fc67a0f75268af217853d768defcfd1d",
+      "text_chars": 24000,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "oxygen-haemoglobin",
+      "topic_title": "Oxygen-Haemoglobin Dissociation",
+      "source_revision": "f4dfc4b2d826ae4fa779426aa50170a43bb4183b839e466a0ee0abe5108f88de",
+      "text_chars": 22379,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "autonomic-nervous",
+      "topic_title": "Autonomic Nervous System",
+      "source_revision": "22b95497c8599d5327fe1edba41687d8910b3eb6929606758f513820b35c6a06",
+      "text_chars": 24000,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "neuromuscular",
+      "topic_title": "Neuromuscular Transmission",
+      "source_revision": "f5214de988cf7c708d3165410e40c3336a3cb9e168003b662d40ce85d1536c26",
+      "text_chars": 24000,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "renal-physiology",
+      "topic_title": "Renal Physiology",
+      "source_revision": "351eb2e6444d3097c6143db40fe880422a9a91d40cbbf9a92f49875d0750bbd3",
+      "text_chars": 64000,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "gi-physiology",
+      "topic_title": "Gastrointestinal Physiology",
+      "source_revision": "dd22629e252555fa754149bcf960ec0c4ae30ca0f3499666ce5eff9e14081ba0",
+      "text_chars": 24000,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "hepatic-physiology",
+      "topic_title": "Hepatic Physiology",
+      "source_revision": "08b111ef556302a22fc540161d2887a8b5f15219c3685b92470f89ff52e80dad",
+      "text_chars": 26825,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "endocrine-physiology",
+      "topic_title": "Endocrine Physiology",
+      "source_revision": "ac713532046552257b74920d52f373473a0ee9dffc37c17e269601cf8e161908",
+      "text_chars": 24000,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "haematology-immunity",
+      "topic_title": "Haematology & Immunity",
+      "source_revision": "4f581a1a17f0c5c48b8dbd563f97faf1a34576cca9368c170394837c4617bf15",
+      "text_chars": 24000,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "maternal-physiology",
+      "topic_title": "Maternal Physiology",
+      "source_revision": "6737ba11d7984fa48eaa994c034b787a0ec17b23997998c30ce0afaf177a6822",
+      "text_chars": 20802,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "foetal-circulation",
+      "topic_title": "Foetal Circulation",
+      "source_revision": "c19406813265e30fc7d64302f412f502d7d06ef47405ab24f6173eb8aa1d4e9a",
+      "text_chars": 35610,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "paediatric-physiology",
+      "topic_title": "Paediatric Physiology",
+      "source_revision": "96b62589808e30c595232da3a9d5dbd305c46520b2f2fc44fb69a9e4e1f76fde",
+      "text_chars": 18770,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "pharmacokinetics",
+      "topic_title": "Pharmacokinetic Principles",
+      "source_revision": "e1c68c3e235a8c3f6161be41d6f1d3bda6514d3f59b2e9b4cc1d42a1b7dc4491",
+      "text_chars": 24000,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "pharmacodynamics",
+      "topic_title": "Pharmacodynamics & Drug Receptors",
+      "source_revision": "c40fcbfae16791212719890e33808504b2f6224f0949e9ad127208a0a5025cad",
+      "text_chars": 24000,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "iv-anaesthetics",
+      "topic_title": "Intravenous Anaesthetic Agents",
+      "source_revision": "bcb08a47e3e6c01dd076a5ab88e4144c37b744708827e5bb37841b5df81fa39f",
+      "text_chars": 64000,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "volatile-agents",
+      "topic_title": "Volatile Anaesthetic Agents",
+      "source_revision": "01ce1d6d01cc391bc2bd6980e7aac15eb961cdd781b89587e28690168bb943e6",
+      "text_chars": 60958,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "muscle-relaxants",
+      "topic_title": "Neuromuscular Blocking Agents",
+      "source_revision": "34fbeb7bb9509bea653f8a0dbd1578cc7e19c999c86cb726a177cf45e4c6c5d2",
+      "text_chars": 24000,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "rocuronium",
+      "topic_title": "Rocuronium",
+      "source_revision": "874c816d8c2e9ecfb83aa4d78a33aa33123b4749f8637cdba617577e987f1b9d",
+      "text_chars": 24000,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "local-anaesthetics",
+      "topic_title": "Local Anaesthetic Agents",
+      "source_revision": "912e88a6fd851a816fabf08f30a29f320f1d60282415d8bef39a174904bfef4f",
+      "text_chars": 64000,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "opioids",
+      "topic_title": "Opioid Pharmacology",
+      "source_revision": "fa57f6d739621893fea6ebbb18af29f34bb9b777b97be671900e6787ec3b3c92",
+      "text_chars": 24000,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "nsaids-paracetamol",
+      "topic_title": "NSAIDs & Paracetamol",
+      "source_revision": "ba2783168ebd27959b03064cd4939847de9a0b0374ec3e6ae2c91994689b9f00",
+      "text_chars": 24000,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "vasoactive-agents",
+      "topic_title": "Vasoactive & Inotropic Agents",
+      "source_revision": "f23458caa1e18cb5a79f0552d7c12933b007c58844d25b78f49070e599921be5",
+      "text_chars": 24000,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "antiarrhythmics",
+      "topic_title": "Antiarrhythmic Drugs",
+      "source_revision": "8626a6d941cc0d7818a6a1da01c812ad57224142b21775bbb6f705cab76f86bd",
+      "text_chars": 24000,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "anticoagulants",
+      "topic_title": "Anticoagulant Pharmacology",
+      "source_revision": "fddf160bb97cf39087d52d81df6c326d2767ca6e36468baf5601658bab7374ce",
+      "text_chars": 24000,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "antimicrobials-pharm",
+      "topic_title": "Antimicrobials",
+      "source_revision": "22a79740e18a450afe16f4e96568b9af8d2738c9f194c9e4c8574b51ccdc43cd",
+      "text_chars": 64000,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "antiemetics",
+      "topic_title": "Antiemetics",
+      "source_revision": "cf645fbc08fb45feb07854e31eea6cfa4c17411f98167bc7b0af31c2571f324b",
+      "text_chars": 24000,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "corticosteroids",
+      "topic_title": "Corticosteroids & Endocrine Pharmacology",
+      "source_revision": "b82aca714f1354e9bfdcc7e576abc29b69b3eb40736a8fd56fd6e6f606802534",
+      "text_chars": 24000,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "head-neck-anatomy",
+      "topic_title": "Head, Neck & Airway Anatomy",
+      "source_revision": "e58a6ae91eb456b893f58665c60ea49b390c01ebf7e547d23f62cf96eb8f9bf6",
+      "text_chars": 24000,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "neuroanatomy",
+      "topic_title": "Neuroanatomy",
+      "source_revision": "eaac26520b149326f71863fb0eb008526b7313b16e0acb919eff4dea27454560",
+      "text_chars": 24000,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "spinal-anatomy",
+      "topic_title": "Vertebral Column & Spinal Cord",
+      "source_revision": "87158196d37070ee3ebf4141f70de38917f9a5c5975daeac1d629b0dc89dd02f",
+      "text_chars": 24000,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "thoracic-anatomy",
+      "topic_title": "Thoracic Anatomy",
+      "source_revision": "88abbb33dbfd78b3660f29e749c08a803e740c74b55d427055720f36752ebff2",
+      "text_chars": 24000,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "cardiac-anatomy",
+      "topic_title": "Cardiac & Great Vessel Anatomy",
+      "source_revision": "264dd10d3c238bccd5f2bff56a6129e26f045d1bf5e80a830270a429a7e6dc45",
+      "text_chars": 24000,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "abdominal-anatomy",
+      "topic_title": "Abdominal & Pelvic Anatomy",
+      "source_revision": "d1bc874ad54cb6c7dbaab39c2baad288ece4403f0ef8a769bc0d43f2bbb5ba91",
+      "text_chars": 24000,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "upper-limb-anatomy",
+      "topic_title": "Upper Limb Anatomy",
+      "source_revision": "7cf11b067d19d2bc86e08afcffe0103dcca10010b6275784b960abe876e55638",
+      "text_chars": 24000,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "brachial-plexus",
+      "topic_title": "Brachial Plexus",
+      "source_revision": "2365983339f94feadff5486ffd0ac2f3bca3c086da0e3c98e876665ccd7b7901",
+      "text_chars": 24000,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "lower-limb-anatomy",
+      "topic_title": "Lower Limb & Lumbosacral Plexus",
+      "source_revision": "fd8dc95813f11c604941ed3195fa0b914238674d06b3cbf54c6e0dc478cee27e",
+      "text_chars": 24000,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "operating-theatre-environment",
+      "topic_title": "The Operating Theatre & Theatre Complex",
+      "source_revision": "cb0b92e72c476ab4a1c41a412a1d6fec557f5ea194bb89914eb63eabf6f6d866",
+      "text_chars": 40415,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "airway-management",
+      "topic_title": "Airway Management",
+      "source_revision": "4e154583dacddfda9c906c4f67c574c6cb27337dd8d27e43ad2df9521dd40b37",
+      "text_chars": 24000,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "regional-anaesthesia",
+      "topic_title": "Regional & Neuraxial Anaesthesia",
+      "source_revision": "bc2cff1352fc2c569bdee7b860bf29b651b8ea784a54ff9ffdc4c14b39da8a30",
+      "text_chars": 24000,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "tiva",
+      "topic_title": "Total Intravenous Anaesthesia (TIVA)",
+      "source_revision": "0f6d8e9b1d8393941074cb2bbf460ba42c71e6745aa6df28d8988e0e441c26bf",
+      "text_chars": 24000,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "anaesthesia-basics",
+      "topic_title": "Anaesthesia Basics: EEG, Awareness & TIVA",
+      "source_revision": "8391f0aa78ae3f07a1995edaa146c0ad328d32a7fb434ee8b6e82904a956acf6",
+      "text_chars": 18056,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "pain-medicine",
+      "topic_title": "Pain Medicine",
+      "source_revision": "592dabc75e5c95f61ca5c7d94fb937881c8f0b8be14df7b5cc107328dfd6e132",
+      "text_chars": 24000,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "obstetric-anaesthesia",
+      "topic_title": "Obstetric Anaesthesia",
+      "source_revision": "c79863cafd4c47435c07af9addd1b7fced5eed8364afe74b9e4acf3d2fff5369",
+      "text_chars": 24000,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "paediatric-anaesthesia",
+      "topic_title": "Paediatric Anaesthesia",
+      "source_revision": "cede5f994559c53cc5a03f95da387230de0ae5b0967b1aaa2376d13dade8de5f",
+      "text_chars": 64000,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "paediatric-core",
+      "topic_title": "Paediatric Core Essentials",
+      "source_revision": "6c028ad700c0814d4731908a67ffc48e1a879f988940855e9dbe88aad44abd13",
+      "text_chars": 24000,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "neuroanaesthesia",
+      "topic_title": "Neuroanaesthesia",
+      "source_revision": "5cf53dd9046f9c2b32b4142e431b1e5e4135c38d6fed9b6923e3fc896c468fa3",
+      "text_chars": 24000,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "cardiothoracic",
+      "topic_title": "Cardiothoracic Anaesthesia",
+      "source_revision": "2531c873d1b069e926cda577567a76a5e82be1147f7c35ffad27a19e99442d5d",
+      "text_chars": 24000,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "orthopaedic-anaesthesia",
+      "topic_title": "Orthopaedic Anaesthesia",
+      "source_revision": "56f87de2d119a8bc1c711dac1b7fc12f933b583c32f307ab7139907b880e3074",
+      "text_chars": 24000,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "vascular-anaesthesia",
+      "topic_title": "Vascular Anaesthesia",
+      "source_revision": "dfa0dddc93ee1ed6761b8f62b27842a786272155e12aa1ad18fd328f84c3745f",
+      "text_chars": 24000,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "ent-anaesthesia",
+      "topic_title": "ENT & Maxillofacial Anaesthesia",
+      "source_revision": "d57d5aaedc423fbe74573b5fa27ae131fe4a8f31d243f63b07261ea4a89e70d5",
+      "text_chars": 64000,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "ophthalmic-anaesthesia",
+      "topic_title": "Ophthalmic Anaesthesia",
+      "source_revision": "cfb8c52b9169d5b229e3b6a4fa38382a8d81e61fea428c2d7dd70b5a50d4a122",
+      "text_chars": 40585,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "surgical-protocols",
+      "topic_title": "Perioperative Protocols by Surgery Type",
+      "source_revision": "a93eb22430955e377e66d357a620554dbc95ee7f58c2dcf3d7f13993a04c9e78",
+      "text_chars": 3398,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "general-colorectal-surgery",
+      "topic_title": "General & Colorectal Surgery",
+      "source_revision": "488f91b320d4061b648a481f7d10a03a518308b4f6f93234d210ea7c7cdb1bdd",
+      "text_chars": 47023,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "urological-anaesthesia",
+      "topic_title": "Urological Anaesthesia",
+      "source_revision": "a94e7cf0b1755612afe580cf257cd68068d2974feea4f39d2e82e8a649ec1d6d",
+      "text_chars": 24000,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "gynaecological-anaesthesia",
+      "topic_title": "Gynaecological Anaesthesia",
+      "source_revision": "07bf01bcd77cd0648bd8fd7d4272f5c9f03256a97d14109fd87912fff2981eba",
+      "text_chars": 24000,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "hepatobiliary-transplant",
+      "topic_title": "Hepatobiliary & Transplant Anaesthesia",
+      "source_revision": "dc03698e76af5ba255cc5f9a26b29a2d4c2d044cf482ad17d2d1b59b3a5d1aa0",
+      "text_chars": 24000,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "burns-plastics",
+      "topic_title": "Burns & Plastic Surgery",
+      "source_revision": "9188fb8ddd1b42b0d0ecb8c77602c4cea5ac100807c25e959f09382be5acb979",
+      "text_chars": 24000,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "plastic-surgery",
+      "topic_title": "Plastic Surgery & Microsurgery",
+      "source_revision": "7b1cdcf56a7fa6f45d9e3e43ec97b48259a48d76c13ac47155528ec3a01fccf7",
+      "text_chars": 24000,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "bariatric-anaesthesia",
+      "topic_title": "Bariatric Anaesthesia",
+      "source_revision": "381674d9e47bf17ad9ea7cddb5283bc16435996d61f0d59ebf9db6927b689966",
+      "text_chars": 40025,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "elderly-anaesthesia",
+      "topic_title": "Anaesthesia for the Elderly",
+      "source_revision": "e722d53226d503a3886b44999bbf4b9ab9180ff2a4cae22e76bf69632ce951bf",
+      "text_chars": 63527,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "day-surgery",
+      "topic_title": "Day Surgery",
+      "source_revision": "fb16af883ceac4794f538a3da73b27905338f167584f0ccc856040a4cab51fb0",
+      "text_chars": 19207,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "procedural-sedation",
+      "topic_title": "Procedural Sedation",
+      "source_revision": "d90e11dd9375f483244e93f860c13b8762576d15cf20fea05a44cceee1aacf52",
+      "text_chars": 24000,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "interventional-radiology",
+      "topic_title": "Anaesthesia for Interventional Radiology",
+      "source_revision": "741ad3768c3f8a4ee558c7f664042e9e030b9db17beef9e9c4a7e761bdbf3c29",
+      "text_chars": 43789,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "transfer-medicine",
+      "topic_title": "Transfer of the Critically Ill Patient",
+      "source_revision": "36be761fd885c36c5ee8b5d84a100bae5f1308c73b331178cc0cf0dd77269e75",
+      "text_chars": 24000,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "patient-positioning",
+      "topic_title": "Patient Positioning in Anaesthesia",
+      "source_revision": "1c34c388fa352cff6a0cb22b2fa734551079a39046ec0a93db409b480586e7d6",
+      "text_chars": 24000,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "emergency-surgery",
+      "topic_title": "Anaesthesia for Emergency Surgery",
+      "source_revision": "fb7ef7d28bcc94e55e020a8d81d3fb7ba6b01f66624867f330aea9fb5feb5a76",
+      "text_chars": 64000,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "trauma-emergency",
+      "topic_title": "Trauma & Emergency Anaesthesia",
+      "source_revision": "13b56b22eddda6e5fc1c734d2864322c19e61e89924464fb977ac46e46ba152c",
+      "text_chars": 24000,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "clinical-incidents",
+      "topic_title": "Critical Incidents",
+      "source_revision": "0e1e501424a2cdcbeb5a6ccb8242f4498dcb19224f1328d9752444c61720bfad",
+      "text_chars": 24000,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "resource-poor-anaesthesia",
+      "topic_title": "Anaesthesia in Resource-Poor Settings",
+      "source_revision": "3eeb2fd26e68f3ad99fadc9969055f7d8860bbabc469624ad6b8a4c1a6d79814",
+      "text_chars": 24000,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "mass-casualty-military",
+      "topic_title": "Mass Casualty, CRM & Military Anaesthesia",
+      "source_revision": "af34801c98427f4639b24c03f0ab5ba5cd11dbab7e26f46df815ffdab10dc435",
+      "text_chars": 64000,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "mechanical-ventilation",
+      "topic_title": "Mechanical Ventilation",
+      "source_revision": "72d9c87308f2d4faade5cc6c13c0962b94f63e980fc9358a09948ab66d74bb9a",
+      "text_chars": 64000,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "ventilation-protocols",
+      "topic_title": "ICU Ventilation Protocols",
+      "source_revision": "2cca86b80a45f167f18a32b55668096c8b4974d49700ee6e5feb7d608d2f611a",
+      "text_chars": 9328,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "peep-management",
+      "topic_title": "PEEP Management",
+      "source_revision": "7bc08a70c18ef0d454d50dd98a977569bd1550145dd156498211cc781b1540e8",
+      "text_chars": 24000,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "ards",
+      "topic_title": "ARDS & Lung Injury",
+      "source_revision": "57f7ae457b595cada0cb585aff32abe7908cbaf9e81b62364d36a4416cbf37df",
+      "text_chars": 24000,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "bronchospastic-failure",
+      "topic_title": "Bronchospastic Respiratory Failure",
+      "source_revision": "ffb511db9477f339c194114f04401ef1c3caf55ae79cb783321f451402e912ea",
+      "text_chars": 24000,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "circulatory-failure",
+      "topic_title": "Circulatory Failure, Shock & Mechanical Circulatory Support",
+      "source_revision": "db4bcae5ba7cc0fc54a5e4253e51e61f174c1fe2a01440911079099e2c795ba5",
+      "text_chars": 24000,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "cardiac-output-monitoring",
+      "topic_title": "Cardiac Output Monitoring",
+      "source_revision": "512cf9f069dcb06a481e91c0f2b633fb87586526631a328e23fd672a966581f9",
+      "text_chars": 24000,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "pulmonary-hypertension",
+      "topic_title": "Pulmonary Hypertension Management",
+      "source_revision": "a84893260c88e1a004b201269212c62ecf6203d3dc4231049c54293140ac3aa4",
+      "text_chars": 24000,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "arrhythmias-ecg-icu",
+      "topic_title": "Arrhythmias & ECG Interpretation",
+      "source_revision": "314ac191eaa2d63806c213f131674315211067f6cf709624e605ada14c7e1173",
+      "text_chars": 24000,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "cardiac-arrest-post-resus",
+      "topic_title": "Cardiac Arrest & Post-Resuscitation Care",
+      "source_revision": "b65d528ea4eb6f6a5384e054e106796390717ef7d2dc9d05fc2ee9b0185b83e7",
+      "text_chars": 64000,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "neuroprognostication",
+      "topic_title": "Neuroprognostication after Cardiac Arrest",
+      "source_revision": "fe1de2563c9962ff19abd3d979b69df26a9c0dbafc01a9e5bd53bfe4e99ea185",
+      "text_chars": 24000,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "ecmo",
+      "topic_title": "Extracorporeal Membrane Oxygenation (ECMO)",
+      "source_revision": "3cb8fa08e78ea2c2fc7e73214c459e18c577806d33472e2821b009d8067733ce",
+      "text_chars": 24000,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "icu-discharge-planning",
+      "topic_title": "ICU Discharge Planning and Longer-Term Recovery",
+      "source_revision": "c5c4a845ccff92ea7a51e52b4c1ff4882ab51cadf5f7821065d6aebe5da4b031",
+      "text_chars": 5346,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "icu-outcomes",
+      "topic_title": "ICU Outcomes: Survival, Length of Stay and Readmission",
+      "source_revision": "d549c9a081709feb51a63fbc06151b09dad12a59af573fbd7f575d86b2a727dd",
+      "text_chars": 24000,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "icu-anaphylaxis",
+      "topic_title": "Anaphylaxis in Critical Care",
+      "source_revision": "6ed7c53a16acae15797126ab271e470a028c34ca0ade2cd746ec1d6b5bd3731f",
+      "text_chars": 7394,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "icu-general-unit",
+      "topic_title": "The General Adult ICU: Staffing and Costs",
+      "source_revision": "15305130f15662a85ede070c474243bfd61d54b7a0de9c58b61ab2b8f9f6cf7d",
+      "text_chars": 9390,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "icu-cardiac-unit",
+      "topic_title": "The Cardiothoracic ICU: Staffing and Costs",
+      "source_revision": "23b5af8d740ff41b440a7cc490243099a6e1de739b3e938f412d2a369ea5f48b",
+      "text_chars": 9251,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "icu-neuro-unit",
+      "topic_title": "The Neurocritical Care Unit: Staffing and Costs",
+      "source_revision": "b9ee8fd7497c62ddba903ec9b894499829622b28d6f8807fab0a667f26119476",
+      "text_chars": 9293,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "icu-liver-unit",
+      "topic_title": "The Liver ICU: Staffing and Costs",
+      "source_revision": "1aa68fb571d9ac8ab7f1346731c886e40d83193ba9d5fb70a44d45355d4b7ca0",
+      "text_chars": 9180,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "icu-obstetric-unit",
+      "topic_title": "Obstetric Critical Care: Staffing and Costs",
+      "source_revision": "8c96c43f034a3c1d7185c3ee4cbda9d8372c68f70345a082fc38f608a9b78418",
+      "text_chars": 9467,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "icu-staffing-ratios",
+      "topic_title": "ICU Staffing: Roles, Specialist Units and International Standards",
+      "source_revision": "924919ab53628b7273c1fd2c43a9ac437f7dd4061062f5866063badc0c4a93c5",
+      "text_chars": 23606,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "icu-costs",
+      "topic_title": "ICU Costs: NHS Trends, Conditions and International Comparisons",
+      "source_revision": "9a71452f91a06a8aac1a5f65b9b424503b1a199f2bcc632478f11e8803fb06a2",
+      "text_chars": 36416,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "icu-length-of-stay",
+      "topic_title": "ICU Length of Stay by Condition and Organ Support",
+      "source_revision": "ac253d2fd3b4128d18c6fed1e16da7e199a3a23f1c3e16a6edb8352849d8d781",
+      "text_chars": 11187,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "icu-eclampsia",
+      "topic_title": "Severe Pre-eclampsia and Eclampsia in Critical Care",
+      "source_revision": "152208442d119d2cbdd64380cc296852f2443868b285ee29c5840486d600d1ac",
+      "text_chars": 7162,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "sepsis-resuscitation",
+      "topic_title": "ICU Resuscitation: The First Hour of Septic Shock",
+      "source_revision": "975b5579565160bf2c398d831cb13f66f38ee1063f962b5e40f53d3eb55080e7",
+      "text_chars": 6934,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "septic-shock",
+      "topic_title": "Septic Shock: Vasopressors, MAP & Steroids",
+      "source_revision": "1318f1b151e8e513064e9b84cb6b2fbf3c3b50d2cb1d81ee511a1253f1d59c15",
+      "text_chars": 4919,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "sepsis",
+      "topic_title": "Sepsis & Septic Shock",
+      "source_revision": "f13dad34e68f34325008d9563920b47007b8014fcf5cfeb339f8ba162b699b4a",
+      "text_chars": 64000,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "infectious-disease-icu",
+      "topic_title": "Infectious Disease in ICU",
+      "source_revision": "c19b8254afc1d8f822c2cbdf67bc2c2e9eda37d987449c829345faf759f12c3f",
+      "text_chars": 24000,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "antimicrobials-icu",
+      "topic_title": "Antimicrobials in ICU",
+      "source_revision": "937d8f545734f520f0a7459431035c679a271e8ff65de35842f09d7725e5abb0",
+      "text_chars": 24000,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "acid-base",
+      "topic_title": "Acid-Base Disorders",
+      "source_revision": "4f48bc1fc28ce7b761c895a5dede9b8d41dd30d4ca0bdaf52e6aeb0b6c510214",
+      "text_chars": 24000,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "metabolic-alkalosis",
+      "topic_title": "Metabolic Alkalosis",
+      "source_revision": "33c77945b65846dc64efcf119437d1364c13db1a9cd91ce75768d285832e0bce",
+      "text_chars": 23541,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "critical-care-overview",
+      "topic_title": "Critical Care Overview: Structure, Team & Communication",
+      "source_revision": "2abcea656c9a1f69c80846b6dcfe7df701753dd54d84e58edcf4995c945b22cb",
+      "text_chars": 18752,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "icu-inpatient-journey",
+      "topic_title": "The ICU Inpatient Journey: Admission to Discharge",
+      "source_revision": "3a394a62726ccdf780699d292635bef98d967d2effd3bded52123941a77757f6",
+      "text_chars": 12075,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "haemorrhagic-shock",
+      "topic_title": "Haemorrhagic Shock & Resuscitation",
+      "source_revision": "1b710df8a7eed77a4f623513fb7f62a193940dd8ff852f2eb1b05877ebfb702a",
+      "text_chars": 14850,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "hypovolaemia",
+      "topic_title": "Hypovolaemia & Fluid Resuscitation",
+      "source_revision": "0518c9a46de3d2f43ceda12c8bf3948bfde1bf17662c0bd07385b1816a3c7b9a",
+      "text_chars": 10701,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "peritonitis",
+      "topic_title": "Peritonitis & Intra-abdominal Sepsis",
+      "source_revision": "842a274d23bc33b8dbe4b8675063e841e8ab1872bad76b61574a44b3bb3bf2ad",
+      "text_chars": 11761,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "fluid-balance",
+      "topic_title": "Fluid Balance and Tonicity",
+      "source_revision": "3fed8db8de10dd80f33f794858565aea7c8ac48c68e341c7a068b3bbf6619170",
+      "text_chars": 11909,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "aki-rrt",
+      "topic_title": "Acute Kidney Injury & RRT",
+      "source_revision": "1b759da14d6c4a1d03ee7b9b998d9a033d51866ef9fd53f729b53f4aa1b12b0b",
+      "text_chars": 24000,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "icu-nutrition",
+      "topic_title": "Nutrition in Critical Care",
+      "source_revision": "7dfcd798ca5dcad84941370fbdc6e04c1a6372220a46439d5f8bf6bd92f5afa6",
+      "text_chars": 58456,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "icu-endocrine-emergencies",
+      "topic_title": "Endocrine Emergencies in ICU",
+      "source_revision": "c2e84e4c05015a044bbb9bad3f5f145a6a8f55eefe24326e9f1fda65f3aa9e1a",
+      "text_chars": 64000,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "dka",
+      "topic_title": "Diabetic Ketoacidosis (DKA)",
+      "source_revision": "5d2648c66ac029afb1b0235adde73ef134d976bfa7391ef4823f85afb15775c9",
+      "text_chars": 15271,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "thyroid-storm",
+      "topic_title": "Thyroid Storm",
+      "source_revision": "7be8a4589574429c2774c726334b8d3e6d366a68581663602fad77c33fe758e5",
+      "text_chars": 9028,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "adrenal-crisis",
+      "topic_title": "Adrenal Crisis",
+      "source_revision": "6a7273d079390143c72436ff003e190966a6b10f46ac0b8a9b0040e01ed7c0bd",
+      "text_chars": 9820,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "pituitary-apoplexy",
+      "topic_title": "Pituitary Apoplexy",
+      "source_revision": "b2f44697aa597c0fe501e9d3b2ed10185a588ffaa56696d2d9e725f1b4e5752f",
+      "text_chars": 6419,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "neurointensive-care",
+      "topic_title": "Neurointensive Care",
+      "source_revision": "dea64e7c2f39e3131b292dc733f9b94c1be4f4e5191330f1838df7e8adf741e2",
+      "text_chars": 64000,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "icu-sedation-delirium",
+      "topic_title": "ICU Sedation & Delirium",
+      "source_revision": "5ca73b58887de201972eba736c20b430df7a0a2906f0543fbeb4865f9677709b",
+      "text_chars": 24000,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "acute-liver-failure",
+      "topic_title": "Acute Liver Failure",
+      "source_revision": "28995b5c25058a4690502d27612b52d9bccc88f2152bb39bf8646713f69f5559",
+      "text_chars": 24000,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "acute-pancreatitis",
+      "topic_title": "Acute Severe Pancreatitis",
+      "source_revision": "a7a6cbc7c1d919a3e4c6857a63b8afd6cf705c1e892368a9f9305be297328b68",
+      "text_chars": 24000,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "abdominal-compartment-syndrome",
+      "topic_title": "Abdominal Compartment Syndrome",
+      "source_revision": "0786d21fb12637f61b73e008b8030754508938f9b1cf6baeb3f03a3c7b616cfe",
+      "text_chars": 28750,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "toxicology",
+      "topic_title": "Toxicology & Poisoning",
+      "source_revision": "63b7df01c5b9987a944d340d13c1e96f05395996d67354e9dd5512e48ba1f638",
+      "text_chars": 36038,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "transfusion-coagulation",
+      "topic_title": "Transfusion & Coagulation",
+      "source_revision": "3adc5abacbee9236ff97a9b49e2462204fc8da2f442df2b5815cbee80e3b358f",
+      "text_chars": 24000,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "haematology-icu",
+      "topic_title": "Haematological & Immunological Disorders",
+      "source_revision": "1b88fe64c71216400b941754b7a914a5d7c15073a0e39995fe73ed4b7c9c77b9",
+      "text_chars": 24000,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "immunology-intensivists",
+      "topic_title": "Immunology for Intensivists",
+      "source_revision": "2f32542e30bdf59e1d54da2faa73a84f5755811ce354849571510f6a5768a381",
+      "text_chars": 24000,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "postop-high-risk-icu",
+      "topic_title": "Critical Care of the High-Risk Surgical Patient",
+      "source_revision": "641e186ef1ffb10abe79172f8bba4d675546c399eb0f494d28ee232458461d3d",
+      "text_chars": 24000,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "paediatric-icu",
+      "topic_title": "Paediatric Intensive Care & Emergencies",
+      "source_revision": "376eea9545dd8568771cb8f8709500c30b7f1c2fad2dc3535b959632d9564cab",
+      "text_chars": 24000,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "burns-icu",
+      "topic_title": "Burns Intensive Care",
+      "source_revision": "cfcc2c8e001a716206819c6c19e59503452825cdd41f7b01655369f208d3ecb4",
+      "text_chars": 24000,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "organ-donation",
+      "topic_title": "Organ Donation",
+      "source_revision": "eb1b4bae38cfe90e2ea458e6dbc5f42a970ac1a21e0621c799ce970a81f65e96",
+      "text_chars": 24000,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "prognostication-ethics-icu",
+      "topic_title": "Prognostication, Ethics & Outcomes",
+      "source_revision": "5347162a4bb4b114288868f5a73f62e017d3f9c0f58de4545f36ea5a6fa2a0f7",
+      "text_chars": 24000,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "pics-follow-up",
+      "topic_title": "PICS Follow-Up Plan",
+      "source_revision": "bc65f2463814cf9e52801c412d71a53331b0886b84371ca439adf53024c9fc7f",
+      "text_chars": 7516,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "end-of-life-communication",
+      "topic_title": "End-of-Life Care & Communication",
+      "source_revision": "a20b1e3bd63b999d0921755bb3ce0413fb6c9be7539fb0756486b5928faef554",
+      "text_chars": 24000,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "non-technical-skills",
+      "topic_title": "Non-Technical Skills & Human Factors",
+      "source_revision": "edf82829f6ea3163298915078fc1dad4465ba304bc328b0096745999176045b6",
+      "text_chars": 57790,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "operative-steps",
+      "topic_title": "Operations Library: Surgical Steps for Anaesthetists",
+      "source_revision": "252a0bda2ee47f607ce55351616a64efcb0a2fbbad05604ba39ad2cb8201e067",
+      "text_chars": 249864,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "preoperative-assessment",
+      "topic_title": "Preoperative Assessment",
+      "source_revision": "cf3c8e69ae2cd6e1fff44a374aa78b16b11d1e9f0d9a2ea7cc6eac97b8c477eb",
+      "text_chars": 24000,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "anaesthetic-risk",
+      "topic_title": "Anaesthetic Risk & Informed Consent",
+      "source_revision": "2be5a37a1e361111acf2053e058d816f8862d59f5a5290b3a9c5d271df06f365",
+      "text_chars": 68781,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "enhanced-recovery",
+      "topic_title": "Enhanced Recovery (ERAS)",
+      "source_revision": "918fd650b0ae0c49293244ba4fa5a3b9ae7094d84a9ec1b4fa97796ed8e8ddef",
+      "text_chars": 21862,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "perioperative-fluids",
+      "topic_title": "Perioperative Fluid Therapy",
+      "source_revision": "374abe39153f3269ad9626a87e953627f283bac54900d08ae3101be8da1f88b5",
+      "text_chars": 24000,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "vascular-access-devices",
+      "topic_title": "Vascular Access Devices",
+      "source_revision": "8f45baa8e939983765ab1e917be60e56826e1ae3b2021828a24b05a49a5bbd55",
+      "text_chars": 24000,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "cardiovascular-disease",
+      "topic_title": "Cardiovascular Co-Existing Disease",
+      "source_revision": "81b18b49a6fbad436a17d181aabff357a1b114b7adbdea50005aaa9957cd811b",
+      "text_chars": 24000,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "respiratory-disease",
+      "topic_title": "Respiratory Co-Existing Disease",
+      "source_revision": "6e7b3876a4d51526e540772748a7c84fd2256691a6f2a30a6c6348e4f1f14e59",
+      "text_chars": 24000,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "endocrine-disease",
+      "topic_title": "Endocrine Co-Existing Disease",
+      "source_revision": "dc8fa350ffbec842d8c8eb86d565efd302c7ebd003dad7a91ba3dcccc2443d5c",
+      "text_chars": 24000,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "thyroid-function",
+      "topic_title": "Thyroid Function",
+      "source_revision": "ed1177592ec4b08279ec8b75a7b1eaf09823a673565682ab9a20a89f32b93c5c",
+      "text_chars": 7832,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "diabetes-management",
+      "topic_title": "Diabetes Management",
+      "source_revision": "c6557d8fa446889eed1aa265139c1a58737cabdbb0a4e48c2f771aa92d10849d",
+      "text_chars": 7154,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "endocrine-tumours",
+      "topic_title": "Endocrine Tumours",
+      "source_revision": "5e79458d983c26e5ebcd3223a7962c5cf068e0f89e8fd17937e3275a117e501e",
+      "text_chars": 6916,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "neurological-disease",
+      "topic_title": "Neurological Co-Existing Disease",
+      "source_revision": "6510b015565d2b04074e5f1b1cb0b348fdae924525e89b310e8ab27b35320f93",
+      "text_chars": 24000,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "haematological-disease",
+      "topic_title": "Haematological Co-Existing Disease",
+      "source_revision": "4dc84518e9878cd8c5885bcd67713f20b0e0cc0b6f7789c3e7038c06446f08b0",
+      "text_chars": 24000,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "hepatic-disease",
+      "topic_title": "Hepatic Co-Existing Disease",
+      "source_revision": "3a39654742c1192923fa1505e13638a5c46a8a50b14366dd7d821a7df57ed01e",
+      "text_chars": 24000,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "renal-disease",
+      "topic_title": "Renal Co-Existing Disease",
+      "source_revision": "0a7ffe4dab0fe467d0148bb29e8b21145f214d5c4ff165c5fc8f846d25306603",
+      "text_chars": 31346,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "musculoskeletal-disease",
+      "topic_title": "Musculoskeletal & Rheumatological Disease",
+      "source_revision": "595e8cc8d66b9e8460638e5944705c7842b9fc6cfee3c1a3cf8191119366a5be",
+      "text_chars": 24000,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "gastrointestinal-disease",
+      "topic_title": "Gastrointestinal Co-Existing Disease",
+      "source_revision": "e6fc1cd5d20e08fe7bc3db8b746f9e4abe7671e3d31207e83d2ad46359bec6c0",
+      "text_chars": 24000,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "psychiatric-substance-disease",
+      "topic_title": "Psychiatric Disease & Substance Misuse",
+      "source_revision": "7fbf9f08829adb44ba34971a9905fd7a9111e8461a53cf3c78b3df756446cc52",
+      "text_chars": 24000,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "complex-needs-anaesthesia",
+      "topic_title": "Anaesthesia for Patients with Complex Needs",
+      "source_revision": "a9b2bf4fa16ac0edd9c2a3768a158717ca9b5c953bd053709f532c509980b848",
+      "text_chars": 24000,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "immunosuppression-hiv",
+      "topic_title": "Immunosuppression & HIV",
+      "source_revision": "22fc6bf03ca81f27c0e13b6cd048e32765c157f236aca29a7019e995e563ec1c",
+      "text_chars": 22403,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "genetic-syndromes",
+      "topic_title": "Genetic Syndromes & Anaesthesia",
+      "source_revision": "d798448364165a96ab5a5dc59f144bcd3a20b64186ef15b4a2da03b560701c67",
+      "text_chars": 24000,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "atomic-structure-bonding",
+      "topic_title": "Atomic Structure & Chemical Bonding",
+      "source_revision": "e537d7f6612dd3c021a53e4d5ae6db49e137f3bd6e372dbb962d33a1bbb8859b",
+      "text_chars": 24000,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "temperature-ph",
+      "topic_title": "Temperature & pH",
+      "source_revision": "b6768fa8d035dff77ce4ef8b145afd14446888e25072341bdd89bb26709af4f8",
+      "text_chars": 5835,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "acids-bases-buffers",
+      "topic_title": "Acids, Bases & Buffer Systems",
+      "source_revision": "5861488297bc3225ac1197ad93ebd03be47d511895e0d4b95fbc9d6fceffd614",
+      "text_chars": 24000,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "organic-chemistry",
+      "topic_title": "Organic Chemistry for Anaesthetists",
+      "source_revision": "b22caf3897112148be21f1d82f5dc711cc24538ec69505649e16ea0f6b6ef304",
+      "text_chars": 24000,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "solutions-concentration",
+      "topic_title": "Solutions & Concentration",
+      "source_revision": "726b6c5863a3af8329f4da13192225d446fc3096f08d2d4aa7798698c2fb5055",
+      "text_chars": 24000,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    },
+    {
+      "topic_id": "oxidation-reduction",
+      "topic_title": "Oxidation, Reduction & Electrochemistry",
+      "source_revision": "8c176ca05ab7fdcab31d320593a32c2855bc308a65cec334630c8c985e6121b2",
+      "text_chars": 24000,
+      "audio_reviewed": false,
+      "eligible_for_auto_approval": false
+    }
+  ]
+}
