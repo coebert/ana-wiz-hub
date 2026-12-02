@@ -4,6 +4,7 @@ import { Link, useLocation } from "react-router-dom";
 import { getReduceMotion } from "@/contexts/MotionPreferenceContext";
 import { Button } from "@/components/ui/button";
 import { PageContainer } from "@/components/layout/PageContainer";
+import { LUNG_SIM_PRO_APP_STORE_URL } from "@/lib/store-listings";
 import { isNativeApp } from "@/lib/native-platform";
 import { cn } from "@/lib/utils";
 import anaesthesiaCoreIcon from "@/assets/app-store/anaesthesiacore_app_icon.webp.asset.json";
@@ -37,7 +38,7 @@ export const STORE_APPS: StoreApp[] = [
     tagline: "Hands-on mechanical ventilation practice",
     description:
       "Adjust ventilator settings across six modes and 11 simulated patient profiles, and watch pressure, flow and volume waveforms respond live in a teaching model.",
-    href: "https://apps.apple.com/gb/app/lung-sim-pro/id6829721030",
+    href: LUNG_SIM_PRO_APP_STORE_URL,
     iconUrl: lungSimProIcon.url,
   },
   {
