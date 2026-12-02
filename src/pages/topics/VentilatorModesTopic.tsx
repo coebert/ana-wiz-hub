@@ -1,3 +1,4 @@
+import { LungSimProCallout } from "@/components/topic/LungSimProCallout";
 import { TopicTemplate } from "@/components/topic/TopicTemplate";
 import { TopicFaqs } from "@/components/topic/TopicFaqs";
 import { Exam } from "@/data/curriculum";
@@ -210,6 +211,7 @@ const VentilatorModesTopic = () => {
       }}
       coreConcepts={
         <>
+        <LungSimProCallout />
         <ExamSection exams={[Exam.FINAL, Exam.FFICM]} className="scroll-mt-24">
           <section className="space-y-6">
             <div>
