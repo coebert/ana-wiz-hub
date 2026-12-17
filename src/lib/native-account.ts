@@ -14,7 +14,7 @@ const messages:Record<number,string> = {
  403:'Please verify your email or check your account access.',409:'The request could not be completed. Check your account or refresh the app.',
  429:'Please wait a moment before trying again.',
 };
-export function createNativeAccount(fetcher:Fetcher = (...args)=>fetch(...args)){
+export function createNativeAccount(fetcher:Fetcher = (input,init)=>fetch(input,init)){
  let account:Account|null=null, token:string|null=null, generation=0;
  const listeners=new Set<()=>void>();
  const notify=()=>listeners.forEach(fn=>fn());
