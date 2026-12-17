@@ -1,3 +1,4 @@
+import {useNativeAccount} from "@/lib/native-account";
 import {isNativeApp} from "@/lib/native-platform";
 import { cancelSupportScroll, scrollToSupport } from "@/lib/donation";
 import { useState, useEffect, useCallback, useRef } from "react";
@@ -44,6 +45,7 @@ const examFilters: { label: string; value: ExamTag | null }[] = [
 export const Header = () => {
   const location = useLocation();
   const native = isNativeApp();
+  const nativeAccount=useNativeAccount();
   const navigate = useNavigate();
   const [searchOpen, setSearchOpen] = useState(false);
   const [mobileNavOpen, setMobileNavOpen] = useState(false);
@@ -236,7 +238,7 @@ export const Header = () => {
               <ReduceMotionToggle />
             </div>
             <ThemeToggle />
-            {native ? <Link to="/login" className="text-xs font-semibold text-primary px-2 py-2 whitespace-nowrap">Account</Link> : <HeaderAccountMenu />}
+            {native ? <Link to="/login" className="text-xs font-semibold text-primary px-2 py-2 whitespace-nowrap">{nativeAccount?"Account":"Log in"}</Link> : <HeaderAccountMenu />}
 
             <button
               onClick={() => setSearchOpen(true)}
