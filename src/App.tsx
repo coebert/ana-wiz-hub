@@ -1,3 +1,4 @@
+import {CoreConceptScroll} from "@/components/topic/CoreConceptLinks";
 import { lazy, Suspense } from "react";
 import { MiniPodcastPlayer } from "@/components/podcast/MiniPodcastPlayer";
 import { BrowserRouter, Navigate, Route, Routes } from "react-router-dom";
@@ -55,6 +56,8 @@ const DiagramSnapshot = lazy(() => import("./pages/DiagramSnapshot"));
 const DiagramSources = lazy(() => import("./pages/DiagramSources"));
 const Errata = lazy(() => import("./pages/Errata"));
 const Trust = lazy(() => import("./pages/Trust"));
+const NativeOnlineAccount = lazy(() => import("./pages/NativeOnlineAccount"));
+const NativeAudioStudy = lazy(() => import("./pages/NativeAudioStudy"));
 const Login = lazy(() => import("./pages/Login"));
 const Review = lazy(() => import("./pages/Review"));
 const VoiceViva = lazy(() => import("./pages/VoiceViva"));
@@ -159,6 +162,7 @@ const App = () => (
 
       
       <BrowserRouter>
+        <CoreConceptScroll />
         <Header />
         <UpdateBanner />
         <HomeAnnouncement />
@@ -171,7 +175,7 @@ const App = () => (
         <Routes>
           <Route path="/" element={isNativeApp() ? <Navigate to="/revise" replace /> : <Landing />} />
           <Route path="/ask" element={<AskAi />} />
-          <Route path="/login" element={<Login />} />
+          <Route path="/login" element={isNativeApp() ? <NativeOnlineAccount /> : <Login />} />
           <Route path="/review" element={<Review />} />
           <Route path="/revise" element={<Index />} />
           <Route path="/map" element={<TopicMap />} />
@@ -182,7 +186,7 @@ const App = () => (
           <Route path="/study-plan" element={<StudyPlan />} />
           <Route path="/errata" element={<Errata />} />
           <Route path="/trust" element={<Trust />} />
-          <Route path="/podcasts" element={<PodcastsLibrary />} />
+          <Route path="/podcasts" element={isNativeApp() ? <NativeAudioStudy /> : <PodcastsLibrary />} />
           <Route path="/podcasts/playlist" element={<PodcastPlaylist />} />
           <Route path="/podcasts/regions" element={<PodcastsByRegion />} />
           <Route path="/podcasts/download" element={<PodcastDownloads />} />

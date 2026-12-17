@@ -1,3 +1,4 @@
+import {linkConceptNodes} from "@/components/topic/CoreConceptLinks";
 import { ReactNode } from "react";
 import { Helmet } from "react-helmet-async";
 import { useLocation } from "react-router-dom";
@@ -341,7 +342,7 @@ export const TopicTemplate = ({
           </div>
         )}
 
-        <section className="space-y-8">{coreConcepts}</section>
+        <section className="space-y-8">{linkConceptNodes(coreConcepts,topicId)}</section>
 
         <TopicOverrideBlocks blocks={liveEdits.blocks} />
 

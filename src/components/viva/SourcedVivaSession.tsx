@@ -3,6 +3,8 @@ import {Link} from 'react-router-dom';
 import {Button} from '@/components/ui/button';
 import {Textarea} from '@/components/ui/textarea';
 import {Volume2,Mic,Square,RotateCcw,ArrowRight} from 'lucide-react';
+import {isNativeApp} from '@/lib/native-platform';
+import {nativeAccount,useNativeAccount,NativeAccountError} from '@/lib/native-account';
 import {useVivaDeck} from '@/hooks/useVivaDeck';
 import {examLabels,nextCardIndex,type VivaExam} from '@/lib/viva-deck';
 import {playVivaSpeech,isCancelled,VIVA_AUDIO_ERROR,type SpeechPlayback} from '@/lib/viva-audio';
@@ -14,11 +16,23 @@ export default function SourcedVivaSession({topicId,topicTitle,exam,onClose,init
  const [micError,setMicError]=useState('');const [listening,setListening]=useState(false);const recognition=useRef<Recognition | null>(null);const [interim,setInterim]=useState('');const answerId=useId();
  const Ctor=typeof window==='undefined'?undefined:(window as SpeechWindow).SpeechRecognition ?? (window as SpeechWindow).webkitSpeechRecognition;
  const card=deck?.cards[index];
+ const native=isNativeApp(), account=useNativeAccount();
+ const [coaching,setCoaching]=useState(false),[coachError,setCoachError]=useState(''),[feedback,setFeedback]=useState<{excerpts:string[];nextCardId:string|null}|null>(null);
+ const coachRun=useRef(0);
+ const clearCoach=()=>{coachRun.current++;setCoaching(false);setCoachError('');setFeedback(null);};
+ useEffect(()=>{clearCoach();return ()=>{coachRun.current++;};},[account?.id]);
+ async function askCoach(){
+  if(!deck||!card||!account||coaching)return;
+  stopMic();const run=++coachRun.current;setCoaching(true);setCoachError('');setFeedback(null);
+  try{const result=await nativeAccount.coach(deck,card,answer);if(run===coachRun.current){setFeedback(result);setRevealed(true);}}
+  catch(e){if(run===coachRun.current)setCoachError(e instanceof NativeAccountError?e.message:'AI coaching is temporarily unavailable. Compare with the source answer.');}
+  finally{if(run===coachRun.current)setCoaching(false);}
+ }
  const stopAudio=()=>{audioRun.current++;playback.current?.stop();playback.current=null;setSpeaking(false);};
  const stopMic=()=>{recognition.current?.abort();recognition.current=null;setListening(false);setInterim('');};
- const reset=()=>{stopAudio();stopMic();setAnswer('');setRevealed(false);setReview('');setMicError('');setAudioError('');};
+ const reset=()=>{clearCoach();stopAudio();stopMic();setAnswer('');setRevealed(false);setReview('');setMicError('');setAudioError('');};
  useEffect(()=>{reset();setIndex(deck?Math.max(0,deck.cards.findIndex(c=>c.id===initialCardId)):0);},[deck?.revision,exam,initialCardId]);
- useEffect(()=>()=>{audioRun.current++;playback.current?.stop();recognition.current?.abort();},[]);
+ useEffect(()=>()=>{coachRun.current++;audioRun.current++;playback.current?.stop();recognition.current?.abort();},[]);
  async function speak(text:string) {
   stopAudio();const run=++audioRun.current;setAudioError('');setSpeaking(true);
   try{const p=playVivaSpeech(text,{voice:'onyx'});playback.current=p;await p.done;}catch(e){if(run===audioRun.current&&!isCancelled(e))setAudioError(VIVA_AUDIO_ERROR);}finally{if(run===audioRun.current){setSpeaking(false);playback.current=null;}}
@@ -37,12 +51,19 @@ export default function SourcedVivaSession({topicId,topicTitle,exam,onClose,init
  if(error || !deck || !card || !topic?.exams.includes(exam))return <div className="space-y-3"><h2 className="h2">{topicTitle}</h2><p role="status">{error || 'No extractable cards for this topic and exam. Continue with its teaching page.'}</p>{error && <Button onClick={retry}>Retry content</Button>}{teaching && <Button asChild variant="outline"><Link to={teaching}>Open teaching page</Link></Button>}</div>;
  return <section className="space-y-5 min-w-0" aria-label="Sourced viva rehearsal">
   <header className="flex flex-wrap justify-between gap-3"><div><p className="text-xs text-muted-foreground">{examLabels[exam]} · Sourced rehearsal · {index+1} of {deck.cards.length}</p><h2 className="h2 break-words">{deck.title}</h2></div>{onClose && <Button variant="ghost" onClick={onClose}>Close practice</Button>}</header>
-  <p className="text-sm text-muted-foreground">Current teaching FAQs, unchanged. Extraction is not clinical certification. Free-form AI marking and the live examiner remain under review.</p>
+  <p className="text-sm text-muted-foreground">Current teaching FAQs, unchanged. Extraction is not clinical certification. {native?'The optional AI coach selects source excerpts and follow-ups; it does not mark or certify clinical competence.':'Free-form AI marking and the live examiner remain under review.'}</p>
   <h3 className="text-lg font-serif font-semibold break-words whitespace-pre-wrap" data-testid="viva-question">{card.question}</h3>
   <div className="flex flex-wrap gap-2"><Button variant="outline" className="min-h-11" onClick={()=>void speak(card.question)} disabled={speaking}><Volume2 className="h-4 w-4 mr-2"/>Read question</Button>{speaking && <Button variant="outline" onClick={stopAudio}><Square className="h-4 w-4 mr-2"/>Stop audio</Button>}</div>
   {audioError && <p role="alert" className="text-sm">{audioError}</p>}
   <div><label htmlFor={answerId} className="block font-medium mb-2">Your answer</label><Textarea id={answerId} value={answer} onChange={e=>setAnswer(e.target.value)} rows={6} maxLength={20000} disabled={listening}/>{interim && <p className="text-muted-foreground">{interim}</p>}</div>
-  <div className="flex flex-wrap items-center gap-3"><Button variant="outline" className="min-h-11" onClick={listening?()=>{recognition.current?.stop();}:dictate}><Mic className="h-4 w-4 mr-2"/>{listening?'Stop dictation':'Dictate answer'}</Button><span className="text-xs text-muted-foreground">{Ctor?'Optional browser dictation may use your browser provider’s speech service.':'Dictation unsupported here; typed answers work.'} Your answer is not sent for AI marking.</span></div>
+  <div className="flex flex-wrap items-center gap-3"><Button variant="outline" className="min-h-11" onClick={listening?()=>{recognition.current?.stop();}:dictate}><Mic className="h-4 w-4 mr-2"/>{listening?'Stop dictation':'Dictate answer'}</Button><span className="text-xs text-muted-foreground">{Ctor?'Optional browser dictation may use your browser provider’s speech service.':'Dictation unsupported here; typed answers work.'} {native?'Answers stay on device unless you submit them to the AI coach.':'Your answer is not sent for AI marking.'}</span></div>
+  {native&&<section className="border rounded-lg p-4 space-y-3" aria-label="AI viva coach"><h3 className="h3">AI viva coach</h3>
+  <p className="text-sm text-muted-foreground">Submit a practice answer for AI-selected source passages and a follow-up question. Do not include real patient details. This is educational feedback, not an exam score.</p>
+  {account?<Button disabled={coaching||listening||answer.trim().length<10||answer.length>5000} onClick={()=>void askCoach()}>{coaching?'Getting feedback…':'Get AI feedback'}</Button>:<Button asChild><Link to={"/login?returnTo="+encodeURIComponent("/viva?exam="+exam+"&topic="+topicId+"&card="+card.id)}>Log in or create account</Link></Button>}
+  {account&&<p className="text-xs text-muted-foreground">10–5,000 characters · {answer.length} entered</p>}
+  {coachError&&<p role="alert" className="text-sm">{coachError}</p>}
+  {feedback&&<div className="space-y-3" role="status"><h4 className="font-semibold">Revisit these source points</h4>{feedback.excerpts.length?feedback.excerpts.map((p,i)=><blockquote key={i} className="border-l-2 pl-3 whitespace-pre-wrap break-words">{p}</blockquote>):<p>Compare your answer with the full source below.</p>}{feedback.nextCardId&&<Button variant="outline" onClick={()=>{const next=deck.cards.findIndex(c=>c.id===feedback.nextCardId);if(next>=0){reset();setIndex(next);}}}>Practise AI-selected follow-up</Button>}</div>}
+  </section>}
   {micError && <p role="alert" className="text-sm">{micError}</p>}
   <Button className="min-h-11" onClick={()=>{recognition.current?.stop();setRevealed(true);}} disabled={revealed}>Reveal source answer</Button>
   {revealed && <div className="border-t border-border pt-5 space-y-4"><h3 className="h3">Source answer</h3><p className="whitespace-pre-wrap break-words leading-relaxed" data-testid="viva-source-answer">{card.answer}</p><Button variant="outline" onClick={()=>void speak(card.answer)} disabled={speaking}><Volume2 className="h-4 w-4 mr-2"/>Read source answer</Button>
