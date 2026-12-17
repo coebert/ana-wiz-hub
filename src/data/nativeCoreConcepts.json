@@ -1,0 +1,341 @@
+[
+  {
+    "id": "shunt",
+    "topicId": "ventilation-perfusion",
+    "path": "/physiology/ventilation-perfusion#shunt",
+    "aliases": [
+      "pulmonary shunt",
+      "intrapulmonary shunt",
+      "true shunt",
+      "shunt fraction",
+      "shunt",
+      "shunting",
+      "V/Q mismatch",
+      "V/Q matching",
+      "ventilation-perfusion mismatch",
+      "ventilation–perfusion mismatch",
+      "ventilation-perfusion matching"
+    ]
+  },
+  {
+    "id": "dead-space",
+    "topicId": "ventilation-perfusion",
+    "path": "/physiology/ventilation-perfusion#dead-space",
+    "aliases": [
+      "physiological dead space",
+      "alveolar dead space",
+      "anatomical dead space",
+      "dead space",
+      "Bohr equation"
+    ]
+  },
+  {
+    "id": "west-zones",
+    "topicId": "ventilation-perfusion",
+    "path": "/physiology/ventilation-perfusion#west-zones",
+    "aliases": [
+      "West's zones",
+      "West’s zones",
+      "West zones"
+    ]
+  },
+  {
+    "id": "hpv",
+    "topicId": "ventilation-perfusion",
+    "path": "/physiology/ventilation-perfusion#shunt",
+    "aliases": [
+      "hypoxic pulmonary vasoconstriction"
+    ]
+  },
+  {
+    "id": "compliance",
+    "topicId": "lung-mechanics",
+    "path": "/physiology/lung-mechanics#compliance",
+    "aliases": [
+      "static compliance",
+      "dynamic compliance",
+      "lung compliance",
+      "respiratory compliance"
+    ]
+  },
+  {
+    "id": "frc",
+    "topicId": "lung-mechanics",
+    "path": "/physiology/lung-mechanics#lung-volumes",
+    "aliases": [
+      "functional residual capacity",
+      "FRC"
+    ]
+  },
+  {
+    "id": "oxygen-curve",
+    "topicId": "oxygen-haemoglobin",
+    "path": "/physiology/oxygen-haemoglobin#normal-curve",
+    "aliases": [
+      "oxygen-haemoglobin dissociation curve",
+      "oxygen–haemoglobin dissociation curve",
+      "oxyhaemoglobin dissociation curve",
+      "oxygen-hemoglobin dissociation curve",
+      "Bohr effect"
+    ]
+  },
+  {
+    "id": "p50",
+    "topicId": "oxygen-haemoglobin",
+    "path": "/physiology/oxygen-haemoglobin#normal-curve",
+    "aliases": [
+      "P50",
+      "P₅₀"
+    ]
+  },
+  {
+    "id": "frank-starling",
+    "topicId": "cardiac-cycle",
+    "path": "/physiology/cardiac-cycle#sv-determinants",
+    "aliases": [
+      "Frank-Starling law",
+      "Frank–Starling law",
+      "Frank-Starling mechanism",
+      "Frank–Starling mechanism"
+    ]
+  },
+  {
+    "id": "cardiac-cycle",
+    "topicId": "cardiac-cycle",
+    "path": "/physiology/cardiac-cycle#phases",
+    "aliases": [
+      "cardiac cycle",
+      "Wiggers diagram"
+    ]
+  },
+  {
+    "id": "cvp-waveform",
+    "topicId": "cardiac-cycle",
+    "path": "/physiology/cardiac-cycle#jvp-cvp",
+    "aliases": [
+      "central venous pressure trace",
+      "CVP trace",
+      "CVP waveform"
+    ]
+  },
+  {
+    "id": "action-potential",
+    "topicId": "cardiac-electrophysiology",
+    "path": "/physiology/cardiac-electrophysiology#action-potentials",
+    "aliases": [
+      "ventricular action potential",
+      "cardiac action potential"
+    ]
+  },
+  {
+    "id": "qtc",
+    "topicId": "cardiac-electrophysiology",
+    "path": "/physiology/cardiac-electrophysiology#long-qt",
+    "aliases": [
+      "QT interval",
+      "QTc"
+    ]
+  },
+  {
+    "id": "starling-forces",
+    "topicId": "starling-forces",
+    "path": "/physiology/starling-forces#equation",
+    "aliases": [
+      "Starling forces",
+      "Starling equation",
+      "oncotic pressure"
+    ]
+  },
+  {
+    "id": "glycocalyx",
+    "topicId": "starling-forces",
+    "path": "/physiology/starling-forces#glycocalyx",
+    "aliases": [
+      "endothelial glycocalyx",
+      "glycocalyx"
+    ]
+  },
+  {
+    "id": "neuromuscular-junction",
+    "topicId": "neuromuscular",
+    "path": "/physiology/neuromuscular#sequence",
+    "aliases": [
+      "neuromuscular junction"
+    ]
+  },
+  {
+    "id": "gfr",
+    "topicId": "renal-physiology",
+    "path": "/physiology/renal-physiology#gfr",
+    "aliases": [
+      "glomerular filtration rate",
+      "GFR"
+    ]
+  },
+  {
+    "id": "kinetics",
+    "topicId": "pharmacokinetics",
+    "path": "/pharmacology/pharmacokinetics#kinetic-order",
+    "aliases": [
+      "first-order kinetics",
+      "zero-order kinetics",
+      "first order kinetics",
+      "zero order kinetics"
+    ]
+  },
+  {
+    "id": "potency",
+    "topicId": "pharmacodynamics",
+    "path": "/pharmacology/pharmacodynamics#dose-response",
+    "aliases": [
+      "drug potency",
+      "drug efficacy",
+      "potency and efficacy"
+    ]
+  },
+  {
+    "id": "antagonism",
+    "topicId": "pharmacodynamics",
+    "path": "/pharmacology/pharmacodynamics#agonists-antagonists",
+    "aliases": [
+      "competitive antagonism",
+      "non-competitive antagonism",
+      "noncompetitive antagonism"
+    ]
+  },
+  {
+    "id": "poiseuille",
+    "topicId": "flow-measurement",
+    "path": "/physics/flow-measurement#hagen-poiseuille",
+    "aliases": [
+      "Hagen-Poiseuille equation",
+      "Hagen–Poiseuille equation",
+      "Poiseuille's law",
+      "Poiseuille’s law"
+    ]
+  },
+  {
+    "id": "turbulent-flow",
+    "topicId": "flow-measurement",
+    "path": "/physics/flow-measurement#laminar-turbulent",
+    "aliases": [
+      "turbulent flow",
+      "laminar flow",
+      "Reynolds number"
+    ]
+  },
+  {
+    "id": "damping",
+    "topicId": "pressure-measurement",
+    "path": "/physics/pressure-measurement#dynamic-response",
+    "aliases": [
+      "underdamping",
+      "overdamping",
+      "under-damped",
+      "over-damped"
+    ]
+  },
+  {
+    "id": "doppler",
+    "topicId": "ultrasound-physics",
+    "path": "/physics/ultrasound-physics#doppler",
+    "aliases": [
+      "Doppler effect",
+      "angle of insonation"
+    ]
+  },
+  {
+    "id": "henderson",
+    "topicId": "acids-bases-buffers",
+    "path": "/chemistry/acids-bases-buffers#henderson-hasselbalch",
+    "aliases": [
+      "Henderson-Hasselbalch equation",
+      "Henderson–Hasselbalch equation"
+    ]
+  },
+  {
+    "id": "stewart",
+    "topicId": "acids-bases-buffers",
+    "path": "/chemistry/acids-bases-buffers#stewart-model",
+    "aliases": [
+      "Stewart approach",
+      "strong ion difference"
+    ]
+  },
+  {
+    "id": "cardiac-output",
+    "topicId": "cardiac-cycle",
+    "path": "/physiology/cardiac-cycle#sv-determinants",
+    "aliases": [
+      "cardiac output",
+      "stroke volume",
+      "preload",
+      "afterload",
+      "contractility"
+    ]
+  },
+  {
+    "id": "coronary-perfusion",
+    "topicId": "cardiac-cycle",
+    "path": "/physiology/cardiac-cycle#coronary-perfusion",
+    "aliases": [
+      "coronary perfusion pressure",
+      "coronary perfusion"
+    ]
+  },
+  {
+    "id": "surfactant",
+    "topicId": "lung-mechanics",
+    "path": "/physiology/lung-mechanics#surfactant",
+    "aliases": [
+      "pulmonary surfactant",
+      "surfactant"
+    ]
+  },
+  {
+    "id": "airway-resistance",
+    "topicId": "lung-mechanics",
+    "path": "/physiology/lung-mechanics#airway-resistance",
+    "aliases": [
+      "airway resistance"
+    ]
+  },
+  {
+    "id": "o2-delivery",
+    "topicId": "oxygen-haemoglobin",
+    "path": "/physiology/oxygen-haemoglobin#oxygen-delivery",
+    "aliases": [
+      "oxygen delivery",
+      "DO₂"
+    ]
+  },
+  {
+    "id": "agonist",
+    "topicId": "pharmacodynamics",
+    "path": "/pharmacology/pharmacodynamics#agonists-antagonists",
+    "aliases": [
+      "partial agonist",
+      "receptor agonist",
+      "receptor antagonist"
+    ]
+  },
+  {
+    "id": "raas",
+    "topicId": "renal-physiology",
+    "path": "/physiology/renal-physiology#raas",
+    "aliases": [
+      "renin-angiotensin-aldosterone system",
+      "renin–angiotensin–aldosterone system",
+      "RAAS"
+    ]
+  },
+  {
+    "id": "bicarbonate",
+    "topicId": "acids-bases-buffers",
+    "path": "/chemistry/acids-bases-buffers#buffer-systems",
+    "aliases": [
+      "bicarbonate buffer",
+      "bicarbonate buffer system"
+    ]
+  }
+]
