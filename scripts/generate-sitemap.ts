@@ -24,6 +24,7 @@ import { readFileSync, writeFileSync, statSync, existsSync, mkdirSync } from "fs
 import { resolve } from "path";
 import { execSync } from "child_process";
 import { config as loadDotenv } from "dotenv";
+import { collectSeoAlternates } from "./seo-alternates";
 
 loadDotenv();
 
@@ -151,7 +152,10 @@ function discoverRoutes(): { path: string; isRedirect: boolean; isParam: boolean
     }
   }
 
-  return routes;
+  // Legacy aliases render a client redirect to a merged topic: they are
+  // alternates of that topic, so they must never be submitted as canonical.
+  const alternates = new Set(collectSeoAlternates().map((a) => a.path));
+  return routes.map((r) => (alternates.has(r.path) ? { ...r, isRedirect: true } : r));
 }
 
 function shouldIndex(path: string): boolean {

@@ -29,6 +29,7 @@ import { readFileSync, writeFileSync, existsSync, mkdirSync, readdirSync } from 
 import { resolve, dirname, join } from "path";
 import { topicSeo } from "../src/data/topicSeo";
 import { extractFaqsByPath, type FaqPair } from "./extract-faqs";
+import { collectSeoAlternates } from "./seo-alternates";
 
 const SITE = "https://anaesthesiacore.app";
 const DIST = resolve("dist");
@@ -292,6 +293,15 @@ function seoForRaw(path: string): RouteSeo {
   const segments = path.split("/").filter(Boolean);
   const sectionKey = segments[0];
   const sectionLabel = SECTION_LABELS[sectionKey] ?? "FRCA";
+
+  // /reference/drugs/<slug> — standalone drug reference monograph
+  if (sectionKey === "reference" && segments[1] === "drugs" && segments.length === 3) {
+    const drug = titleCase(segments[2]);
+    return {
+      title: `${drug} — dosing, dilutions & monitoring | AnaesthesiaCore`,
+      description: `${drug}: presentation, preparation, dosing, standard dilutions and pump rates, pharmacokinetics, adverse effects, interactions and monitoring, with referenced sources.`,
+    };
+  }
 
   // /drugs/<slug>
   if (sectionKey === "drugs" && segments.length === 2) {
@@ -725,6 +735,38 @@ async function main() {
     withOrg++;
     if (buildMedicalWebPage(path, seo)) withMedical++;
   }
+
+  const writeRoute = (path: string, html: string) => {
+    const dir = join(DIST, path);
+    if (!existsSync(dir)) mkdirSync(dir, { recursive: true });
+    writeFileSync(join(dir, "index.html"), html);
+  };
+
+  // Alternate URLs (legacy aliases and redirects): same shell, but the head
+  // names the page they resolve to as canonical. Without this they would be
+  // served the fallback shell, whose canonical is the homepage.
+  const canonicalRoutes = new Set(routes);
+  let alternates = 0;
+  for (const { path, target } of collectSeoAlternates()) {
+    if (canonicalRoutes.has(path) || !canonicalRoutes.has(target)) continue;
+    writeRoute(path, patchHead(shell, target, seoFor(target), undefined));
+    alternates++;
+  }
+
+  // Drug reference monographs are distinct public pages reached from
+  // /reference/drugs; give each its own canonical instead of the homepage's.
+  let referenceDrugs = 0;
+  for (const path of routes) {
+    const m = path.match(/^\/drugs\/([^/]+)$/);
+    if (!m) continue;
+    const refPath = `/reference/drugs/${m[1]}`;
+    if (canonicalRoutes.has(refPath)) continue;
+    writeRoute(refPath, patchHead(shell, refPath, seoFor(refPath), undefined));
+    referenceDrugs++;
+  }
+  console.log(
+    `[prerender] Wrote ${alternates} alternate route(s) with their target canonical and ${referenceDrugs} drug reference page(s) with their own canonical.`,
+  );
 
   console.log(
     `[prerender] Wrote ${written} per-route index.html files (${overwroteRoot ? "incl." : "excl."} root); ${withWebSite} include WebSite/SearchAction JSON-LD; ${withOrg} include Organization JSON-LD; ${withFaq} include FAQPage JSON-LD; ${withBreadcrumb} include BreadcrumbList JSON-LD; ${withMedical} include MedicalWebPage JSON-LD.`,
