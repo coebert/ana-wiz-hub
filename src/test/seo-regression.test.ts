@@ -207,7 +207,15 @@ describe("SEO: meta tag coverage", () => {
 
     const rel = route.file.replace(`${ROOT}/`, "");
     it(`${route.path} (${rel}) declares per-route SEO meta`, () => {
-      const src = readFileSync(route.file, "utf8");
+      let src = readFileSync(route.file, "utf8");
+      // The legacy voice entry is a single default re-export, not an independent
+      // page. Assert the exact implementation and metadata target, not exemption.
+      if (route.path === "/viva/voice") {
+        expect(src).toMatch(/export\s*\{\s*default\s*\}\s*from\s*['"]\.\/VivaHub['"]/);
+        src = readFileSync(resolve(ROOT, "src/pages/VivaHub.tsx"), "utf8");
+        expect(src).toContain('rel="canonical" href="https://anaesthesiacore.app/viva"');
+        expect(src).toContain('property="og:url" content="https://anaesthesiacore.app/viva"');
+      }
       const usesLayout = SHARED_LAYOUTS.some((c) => new RegExp(`\\b${c}\\b`).test(src));
       if (usesLayout) return; // SectionLayout/TopicTemplate own the meta
       const missing = PER_ROUTE_TAGS.filter((t) => !t.re.test(src)).map((t) => t.name);

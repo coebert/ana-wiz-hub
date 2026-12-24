@@ -37,5 +37,8 @@ export function collectSeoAlternates(root = process.cwd()): SeoAlternate[] {
   if (existsSync(file)) {
     for (const a of parseNavigateRedirects(readFileSync(file, "utf8"))) out.set(a.path, a.target);
   }
+  // VoiceViva is an intentional re-export of the public sourced VivaHub,
+  // which declares /viva as its canonical. Keep legacy query bookmarks usable.
+  out.set("/viva/voice", "/viva");
   return [...out].map(([path, target]) => ({ path, target }));
 }

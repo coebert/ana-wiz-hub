@@ -46,6 +46,7 @@ const EXCLUDE_EXACT = new Set<string>([
   "/not-found",
   "/glossary-audit",
   "/login",
+  "/my-enquiries",
   "/review",
   "/viva/voice",
   "/ask",

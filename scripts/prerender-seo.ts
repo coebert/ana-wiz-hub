@@ -140,16 +140,16 @@ const CORE_SEO: Record<string, { title: string; description: string }> = {
     description: "Audio summaries of FRCA and FFICM topics — drive-time revision across anaesthetic physics, physiology, pharmacology and intensive care.",
   },
   "/viva": {
-    title: "FRCA Viva Practice – Structured Oral Exam Prep",
-    description: "Structured FRCA viva practice: model stems, marking schemes and worked answers across primary and final viva topics.",
+    title: "Sourced Viva Practice – FRCA & FFICM | AnaesthesiaCore",
+    description: "Rehearse current teaching FAQs, reveal exact source answers and self-review for FRCA Primary, Final and FFICM.",
+  },
+  "/my-enquiries": {
+    title: "Private enquiries | AnaesthesiaCore",
+    description: "Sign in to access your private AnaesthesiaCore support enquiries and conversations.",
   },
   "/viva/library": {
     title: "FRCA Viva Question Library | AnaesthesiaCore",
     description: "Searchable library of FRCA viva questions with model answers and examiner-style follow-ups across physics, physiology, pharmacology and clinical anaesthesia.",
-  },
-  "/viva/voice": {
-    title: "Voice Viva – Spoken FRCA Practice | AnaesthesiaCore",
-    description: "Speak your FRCA viva answers and get structured feedback. Voice-driven exam practice across primary and final viva stems.",
   },
   "/drugs": {
     title: "Anaesthetic Drug Reference | Doses & Pharmacology",
@@ -743,6 +743,13 @@ async function main() {
     writeRoute(path, patchHead(shell, target, seoFor(target), undefined));
     alternates++;
   }
+
+  // The private enquiries landing is not in the sitemap. Its static response
+  // must nevertheless carry noindex before React loads; Helmet owns the tag
+  // so navigating on to an educational page clears it.
+  const privatePath = "/my-enquiries";
+  writeRoute(privatePath, patchHead(shell, privatePath, seoFor(privatePath), undefined)
+    .replace(/<\/head>/i, '    <meta name="robots" content="noindex,nofollow" data-rh="true" />\n  </head>'));
 
   // Drug reference monographs are distinct public pages reached from
   // /reference/drugs; give each its own canonical instead of the homepage's.

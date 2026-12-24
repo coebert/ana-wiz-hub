@@ -26,4 +26,18 @@ for(const route of routes){
   assert.equal(desc.length,1,'description count: '+route);
   assert.ok(metaAttribute(desc[0],'content')?.trim(),'empty description: '+route);
 }
-console.log(JSON.stringify({sitemapPages:membership.length,referenceDrugRoutes:drugs.length,reportedReferences:reported.length,canonicalAndDescriptionChecks:routes.length}));
+// These remain reachable but must not be offered as independent indexable pages.
+for(const route of ['/viva/voice','/my-enquiries'])assert.ok(!membership.includes(SITE+route),'Nonindexable route in sitemap: '+route);
+function checkExcluded(route, canonical, noindex=false){
+  const html=fs.readFileSync(path.join(dist,route.slice(1),'index.html'),'utf8');
+  const head=html.match(/<head\b[^>]*>([\s\S]*?)<\/head>/i)?.[1]??'';
+  assert.ok(head,'Missing excluded route shell: '+route);
+  const links=Array.from(head.matchAll(/<link\b[^>]*\brel\s*=\s*"canonical"[^>]*>/gi),m=>m[0].match(/\bhref\s*=\s*"([^"]*)"/i)?.[1]);
+  assert.deepEqual(links,[SITE+canonical],'Incorrect excluded route canonical: '+route);
+  const robots=Array.from(head.matchAll(/<meta\b[^>]*>/gi),m=>m[0]).filter(m=>metaAttribute(m,'name')?.toLowerCase()==='robots');
+  if(noindex)assert.ok(robots.length===1 && /\bnoindex\b/i.test(metaAttribute(robots[0],'content')??'') && metaAttribute(robots[0],'data-rh')==='true','Missing managed private noindex');
+  else assert.ok(!robots.some(m=>/\bnoindex\b/i.test(metaAttribute(m,'content')??'')),'Duplicate consolidation must not be confused with noindex');
+}
+checkExcluded('/viva/voice','/viva');
+checkExcluded('/my-enquiries','/my-enquiries',true);
+console.log(JSON.stringify({sitemapPages:membership.length,referenceDrugRoutes:drugs.length,reportedReferences:reported.length,canonicalAndDescriptionChecks:routes.length,excludedRouteChecks:2}));

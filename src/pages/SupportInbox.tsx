@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import { Link, useParams } from 'react-router-dom';
+import { Helmet } from 'react-helmet-async';
 import { useAuth } from '@/hooks/useAuth';
 import { supabase } from '@/integrations/supabase/client';
 import { Button } from '@/components/ui/button';
@@ -11,7 +12,21 @@ import InaccuracyReportsPanel from '@/components/admin/InaccuracyReportsPanel';
 import { toast } from 'sonner';
 type Ticket = Tables<'support_tickets'>;
 type Message = Tables<'support_messages'>;
+// Private metadata is independent of authentication, loading state and ticket contents.
 export default function SupportInbox({admin = false}: {admin?: boolean}) {
+ const canonical = admin ? "https://anaesthesiacore.app/admin/support" : "https://anaesthesiacore.app/my-enquiries";
+ return <><Helmet>
+   <title>Private enquiries | AnaesthesiaCore</title>
+   <meta name="description" content="Sign in to access your private AnaesthesiaCore support enquiries and conversations." />
+   <meta name="robots" content="noindex,nofollow" />
+   <link rel="canonical" href={canonical} />
+   <meta property="og:url" content={canonical} />
+   <meta property="og:title" content="Private enquiries | AnaesthesiaCore" />
+   <meta property="og:description" content="Private AnaesthesiaCore support enquiries and conversations." />
+   <meta property="og:type" content="website" />
+ </Helmet><SupportInboxContent admin={admin} /></>;
+}
+function SupportInboxContent({admin = false}: {admin?: boolean}) {
  const {user,loading:authLoading} = useAuth(); const {ticketId} = useParams();
  const [tickets,setTickets] = useState<Ticket[]>([]); const [messages,setMessages] = useState<Message[]>([]);
  const [search,setSearch] = useState(''); const [status,setStatus] = useState(admin ? 'open' : 'all');
