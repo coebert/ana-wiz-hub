@@ -390,7 +390,7 @@ const ProceduralSedationTopic = () => {
               {[
                 {
                   drug: "Propofol",
-                  detail: "Rapid onset (~30 s), short context-sensitive half-time, intrinsic antiemetic. Sedation infusion 1–3 mg/kg/h or TCI Ce 0.8–1.5 µg/mL. Causes dose-dependent respiratory depression, hypotension, pain on injection. No analgesia. Reduce dose 30–50% in elderly; avoid in egg/soya allergy (modern preparations debated).",
+                  detail: "Rapid onset (~30 s), short context-sensitive half-time, intrinsic antiemetic. Sedation infusion 1–3 mg/kg/h or TCI Ce 0.8–1.5 µg/mL. Causes dose-dependent respiratory depression, hypotension, pain on injection. No analgesia. Reduce dose 30–50% in elderly; avoid the specific product in documented propofol/excipient hypersensitivity. Propofol 2% contains soya oil and is contraindicated in peanut/soya hypersensitivity, whereas egg allergy alone does not exclude every formulation.",
                 },
                 {
                   drug: "Midazolam",

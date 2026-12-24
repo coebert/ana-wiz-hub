@@ -10,6 +10,8 @@ import {
 
 interface PkTimelineChartProps {
   drug: string;
+  /** Mechanism-page slug used to select the audited structured half-life. */
+  slug?: string;
   pk: DrugPharmacokinetics | undefined;
   /** Body weight used to convert weight-based kinetics into absolute values. */
   weightKg?: number;
@@ -38,12 +40,12 @@ const curvePath = (halfLife: number, spanHours: number) => {
  * Elimination curve (percentage of drug remaining over five half-lives), the
  * half-life milestone timeline, and derived clearance / volume of distribution.
  */
-export function PkTimelineChart({ drug, pk, weightKg = 70 }: PkTimelineChartProps) {
+export function PkTimelineChart({ drug, slug, pk, weightKg = 70 }: PkTimelineChartProps) {
   const uid = useId();
-  const model = buildPkTimeline(pk);
+  const model = buildPkTimeline(pk, slug);
   if (!model) return null;
 
-  const { halfLifeHours: t12, vdLPerKg, clearanceMlPerKgMin } = model;
+  const { halfLifeHours: t12, scenarioLabel, scenarios, source, sourceUrl, vdLPerKg, clearanceMlPerKgMin } = model;
   const span = t12.mid * 5;
   const plotH = H - PAD_T - PAD_B;
   const gridY = [0, 0.25, 0.5, 0.75, 1];
@@ -61,14 +63,29 @@ export function PkTimelineChart({ drug, pk, weightKg = 70 }: PkTimelineChartProp
   return (
     <div className="mt-3 rounded-lg border border-icu/25 bg-background/60 p-3">
       <p className="flex items-center gap-1.5 text-sm font-semibold text-foreground">
-        <Activity className="h-4 w-4 text-icu" aria-hidden /> Kinetic timeline — elimination of{" "}
+        <Activity className="h-4 w-4 text-icu" aria-hidden /> Terminal-phase concentration teaching —{" "}
         {drug}
       </p>
       <p className="mt-1 text-xs text-muted-foreground">
-        Single-dose, first-order model using an elimination half-life of{" "}
-        {formatDuration(t12.low)}–{formatDuration(t12.high)} (curve drawn at{" "}
-        {formatDuration(t12.mid)}). Context-sensitive half-time after prolonged infusion is longer.
+        Simplified single-compartment, first-order model of plasma concentration using an
+        elimination half-life of {formatDuration(t12.low)}–{formatDuration(t12.high)} (curve drawn at{" "}
+        {formatDuration(t12.mid)}) in <span className="font-medium text-foreground">{scenarioLabel}</span>.
+        It models terminal-phase concentration only — not effect-site concentration, recovery of
+        consciousness, or safe redosing.
       </p>
+      {scenarios.length > 1 && (
+        <ul className="mt-1 grid gap-0.5 text-xs text-muted-foreground">
+          {scenarios
+            .filter((scenario) => !scenario.drawn)
+            .map((scenario) => (
+              <li key={scenario.label}>
+                <span className="font-medium text-foreground">{scenario.label}:</span>{" "}
+                {formatDuration(scenario.halfLifeHours.low)}–{formatDuration(scenario.halfLifeHours.high)}
+                {scenario.note ? ` — ${scenario.note}` : ""}
+              </li>
+            ))}
+        </ul>
+      )}
 
       <svg
         viewBox={`0 0 ${W} ${H}`}
@@ -158,8 +175,7 @@ export function PkTimelineChart({ drug, pk, weightKg = 70 }: PkTimelineChartProp
             <span className="font-medium text-foreground">
               {halfLives} t½ ({formatDuration(t12.mid * halfLives)}):
             </span>{" "}
-            {(remaining * 100).toFixed(remaining < 0.1 ? 1 : 0)}% remaining
-            {halfLives === 4 ? " — near-complete offset in health" : ""}
+            {(remaining * 100).toFixed(remaining < 0.1 ? 1 : 0)}% remaining (teaching model)
           </li>
         ))}
       </ul>
@@ -191,8 +207,22 @@ export function PkTimelineChart({ drug, pk, weightKg = 70 }: PkTimelineChartProp
         </div>
       </dl>
       <p className="mt-1.5 text-[11px] text-muted-foreground">
-        Curve is a teaching approximation from published adult ranges; organ failure, obesity,
-        active metabolites and long infusions shift it. Titrate to the patient, not the graph.
+        Source:{" "}
+        {sourceUrl ? (
+          <a
+            href={sourceUrl}
+            target="_blank"
+            rel="noreferrer"
+            className="underline underline-offset-2 hover:text-foreground"
+          >
+            {source}
+          </a>
+        ) : (
+          source
+        )}
+        . Curve is a teaching approximation from published adult ranges; organ failure, obesity,
+        active metabolites and long infusions shift it. It is not a measure of clinical offset and
+        must not be used to time awakening or redosing. Titrate to the patient, not the graph.
       </p>
     </div>
   );

@@ -26,7 +26,7 @@
   "src/pages/topics/CirculatoryFailureTopic.tsx": 11,
   "src/pages/topics/ClinicalIncidentsTopic.tsx": 34,
   "src/pages/topics/CorticosteroidsTopic.tsx": 19,
-  "src/pages/topics/DefibrillationPacingTopic.tsx": 15,
+  "src/pages/topics/DefibrillationPacingTopic.tsx": 14,
   "src/pages/topics/DepthOfAnaesthesiaMonitoringTopic.tsx": 1,
   "src/pages/topics/ENTAnaesthesiaTopic.tsx": 6,
   "src/pages/topics/ElectricalSafetyTopic.tsx": 2,

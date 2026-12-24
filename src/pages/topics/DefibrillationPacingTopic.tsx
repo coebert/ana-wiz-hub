@@ -12,11 +12,11 @@ import InlineRef from "@/components/references/InlineRef";
 const defibrillationPacingFaqs: Array<[string, string]> = [
   [
     "What is the difference between monophasic and biphasic defibrillation?",
-    "Monophasic — current flows in one direction; 360 J for all shocks (older defibrillators). Biphasic — current reverses direction mid-shock, lowers myocardial damage and skin burns, higher first-shock success at lower energy (120–200 J device-specific). Biphasic is now standard; Resus Council recommends manufacturer's setting, typically 150 J then escalating."
+    "Monophasic — current flows in one direction; 360 J for all shocks (older defibrillators). Biphasic — current reverses direction mid-shock, lowers myocardial damage and skin burns, and achieves equal or higher first-shock success at lower energy. For adult VF/pVT, RCUK 2025 recommends at least 150 J with a rectilinear or truncated-exponential biphasic waveform (130–150 J for a pulsed biphasic waveform); if the device's adult setting is unknown, use the highest available setting."
   ],
   [
     "When is synchronised cardioversion indicated and why must the shock be synchronised?",
-    "For unstable tachyarrhythmias with a pulse (AF, atrial flutter, SVT, VT with pulse). Synchronisation delivers the shock on the R wave to avoid the vulnerable T wave period — an unsynchronised shock on the T wave can induce VF. Energy: AF 120–200 J biphasic, atrial flutter and SVT 70–120 J, VT 100 J starting."
+    "For unstable tachyarrhythmias with a pulse (AF, atrial flutter, SVT, VT with pulse). Synchronisation delivers the shock on the R wave to avoid the vulnerable T wave period — an unsynchronised shock on the T wave can induce VF. Energy: for AF, an initial synchronised shock at the device's maximum output is a reasonable strategy, not a mandatory rule; atrial flutter and SVT 70–120 J; VT with a pulse 120–150 J. The VF/pVT arrest waveform energies (at least 150 J) do not apply to AF."
   ],
   [
     "What are the indications for temporary transvenous pacing?",
@@ -74,17 +74,18 @@ const DefibrillationPacingTopic = () => {
         keyPoints: { exams: [Exam.PRIMARY, Exam.FINAL, Exam.FFICM] },
       }}
       sectionSources={{
-        workedExamples: ["Resuscitation Council UK 2021", "RCUK Paediatric ALS 2021", "BJA Educ 2005", "Cross & Plunkett Ch.14"],
-        keyPoints: ["Resuscitation Council UK 2021", "RCUK Paediatric ALS 2021", "BJA Educ 2005", "Cross & Plunkett Ch.14", "Assoc Anaesth CIED 2022"],
+        workedExamples: ["RCUK ALS 2025", "RCUK Paediatric ALS Feb 2026 V6", "BJA Educ 2005", "Cross & Plunkett Ch.14"],
+        keyPoints: ["RCUK ALS 2025", "RCUK Paediatric ALS Feb 2026 V6", "BJA Educ 2005", "Cross & Plunkett Ch.14", "Assoc Anaesth CIED 2022"],
       }}
       keyPoints={[
-        { text: "Biphasic defibrillators use lower energy (120–200 J vs 360 J monophasic) with equal or superior efficacy and less myocardial damage", cites: ["Resuscitation Council UK 2021"] },
+        { text: "For adult VF/pVT, current RCUK guidance is at least 150 J with a rectilinear or truncated-exponential biphasic waveform (130–150 J pulsed biphasic); if the device's adult setting is unknown, use the highest available setting", cites: ["RCUK ALS 2025"] },
+        { text: "Biphasic defibrillators achieve equal or superior efficacy to 360 J monophasic shocks with less myocardial damage", cites: ["RCUK ALS 2025"] },
         { text: "Transthoracic impedance (typically 70–80 Ω) determines how much current reaches the heart — only ~4% traverses the myocardium", cites: ["BJA Educ 2005"] },
-        { text: "Factors reducing TTI: gel pads, firm pressure, expiration, larger pads, repeated shocks, and shaving a hairy chest", cites: ["Cross & Plunkett Ch.14"] },
-        { text: "NBG pacemaker code: 5 positions — I (paced), II (sensed), III (response), IV (rate modulation), V (multisite)", cites: ["Resuscitation Council UK 2021"] },
-        { text: "DDD is the most physiological mode; VOO/DOO (asynchronous) is used with magnet application to avoid EMI-induced inhibition", cites: ["BJA Educ 2005"] },
+        { text: "Factors reducing TTI: gel pads, firm pressure, expiration, larger pads, repeated shocks, and shaving a hairy chest", cites: ["RCUK ALS 2025"] },
+        { text: "NBG pacemaker code: 5 positions — I (paced), II (sensed), III (response), IV (rate modulation), V (multisite)", cites: ["Assoc Anaesth CIED 2022"] },
+        { text: "DDD is the most physiological mode; VOO/DOO (asynchronous) is used with magnet application to avoid EMI-induced inhibition", cites: ["Assoc Anaesth CIED 2022"] },
         { text: "Surgical diathermy is the most common source of EMI — bipolar preferred; monopolar in short bursts with return pad away from generator", cites: ["Cross & Plunkett Ch.14"] },
-        { text: "ICD patients: disable anti-tachycardia therapies intra-operatively; always re-interrogate post-operatively", cites: ["Resuscitation Council UK 2021"] },
+        { text: "ICD patients: disable anti-tachycardia therapies intra-operatively; always re-interrogate post-operatively", cites: ["Assoc Anaesth CIED 2022"] },
       ]}
       coreConcepts={
         <>
@@ -117,8 +118,10 @@ const DefibrillationPacingTopic = () => {
               <p>
                 <strong>Biphasic waveforms</strong> reverse polarity during the shock, delivering current first in one direction
                 then the other. Two subtypes exist: <strong>biphasic truncated exponential (BTE)</strong> and <strong>rectilinear
-                biphasic (RLB)</strong>. Both achieve equivalent or superior defibrillation success at lower energies (120–200 J),
-                causing less myocardial injury and post-shock ST changes.
+                biphasic (RLB)</strong>. Both achieve equivalent or superior defibrillation success at lower energy than
+                monophasic shocks, causing less myocardial injury and post-shock ST changes. For adult VF/pVT the first
+                shock is at least 150 J with a rectilinear or truncated-exponential waveform (130–150 J for a pulsed
+                biphasic waveform); if the device's adult setting is unknown, use the highest available setting.
               </p>
               <p>
                 A key advantage of biphasic devices is <strong>impedance compensation</strong> — the waveform automatically adjusts
@@ -151,33 +154,33 @@ const DefibrillationPacingTopic = () => {
                   <tbody className="divide-y divide-border">
                     <tr>
                       <td className="py-2 pr-3"><strong>Atrial fibrillation</strong></td>
-                      <td className="py-2 pr-3">120–150 J synchronised</td>
-                      <td className="py-2">Escalate to maximum (typically 200 J), then consider AP pad position</td>
+                      <td className="py-2 pr-3">Maximum-output synchronised shock (a reasonable strategy, not a mandatory rule)</td>
+                      <td className="py-2">Subsequent shocks at maximum output; consider AP pad position. Do not apply VF/pVT arrest energies to AF.</td>
                     </tr>
                     <tr>
                       <td className="py-2 pr-3"><strong>Atrial flutter / SVT</strong></td>
                       <td className="py-2 pr-3">70–120 J synchronised</td>
-                      <td className="py-2">Lower thresholds — many flutters cardiovert at 50–100 J</td>
+                      <td className="py-2">Subsequent shocks using stepwise increases in energy (RCUK 2025)</td>
                     </tr>
                     <tr>
-                      <td className="py-2 pr-3"><strong>Stable VT with pulse</strong></td>
+                      <td className="py-2 pr-3"><strong>VT with a pulse</strong></td>
                       <td className="py-2 pr-3">120–150 J synchronised</td>
                       <td className="py-2">Escalate stepwise to maximum biphasic output</td>
                     </tr>
                     <tr>
                       <td className="py-2 pr-3"><strong>Polymorphic VT (pulse) / unsynchronised</strong></td>
                       <td className="py-2 pr-3">Treat as VF — defibrillate <em>unsynchronised</em></td>
-                      <td className="py-2">120–200 J first shock, then 150–360 J per device guidance</td>
+                      <td className="py-2">≥150 J (130–150 J pulsed biphasic; unknown device: highest adult setting), then per device guidance</td>
                     </tr>
                     <tr>
                       <td className="py-2 pr-3"><strong>VF / pulseless VT</strong></td>
-                      <td className="py-2 pr-3">120–150 J unsynchronised</td>
-                      <td className="py-2">Subsequent shocks 150–200 J (or up to 360 J biphasic per manufacturer)</td>
+                      <td className="py-2 pr-3">≥150 J unsynchronised with a rectilinear or truncated-exponential biphasic waveform (130–150 J pulsed biphasic)</td>
+                      <td className="py-2">Unknown device: use the highest adult setting. Subsequent shocks at the same or higher energy per manufacturer; consider maximum output.</td>
                     </tr>
                     <tr>
                       <td className="py-2 pr-3"><strong>Paediatric (synch or defib)</strong></td>
-                      <td className="py-2 pr-3">1 J/kg synch; initial defibrillation 4 J/kg</td>
-                      <td className="py-2">Escalate refractory VF/pVT towards 8 J/kg or the adult dose when appropriate; never exceed 10 J/kg. Synchronised cardioversion may be escalated to 2 J/kg <InlineRef topicId="defibrillation-pacing" refLabel="RCUK Paediatric ALS 2021" /></td>
+                      <td className="py-2 pr-3">Defibrillation 4 J/kg; synchronised cardioversion 1 J/kg</td>
+                      <td className="py-2">Refractory VF/pVT: from the fifth shock escalate stepwise to 8 J/kg (maximum 360 J). Cardioversion: double the energy with each attempt to a maximum of 4 J/kg <InlineRef topicId="defibrillation-pacing" refLabel="RCUK Paediatric ALS Feb 2026 V6" /></td>
                     </tr>
                   </tbody>
                 </table>
@@ -192,13 +195,14 @@ const DefibrillationPacingTopic = () => {
                 status must be confirmed for AF &gt;48 h or unknown duration before elective DCCV.
               </p>
               <ul className="list-disc list-inside space-y-1">
-                <li><strong>Anticoagulation:</strong> at least <strong>3 weeks</strong> of therapeutic anticoagulation before elective cardioversion of AF lasting over 48 hours or of unknown duration, and at least <strong>4 weeks</strong> afterwards (atrial stunning — the atria contract poorly for a time and clot can still form). Long-term anticoagulation then follows the stroke-risk score.</li>
-                <li><strong>Role of TOE:</strong> if cardioversion is urgent or 3 weeks of anticoagulation is not possible or wanted, a transoesophageal echo before the shock must exclude left atrial appendage thrombus (with anticoagulation started at once). TOE may also be considered in high-risk patients (high CHA₂DS₂-VA score, previous stroke or clot) even after adequate anticoagulation <InlineRef topicId="defibrillation-pacing" refLabel="ESC 2024 AF" />.</li>
+                <li><strong>Emergency cardioversion — do not delay:</strong> for life-threatening haemodynamic instability caused by new-onset AF, carry out emergency electrical cardioversion <strong>without delaying for TOE or to achieve anticoagulation</strong> <InlineRef topicId="defibrillation-pacing" refLabel="NICE NG196" /> <InlineRef topicId="defibrillation-pacing" refLabel="RCUK ALS 2025" />.</li>
+                <li><strong>Stable / elective pathway (separate):</strong> for AF lasting over 48 hours or of unknown duration, give at least <strong>3 weeks</strong> of therapeutic anticoagulation <em>or</em> perform TOE to exclude left atrial appendage thrombus before DCCV, and continue anticoagulation for at least <strong>4 weeks</strong> afterwards (atrial stunning — the atria contract poorly for a time and clot can still form). Long-term anticoagulation then follows the stroke-risk score. TOE may also be considered in high-risk patients (high CHA₂DS₂-VA score, previous stroke or clot) even after adequate anticoagulation <InlineRef topicId="defibrillation-pacing" refLabel="ESC 2024 AF" />.</li>
                 <li><strong>Troubleshooting synchronisation failure:</strong> the device may not sense small, broad or unusual QRS complexes, or may mark tall T waves or artefact. Change the monitored ECG lead (e.g. II to I or III), increase the ECG gain, check electrode contact and reduce movement or interference, and confirm the marker sits on each R wave. In pulseless or peri-arrest polymorphic VT, abandon synchronisation and give an unsynchronised shock.</li>
               </ul>
               <p className="text-xs italic">
-                Sources: Resuscitation Council UK Adult Advanced Life Support (2021); ERC Guidelines 2021; ESC
-                Guidelines for AF (2024) and Ventricular Arrhythmias (2022); APLS / RCUK Paediatric ALS 2021.
+                Sources: Resuscitation Council UK Adult Advanced Life Support (2025); NICE NG196 (2021, updated
+                2024); ESC Guidelines for AF (2024) and Ventricular Arrhythmias (2022); RCUK Paediatric Emergency
+                Algorithms (February 2026, version 6).
               </p>
             </div>
             </CollapsibleSubsection>
@@ -219,7 +223,7 @@ const DefibrillationPacingTopic = () => {
                 Factors that <strong>reduce impedance</strong> include
                 self-adhesive gel pads, firm application pressure (~25 lb), defibrillation during expiration, larger pad surface area,
                 and successive shocks (transthoracic impedance falls with repeated defibrillation)
-                <InlineRef topicId="defibrillation-pacing" refLabel="BJA Educ 2005" />.
+                <InlineRef topicId="defibrillation-pacing" refLabel="RCUK ALS 2025" />.
               </p>
               <p>
                 Pad placement follows the <strong>anterolateral</strong> position: one pad below the right clavicle (right sternal edge)
