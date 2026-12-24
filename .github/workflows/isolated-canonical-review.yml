@@ -20,8 +20,12 @@ jobs:
           node-version: "20"
           cache: npm
       - uses: oven-sh/setup-bun@v2
-      - name: Dependency installation
-        run: npm ci --no-audit --no-fund
+      - name: Install locked dependencies (diagnostics run explicitly below)
+        run: npm ci --ignore-scripts --no-audit --no-fund
+      - name: Original prepublish gate (never waive)
+        id: original_gate
+        continue-on-error: true
+        run: npm run prepublish
       - name: Metadata regression fixtures
         run: node scripts/test-seo-description.mjs
       - name: Bookmark and metadata tests
@@ -30,3 +34,8 @@ jobs:
         run: npm run build
       - name: Verify exact built canonical and reference paths
         run: node scripts/check-reference-route-html.mjs
+      - name: Fail closed if original clinical or source release gate failed
+        if: always() && steps.original_gate.outcome != 'success'
+        run: |
+          echo "Original prepublish gate did not pass; this is not a release-ready build."
+          exit 1
