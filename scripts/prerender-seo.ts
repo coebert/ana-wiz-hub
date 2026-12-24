@@ -25,6 +25,7 @@
  *
  * Never throws — wrapped in main().catch() so postbuild never breaks deploy.
  */
+import { replaceHeadDescription } from "./seo-description.mjs";
 import { readFileSync, writeFileSync, existsSync, mkdirSync, readdirSync } from "fs";
 import { resolve, dirname, join } from "path";
 import { topicSeo } from "../src/data/topicSeo";
@@ -539,18 +540,8 @@ function patchHead(
   // 1. <title>
   html = html.replace(/<title>[\s\S]*?<\/title>/i, `<title>${titleText}</title>`);
 
-  // 2. <meta name="description">
-  if (/<meta\s+name="description"[^>]*>/i.test(html)) {
-    html = html.replace(
-      /<meta\s+name="description"[^>]*>/i,
-      `<meta name="description" content="${descAttr}">`,
-    );
-  } else {
-    html = html.replace(
-      /<\/title>/i,
-      `</title>\n    <meta name="description" content="${descAttr}">`,
-    );
-  }
+  // 2. Replace inherited head descriptions, with one Helmet-owned route description.
+  html = replaceHeadDescription(html, descAttr);
 
   // 3. Strip any existing canonical / og:url / og:title / og:description /
   //    twitter:title / twitter:description so we never ship duplicates.

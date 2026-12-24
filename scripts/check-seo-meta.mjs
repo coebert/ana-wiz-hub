@@ -26,6 +26,7 @@
  * Wired into `postbuild` in strict mode after `verify-prerender.ts`, so
  * a bad meta/canonical fails the build before deploy.
  */
+import { descriptionTags, metaAttribute } from "./seo-description.mjs";
 import { readFileSync, existsSync, readdirSync, statSync } from "fs";
 import { resolve, join, relative } from "path";
 
@@ -91,9 +92,11 @@ function checkRoute(route, html) {
     errors.push(`title is Lovable default placeholder: "${title}"`);
 
   // ---- meta description ----
-  const descTags = all(/<meta[^>]*name\s*=\s*"description"[^>]*>/gi, head);
+  const descTags = descriptionTags(head);
   if (descTags.length === 0) errors.push("missing <meta name=description>");
-  const desc = descTags[0] ? attr(descTags[0][0], "content") ?? "" : "";
+  else if (descTags.length > 1) errors.push(`duplicate meta description (${descTags.length})`);
+  const desc = descTags[0] ? decodeEntities(metaAttribute(descTags[0], "content") ?? "").trim() : "";
+  if (descTags.length && !desc) errors.push("empty meta description");
   if (desc && (desc.length < DESC_MIN || desc.length > DESC_MAX))
     errors.push(`description length ${desc.length} outside ${DESC_MIN}–${DESC_MAX}`);
   if (LOVABLE_DEFAULTS.includes(desc))

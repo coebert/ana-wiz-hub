@@ -39,6 +39,25 @@ describe("canonical and bookmark regression (24 December)", () => {
     expect(removeStaleStaticCanonical(doc,"/physics/gas-laws")).toBe(0);
     expect(doc.head.querySelectorAll('link[rel="canonical"]')).toHaveLength(1);
   });
+  it("preserves an unmanaged description until a non-empty Helmet description exists", () => {
+    const doc = document.implementation.createHTMLDocument("test");
+    const add = (content: string, managed: boolean) => {
+      const el = doc.createElement("meta");
+      el.name = "description"; el.content = content;
+      if (managed) el.setAttribute("data-rh", "true");
+      doc.head.append(el); return el;
+    };
+    const fallback = add("fallback", false);
+    expect(removeStaleStaticCanonical(doc, "/physics/gas-laws")).toBe(0);
+    const route = add("", true);
+    expect(removeStaleStaticCanonical(doc, "/physics/gas-laws")).toBe(0);
+    route.content = "route-specific";
+    expect(removeStaleStaticCanonical(doc, "/physics/gas-laws")).toBe(1);
+    expect(fallback.isConnected).toBe(false);
+    expect(doc.head.querySelectorAll('meta[name="description"]')).toHaveLength(1);
+    expect(route.content).toBe("route-specific");
+    expect(removeStaleStaticCanonical(doc, "/physics/gas-laws")).toBe(0);
+  });
   it("keeps all five exact redirect routes out of the submitted ICU sitemap", () => {
     const xml=readFileSync("public/sitemaps/intensive-care.xml","utf8");
     for(const alias of topicRedirects){

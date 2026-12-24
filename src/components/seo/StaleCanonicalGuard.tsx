@@ -2,7 +2,7 @@ import { useLayoutEffect } from "react";
 import { useLocation } from "react-router-dom";
 import { removeStaleStaticCanonical } from "@/lib/seo/staleCanonical";
 
-/** Drops the server-sent canonical once it no longer names the page on screen. */
+/** Reconciles server-sent canonical and competing fallback descriptions with Helmet. */
 export function StaleCanonicalGuard() {
   const { pathname } = useLocation();
   useLayoutEffect(() => {
@@ -12,7 +12,7 @@ export function StaleCanonicalGuard() {
     const observer = new MutationObserver(reconcile);
     observer.observe(document.head, {
       childList: true, subtree: true, attributes: true,
-      attributeFilter: ["data-rh", "href", "content"],
+      attributeFilter: ["data-rh", "href", "content", "name"],
     });
     return () => observer.disconnect();
   }, [pathname]);

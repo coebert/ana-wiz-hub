@@ -1,0 +1,32 @@
+name: Isolated canonical review build
+
+# Review branch only; this workflow never deploys, submits a sitemap, requests
+# indexing, uses production secrets, or writes to the default branch.
+on:
+  push:
+    branches: [seo-canonical-bookmarks-2026-12-24]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+          cache: npm
+      - uses: oven-sh/setup-bun@v2
+      - name: Dependency installation
+        run: npm ci --no-audit --no-fund
+      - name: Metadata regression fixtures
+        run: node scripts/test-seo-description.mjs
+      - name: Bookmark and metadata tests
+        run: npx --no-install vitest run src/test/canonical-bookmarks-regression.test.ts src/test/seo-regression.test.ts src/test/seo-meta-lengths.test.ts src/test/sitemap-robots-noindex.test.ts
+      - name: Production-mode build (local to runner)
+        run: npm run build
+      - name: Verify exact built canonical and reference paths
+        run: node scripts/check-reference-route-html.mjs

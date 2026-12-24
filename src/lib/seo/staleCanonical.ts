@@ -34,5 +34,15 @@ export function removeStaleStaticCanonical(doc: Document, pathname: string): num
   };
   reconcile('link[rel="canonical"]', "href");
   reconcile('meta[property="og:url"]', "content");
+  // A platform may inject an unmanaged fallback description. Keep it until
+  // Helmet has installed a non-empty route description; never delete Helmet tags.
+  const descriptions = Array.from(doc.head.querySelectorAll('meta[name="description" i]'));
+  if (descriptions.some(el => el.hasAttribute("data-rh") && el.getAttribute("content")?.trim())) {
+    for (const el of descriptions) {
+      if (el.hasAttribute("data-rh")) continue;
+      el.remove();
+      removed++;
+    }
+  }
   return removed;
 }
