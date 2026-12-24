@@ -2,6 +2,7 @@ import { lazy, Suspense } from "react";
 import { MiniPodcastPlayer } from "@/components/podcast/MiniPodcastPlayer";
 import { BrowserRouter, Navigate, Route, Routes } from "react-router-dom";
 import { AppProviders } from "@/app/AppProviders";
+import { StaleCanonicalGuard } from "@/components/seo/StaleCanonicalGuard";
 import { Toaster as Sonner } from "@/components/ui/sonner";
 import { Toaster } from "@/components/ui/toaster";
 import { Header } from "@/components/layout/Header";
@@ -159,6 +160,7 @@ const App = () => (
 
       
       <BrowserRouter>
+        <StaleCanonicalGuard />
         <Header />
         <UpdateBanner />
         <HomeAnnouncement />

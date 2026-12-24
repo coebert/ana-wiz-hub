@@ -13,7 +13,7 @@ import { mechanismLinkForDrug } from "@/lib/icuDrugMechanismLinks";
 import { PageJsonLd } from "@/components/layout/PageJsonLd";
 import { DrugResidualSources } from "@/components/icu/DrugResidualSources";
 
-type AgeMode = "adult" | "paediatric" | "neonatal";
+import { parseIcuDoseAge, type IcuDoseAgeMode as AgeMode } from "@/lib/icuDoseBookmark";
 
 const ageOptions: Array<{ id: AgeMode; label: string }> = [
   { id: "adult", label: "Adult" },
@@ -126,14 +126,15 @@ const DrugSafetyDetail = ({ drugName }: { drugName: string }) => {
 
 const IcuDrugDoses = () => {
   const [searchParams] = useSearchParams();
-  const requestedDrug = searchParams.get("drug") ?? "";
+  const requestedDrug = drugSlug(searchParams.get("drug") ?? "");
   const requestedAge = searchParams.get("age") ?? "";
   const [search, setSearch] = useState("");
   const [activeGroup, setActiveGroup] = useState<string>("all");
-  const [age, setAge] = useState<AgeMode>("adult");
+  const [age, setAge] = useState<AgeMode>(() => parseIcuDoseAge(requestedAge) ?? "adult");
 
   useEffect(() => {
-    if (requestedAge === "paediatric" || requestedAge === "neonatal") setAge(requestedAge);
+    const parsed = parseIcuDoseAge(requestedAge);
+    if (parsed) setAge(parsed);
   }, [requestedAge]);
 
   // A case-bank dosing link arrives as ?drug=<slug>: prefill the search with

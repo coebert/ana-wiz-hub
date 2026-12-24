@@ -18,16 +18,21 @@ export function isStaleCanonicalHref(href: string | null, pathname: string): boo
   return normalise(hrefPath) !== normalise(pathname);
 }
 
-/** Removes static (non-Helmet) canonical and og:url tags that name another page. */
+/** Once Helmet supplies a tag, it owns that field. Until then preserve a
+ * matching static tag; remove stale fallback-shell metadata on navigation. */
 export function removeStaleStaticCanonical(doc: Document, pathname: string): number {
   let removed = 0;
-  const stale = (el: Element, attr: string) => {
-    if (el.hasAttribute("data-rh")) return;
-    if (!isStaleCanonicalHref(el.getAttribute(attr), pathname)) return;
-    el.remove();
-    removed++;
+  const reconcile = (selector: string, attr: string) => {
+    const tags = Array.from(doc.head.querySelectorAll(selector));
+    const managed = tags.some(el => el.hasAttribute("data-rh"));
+    for (const el of tags) {
+      if (el.hasAttribute("data-rh")) continue;
+      if (!managed && !isStaleCanonicalHref(el.getAttribute(attr), pathname)) continue;
+      el.remove();
+      removed++;
+    }
   };
-  doc.head.querySelectorAll('link[rel="canonical"]').forEach((el) => stale(el, "href"));
-  doc.head.querySelectorAll('meta[property="og:url"]').forEach((el) => stale(el, "content"));
+  reconcile('link[rel="canonical"]', "href");
+  reconcile('meta[property="og:url"]', "content");
   return removed;
 }
