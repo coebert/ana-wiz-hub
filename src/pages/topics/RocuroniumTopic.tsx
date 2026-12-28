@@ -84,7 +84,7 @@ const RocuroniumTopic = () => {
               "@context": "https://schema.org",
               "@type": "MedicalWebPage",
               name: "Rocuronium",
-              about: { "@type": "Drug", name: "Rocuronium bromide", drugClass: "Aminosteroid non-depolarising neuromuscular blocking drug" },
+              about: { "@type": "MedicalEntity", name: "Rocuronium bromide", description: "Aminosteroid non-depolarising neuromuscular blocking drug" },
               audience: { "@type": "MedicalAudience", audienceType: "Anaesthetist" },
             })}</script>
             <script type="application/ld+json">{JSON.stringify({

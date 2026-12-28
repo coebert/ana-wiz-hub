@@ -104,9 +104,9 @@ export default function DrugsLibrary() {
     inLanguage: "en-GB",
     isPartOf: { "@type": "WebSite", name: "AnaesthesiaCore", url: "https://anaesthesiacore.app/" },
     hasPart: rows.slice(0, 200).map((r) => ({
-      "@type": "Drug",
-      name: r.name,
-      drugClass: r.drug_class,
+      "@type": "LearningResource",
+      name: `${r.name} — drug monograph`,
+      learningResourceType: "Reference",
       description: r.indication_oneliner,
       url: `https://anaesthesiacore.app/drugs/${r.slug}`,
     })),

@@ -730,19 +730,7 @@ export default function DrugDetail() {
     : `${drug.name} monograph`.slice(0, 60);
   const ogTitleRaw = `${drug.name} — drug monograph`;
   const ogTitle = ogTitleRaw.length <= 60 ? ogTitleRaw : `${drug.name} monograph`.slice(0, 60);
-  const drugJsonLd = {
-    "@context": "https://schema.org",
-    "@type": "Drug",
-    name: drug.name,
-    alternateName: drug.synonyms,
-    drugClass: drug.drug_class,
-    description: drug.indication_oneliner,
-    mechanismOfAction: drug.mechanism_of_action || undefined,
-    clinicalPharmacology: drug.pharmacokinetics || undefined,
-    dosageForm: drug.presentation || undefined,
-    warning: drug.key_warning || undefined,
-    url: canonicalUrl,
-  };
+  // Educational monograph, not a product listing: schema.org Drug inherits Product.
   const medicalPageJsonLd = {
     "@context": "https://schema.org",
     "@type": "MedicalWebPage",
@@ -750,7 +738,7 @@ export default function DrugDetail() {
     url: canonicalUrl,
     inLanguage: "en-GB",
     audience: { "@type": "MedicalAudience", audienceType: "Anaesthetists and intensive care clinicians" },
-    about: { "@type": "Drug", name: drug.name, drugClass: drug.drug_class },
+    about: { "@type": "MedicalEntity", name: drug.name, description: drug.drug_class },
     description: metaDescription,
   };
 
@@ -803,7 +791,6 @@ export default function DrugDetail() {
         <meta property="og:type" content="article" />
         <meta name="twitter:title" content={ogTitle} />
         <meta name="twitter:description" content={metaDescription} />
-        <script type="application/ld+json">{JSON.stringify(drugJsonLd)}</script>
         <script type="application/ld+json">{JSON.stringify(medicalPageJsonLd)}</script>
         {faqJsonLd && (
           <script type="application/ld+json">{JSON.stringify(faqJsonLd)}</script>
