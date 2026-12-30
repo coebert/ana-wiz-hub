@@ -423,7 +423,7 @@ const HeadNeckAnatomyTopic = () => {
               <div className="p-4 rounded-lg border border-border">
                 <p className="font-semibold text-foreground text-sm">Practical points</p>
                 <ul className="mt-1 list-disc pl-5 text-sm text-muted-foreground space-y-1">
-                  <li>Keep a running total of lidocaine: mucosal absorption is rapid and the recommended airway maximum is about 9 mg/kg lean body weight — have lipid emulsion available.</li>
+                  <li>Keep a running total of lidocaine: mucosal absorption is rapid. For adult awake tracheal intubation, total topical lidocaine must not exceed 9 mg/kg lean body weight; use the lowest effective dose, not the ceiling.<InlineRef topicId="procedural-sedation" refLabel="DAS ATI 2020" marker="DAS ATI" /> Have lipid emulsion available.</li>
                   <li>Give an antisialagogue (glycopyrrolate 200 µg IV) early: local anaesthetic works poorly through secretions.</li>
                   <li>Sedation (remifentanil target-controlled infusion or low-dose dexmedetomidine) supplements but never replaces adequate topicalisation.</li>
                   <li>Allow time — most techniques need 5–10 minutes to reach full effect before instrumentation.</li>
