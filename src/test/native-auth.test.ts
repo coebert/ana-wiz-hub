@@ -42,4 +42,20 @@ describe('native Base44 account',()=>{
   const transport=vi.fn().mockResolvedValueOnce(json({access_token:'test-token'})).mockResolvedValueOnce(json(user)).mockResolvedValueOnce(json({target_user_id:'different',tables:{user_topic_progress:[{}]}}));
   const session=createNativeAccount(transport);await session.login(user.email,'password');await expect(session.historicalSummary()).rejects.toThrow('could not be verified');
  });
+ it('refuses incomplete sign-in responses without publishing a session',async()=>{
+  for(const result of [{},{access_token:'   '},{mfa_required:true}]){
+   const transport=vi.fn().mockResolvedValueOnce(json(result));
+   const session=createNativeAccount(transport);
+   await expect(session.login(user.email,'password')).rejects.toThrow('Sign-in is not complete');
+   expect(session.getSnapshot()).toBeNull();expect(transport).toHaveBeenCalledTimes(1);
+  }
+ });
+ it('requires every archive collection, read-only flag and verified identity basis',async()=>{
+  const allTables={user_topic_progress:[{}],user_subsection_progress:[],user_study_time:[],user_recent_topics:[],viva_attempts:[],srs_reviews:[]};
+  const complete={target_user_id:user.id,read_only:true,identity_basis:'verified_email',tables:allTables};
+  const transport=vi.fn().mockResolvedValueOnce(json({access_token:'test-token'})).mockResolvedValueOnce(json(user)).mockResolvedValueOnce(json(complete)).mockResolvedValueOnce(json({...complete,tables:{user_topic_progress:[{}]}})).mockResolvedValueOnce(json({...complete,read_only:false})).mockResolvedValueOnce(json({...complete,identity_basis:'unverified'}));
+  const session=createNativeAccount(transport);await session.login(user.email,'password');
+  expect(await session.historicalSummary()).toEqual({user_topic_progress:1,user_subsection_progress:0,user_study_time:0,user_recent_topics:0,viva_attempts:0,srs_reviews:0});
+  for(let i=0;i<3;i++)await expect(session.historicalSummary()).rejects.toThrow('could not be verified');
+ });
 });
