@@ -39,10 +39,10 @@ export function createNativeAccount(fetcher:Fetcher = (input,init)=>fetch(input,
   signOut();const run=generation;
   const data=await request(path,body);
   if(run!==generation)throw new NativeAccountError('The sign-in was cancelled.');
-  if(typeof data?.access_token!=='string'||!data.access_token)throw new NativeAccountError('No session was returned. Verify your email and try signing in.');
+  if(typeof data?.access_token!=='string'||!data.access_token.trim())throw new NativeAccountError('Sign-in is not complete. Verify your email, or use the website for additional sign-in steps.');
   const me=await request('/entities/User/me',undefined,data.access_token);
   if(run!==generation)throw new NativeAccountError('The sign-in was cancelled.');
-  if(typeof me?.id!=='string'||typeof me?.email!=='string'||me.is_verified!==true)throw new NativeAccountError('Please verify your email before signing in.',403);
+  if(typeof me?.id!=='string'||!me.id.trim()||typeof me?.email!=='string'||!me.email.trim()||me.is_verified!==true)throw new NativeAccountError('Please verify your email before signing in.',403);
   token=data.access_token;account={id:me.id,email:me.email};notify();
   return account;
  }
@@ -68,9 +68,10 @@ export function createNativeAccount(fetcher:Fetcher = (input,init)=>fetch(input,
   async reset(email:string){await request('/auth/reset-password-request',{email:email.trim()});},
   async historicalSummary(){
    const user=account; const data=await authenticated('/functions/migrationLearning',{action:'mine'});
-   if(!user||data?.target_user_id!==user.id||!data?.tables||typeof data.tables!=='object')throw new NativeAccountError('Historical learning records could not be verified.');
    const names=['user_topic_progress','user_subsection_progress','user_study_time','user_recent_topics','viva_attempts','srs_reviews'];
-   return Object.fromEntries(names.map(name=>[name,Array.isArray(data.tables[name])?data.tables[name].length:0])) as Record<string,number>;
+   // An incomplete or misattributed archive is not evidence of zero activity.
+   if(!user||data?.target_user_id!==user.id||data.read_only!==true||!['verified_binding','verified_email'].includes(data.identity_basis)||!data.tables||typeof data.tables!=='object'||Array.isArray(data.tables)||!names.every(name=>Array.isArray(data.tables[name])))throw new NativeAccountError('Historical learning records could not be verified.');
+   return Object.fromEntries(names.map(name=>[name,data.tables[name].length])) as Record<string,number>;
   },
   async coach(deck:TopicDeck,card:VivaCard,answer:string){
    if(answer.trim().length<10||answer.length>5000)throw new NativeAccountError('Enter an answer of 10–5,000 characters.',400);
