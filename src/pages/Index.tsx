@@ -123,12 +123,13 @@ const Index = () => {
                     <ArrowRight className="h-4 w-4" />
                   </Link>
                 </Button>
-                {!native && <Button asChild variant="outline" size="lg">
+                {<Button asChild variant="outline" size="lg">
                   <Link to="/viva">
                     <Mic className="h-4 w-4" />
-                    Take a viva
+                    Viva practice
                   </Link>
                 </Button>}
+                {native && <><Button asChild variant="outline" size="lg"><Link to="/podcasts">Podcasts and audio</Link></Button><Button asChild variant="outline" size="lg"><Link to="/login">Log in / Create account</Link></Button></>}
               </div>
             </div>
 

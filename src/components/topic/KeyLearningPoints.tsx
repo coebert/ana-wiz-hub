@@ -1,3 +1,4 @@
+import {linkConceptNodes} from "@/components/topic/CoreConceptLinks";
 import { CheckCircle2 } from "lucide-react";
 import { ReactNode } from "react";
 import { Cite } from "@/components/references/Cite";
@@ -44,7 +45,7 @@ export const KeyLearningPoints = ({
             <div key={i} id={`keypoint-${i + 1}`} className="key-point scroll-mt-24">
               <CheckCircle2 className="h-5 w-5 text-accent mt-0.5 shrink-0" />
               <p className="text-sm text-foreground leading-relaxed">
-                {text}
+                {linkConceptNodes(text,topicId)}
                 {topicId && cites && cites.length > 0 && (
                   <Cite topicId={topicId} labels={cites} />
                 )}

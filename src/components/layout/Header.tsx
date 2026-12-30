@@ -1,3 +1,5 @@
+import {useNativeAccount} from "@/lib/native-account";
+import {isNativeApp} from "@/lib/native-platform";
 import { cancelSupportScroll, scrollToSupport } from "@/lib/donation";
 import { useState, useEffect, useCallback, useRef } from "react";
 import { Link, useLocation, useNavigate } from "react-router-dom";
@@ -42,6 +44,8 @@ const examFilters: { label: string; value: ExamTag | null }[] = [
 
 export const Header = () => {
   const location = useLocation();
+  const native = isNativeApp();
+  const nativeAccount=useNativeAccount();
   const navigate = useNavigate();
   const [searchOpen, setSearchOpen] = useState(false);
   const [mobileNavOpen, setMobileNavOpen] = useState(false);
@@ -174,9 +178,9 @@ export const Header = () => {
               in the mobile drawer and via ⌘K search. */}
           <nav
             aria-label="Sections"
-            className="hidden md:flex items-center gap-0.5 min-w-0 flex-1 justify-center overflow-hidden"
+            className="hidden xl:flex items-center gap-1 min-w-0 flex-1 justify-center"
           >
-            {navItems.map((item) => {
+            {navItems.filter(item=>["/viva","/podcasts","/curriculum"].includes(item.path)).map((item) => {
               const isActive = location.pathname.startsWith(item.path);
               return (
                 <Link
@@ -190,7 +194,7 @@ export const Header = () => {
                       : "text-muted-foreground hover:text-foreground hover:bg-muted"
                   }`}
                 >
-                  <item.icon className={`h-4 w-4 ${isActive ? item.color : ""}`} />
+                  <item.icon className={`h-4 w-4 mr-1 ${isActive ? item.color : ""}`} /><span className="text-xs">{item.label}</span>
                 </Link>
               );
             })}
@@ -234,7 +238,7 @@ export const Header = () => {
               <ReduceMotionToggle />
             </div>
             <ThemeToggle />
-            <HeaderAccountMenu />
+            {native ? <Link to="/login" className="text-xs font-semibold text-primary px-2 py-2 whitespace-nowrap">{nativeAccount?"Account":"Log in"}</Link> : <HeaderAccountMenu />}
 
             <button
               onClick={() => setSearchOpen(true)}
@@ -251,7 +255,7 @@ export const Header = () => {
             <Sheet open={mobileNavOpen} onOpenChange={setMobileNavOpen}>
               <SheetTrigger asChild>
                 <button
-                  className="md:hidden flex items-center justify-center p-2 rounded-lg border border-border text-muted-foreground hover:text-foreground hover:bg-muted transition-colors shrink-0"
+                  className="flex items-center justify-center p-2 rounded-lg border border-border text-muted-foreground hover:text-foreground hover:bg-muted transition-colors shrink-0"
                   aria-label="Open navigation menu"
                 >
                   <Menu className="h-4 w-4" />
@@ -340,6 +344,7 @@ export const Header = () => {
             </Sheet>
           </div>
         </div>
+        {native && <nav aria-label="Study shortcuts" className="flex gap-2 justify-center border-t px-3 py-1.5 text-sm"><Link className="p-2" to="/revise">Revision</Link><Link className="p-2 font-medium text-primary" to="/viva">Viva</Link><Link className="p-2 font-medium text-primary" to="/podcasts">Podcasts</Link></nav>}
       </header>
 
       <SearchDialog open={searchOpen} onClose={() => setSearchOpen(false)} />

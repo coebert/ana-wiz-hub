@@ -154,7 +154,7 @@ const workedExamples: WorkedExample[] = [
         <div className="mt-2 rounded-md border border-destructive/30 bg-destructive/5 p-2">
           <p className="text-xs font-semibold uppercase tracking-wide text-destructive mb-1">Common traps</p>
           <ul className="list-disc list-inside space-y-1 text-foreground">
-            <li>Exceeding the lidocaine maximum: 9 mg/kg topical airway lidocaine is a pragmatic ceiling — toxicity is reduced but real.</li>
+            <li>For adult awake tracheal intubation, the total topical airway lidocaine dose must not exceed 9 mg/kg lean body weight. This ceiling is not a target; systemic toxicity can occur below it.<InlineRef topicId="procedural-sedation" refLabel="DAS ATI 2020" marker="DAS ATI" /></li>
             <li>Over-sedating with propofol — loss of airway tone and reflexes converts a controlled AFOI into a CICO.</li>
             <li>Skipping antisialogogue (glycopyrrolate 200 µg IV/IM, 30 min before) — secretions degrade fibreoptic view.</li>
           </ul>

@@ -1,5 +1,6 @@
 import { createContext, useContext, useEffect, useRef, useState, ReactNode } from "react";
 import { supabase } from "@/integrations/supabase/client";
+import { isNativeApp } from "@/lib/native-platform";
 import type { User, Session } from "@supabase/supabase-js";
 
 interface AuthContextType {
@@ -48,7 +49,7 @@ const clearAdminCache = () => {
   }
 };
 
-export const AuthProvider = ({ children }: { children: ReactNode }) => {
+const LegacyAuthProvider = ({ children }: { children: ReactNode }) => {
   const [user, setUser] = useState<User | null>(null);
   const [session, setSession] = useState<Session | null>(null);
   const [isAdmin, setIsAdmin] = useState(false);
@@ -231,6 +232,11 @@ export const AuthProvider = ({ children }: { children: ReactNode }) => {
     </AuthContext.Provider>
   );
 };
+
+// Native account state is separate from legacy Supabase progress. Do not
+// represent a Base44 identity as a Supabase user or silently sync guest data.
+const nativeGuest:AuthContextType={user:null,session:null,isAdmin:false,loading:false,signIn:async()=>({error:"Use the in-app account page."}),signOut:async()=>{}};
+export const AuthProvider=({children}:{children:ReactNode})=>isNativeApp()?<AuthContext.Provider value={nativeGuest}>{children}</AuthContext.Provider>:<LegacyAuthProvider>{children}</LegacyAuthProvider>;
 
 export const useAuth = () => {
   const ctx = useContext(AuthContext);
