@@ -28,7 +28,7 @@ export default function NativeOnlineAccount(){
   finally{setBusy(false);}
  }
  async function historical(){
-  const run=++action.current;setHistoryStatus('Checking your verified account…');
+  const run=++action.current;setHistory(null);setHistoryStatus('Checking your verified account…');
   try{const result=await nativeAccount.historicalSummary();if(run===action.current){setHistory(result);setHistoryStatus('');}}
   catch(e){if(run===action.current)setHistoryStatus(e instanceof NativeAccountError&&e.status===409?'No confirmed historical record was linked, or the link needs review. Existing data has not been changed.':'Historical learning could not be loaded. Try again.');}
  }
@@ -36,7 +36,7 @@ export default function NativeOnlineAccount(){
  <h1 className="h1">{account?'Your AnaesthesiaCore account': mode==='signup'?'Create an account':mode==='verify'?'Verify your email':mode==='reset'?'Reset your password':'Log in to AnaesthesiaCore'}</h1>
  {account?<div className="space-y-4 mt-5"><p>Signed in as <strong className="break-all">{account.email}</strong>.</p>
  <Button asChild size="lg"><Link to={returnTo}>Start AI viva practice</Link></Button>
- <section className="border rounded-lg p-4 space-y-3"><h2 className="h3">Previous learning</h2><p className="text-sm text-muted-foreground">Check the historical learning records linked to your verified email. Current device progress remains local.</p><Button variant="outline" onClick={()=>void historical()}>Check historical learning</Button>{historyStatus&&<p role="status" className="text-sm">{historyStatus}</p>}{history&&<ul className="text-sm space-y-1"><li>Topics completed: {history.user_topic_progress}</li><li>Subsections checked: {history.user_subsection_progress}</li><li>Study-time records: {history.user_study_time}</li><li>Previous viva attempts: {history.viva_attempts}</li></ul>}</section>
+ <section className="border rounded-lg p-4 space-y-3"><h2 className="h3">Previous learning</h2><p className="text-sm text-muted-foreground">Check the read-only historical learning records linked to your verified email. Current device progress remains local.</p><Button variant="outline" onClick={()=>void historical()}>Check historical learning</Button>{historyStatus&&<p role="status" className="text-sm">{historyStatus}</p>}{history&&<ul className="text-sm space-y-1"><li>Topic progress records: {history.user_topic_progress}</li><li>Subsection progress records: {history.user_subsection_progress}</li><li>Study-time records: {history.user_study_time}</li><li>Previous viva attempts: {history.viva_attempts}</li><li>Recent-topic records: {history.user_recent_topics}</li><li>Spaced-repetition reviews: {history.srs_reviews}</li></ul>}</section>
  <Button variant="outline" onClick={()=>{nativeAccount.signOut();change('login');setEmail('');}}>Log out</Button></div>:
  <><p className="mt-3 text-muted-foreground">Use the same account as the website for AI viva coaching. If you used the old app, register with your original verified email; passwords were not transferred.</p>
  <form onSubmit={submit} className="mt-6 space-y-4">
@@ -52,7 +52,7 @@ export default function NativeOnlineAccount(){
  {mode!=='login'&&<Button variant="outline" disabled={busy} onClick={()=>change('login')}>Back to log in</Button>}
  {mode==='login'&&<><Button variant="ghost" disabled={busy} onClick={()=>change('reset')}>Forgot password?</Button><Button variant="ghost" disabled={busy||!email} onClick={()=>change('verify')}>Verify email</Button></>}
  {mode==='verify'&&<Button variant="ghost" disabled={busy} onClick={async()=>{setBusy(true);setError('');try{await nativeAccount.resend(email);setStatus('Check your email for a new code.');}catch{setError('Could not resend the code. Try again.');}finally{setBusy(false);}}}>Resend code</Button>}
- </div></>}
+ </div><p className="mt-4 text-sm"><a className="text-primary underline" href="https://migrated-from-lovable-72befee2.base44.app/login" target="_blank" rel="noopener noreferrer">Open website sign-in</a> for Google sign-in or additional verification. Website sign-in is separate from this native app session.</p></>}
  <p className="mt-5 text-xs text-muted-foreground">Online sign-in lasts for this app session. The teaching library and local rehearsal are available offline. Personal learning on this device is not automatically synced to your online account.</p>
  <Button asChild variant="ghost" className="mt-4"><Link to="/revise">Continue to revision</Link></Button>
  </PageSection>;
